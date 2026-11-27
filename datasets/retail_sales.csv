@@ -1,0 +1,1521 @@
+order_id,order_date,customer_id,region,category,product,unit_price,quantity,discount_pct,payment_method
+ORD00462,2024-10-09,C278,East,Home,Lamp,29.99,2.0,20,Card
+ORD01315,2024-12-24,C017,north,Home,Lamp,29.99,2.0,0,Mobile Money
+ORD01473,2024-05-04,C255,East,Electronics,Speaker,89.99,5.0,5,Card
+ORD00745,2024-01-06,C132,SOUTH,Electronics,Headphones,59.99,1.0,0,Bank Transfer
+ORD00248,2024-06-16,C092,West,Home,Lamp,29.99,1.0,5,Cash
+ORD00431,2024-12-17,C226,South,Electronics,Speaker,89.99,1.0,20,Mobile Money
+ORD00940,2024-04-08,C050,South,Home,Blender,54.99,1.0,0,Bank Transfer
+ORD01491,2024-02-23,C002,East,Clothing,Jeans,39.99,,5,Mobile Money
+ORD00359,2024-07-08,C086,North,Electronics,Headphones,59.99,3.0,0,Card
+ORD00428,2024-05-31,C007,North,Books,Cookbook,24.99,3.0,5,
+ORD00052,2024-06-02,C217,East,Electronics,Headphones,59.99,2.0,20,
+ORD00655,2024-01-22,C036, West ,Home,Kettle,34.99,1.0,0,
+ORD00480,2024-10-28,C273,North,Electronics,Smartwatch,149.99,5.0,0,Mobile Money
+ORD01411,2024-09-16,C178,south,Books,Cookbook,24.99,1.0,0,Card
+ORD01236,2024-07-28,C115,North,Books,Textbook,69.99,2.0,0,
+ORD00077,2024-01-01,C121,West,Home,Kettle,34.99,3.0,0,Mobile Money
+ORD00811,2024-05-23,C056,North,Clothing,Sneakers,64.99,1.0,20,Card
+ORD01266,2024-07-11,C142,west,Electronics,Charger,19.99,4.0,0,Card
+ORD00652,2024-08-03,C004,South,Home,Lamp,29.99,1.0,0,Mobile Money
+ORD01217,2024-04-01,C012,North,Home,Kettle,34.99,5.0,0,Mobile Money
+ORD00142,2024-08-23,C270,North,Electronics,Speaker,89.99,1.0,15,Bank Transfer
+ORD00050,2024-05-24,C231,West,Home,Lamp,29.99,5.0,20,Mobile Money
+ORD00728,2024-02-22,C063,South,Electronics,Speaker,89.99,2.0,15,Card
+ORD01461,2024-09-04,C126,North,Electronics,Smartwatch,149.99,5.0,0,Cash
+ORD01186,2024-12-20,C175,east,Clothing,T-Shirt,14.99,2.0,15,Bank Transfer
+ORD01038,2024-02-04,C107,East,Clothing,Jeans,39.99,3.0,0,Card
+ORD00708,2024-07-11,C140,West,Home,Cushion,12.99,4.0,0,Card
+ORD01085,2024-09-29,C203,WEST,Clothing,Jeans,39.99,3.0,10,Mobile Money
+ORD00124,2024-04-13,C115,South,Clothing,Jacket,79.99,3.0,0,Card
+ORD00909,2024-02-15,C208,West,Home,Cushion,12.99,2.0,0,Card
+ORD00352,2024-04-09,C144,North,Electronics,Speaker,89.99,75.0,0,Mobile Money
+ORD01345,2024-02-07,C150,East,Electronics,Charger,19.99,5.0,15,Cash
+ORD01416,2024-08-11,C213,West,Clothing,Jacket,79.99,3.0,0,Card
+ORD01114,2024-03-01,C279,South,Electronics,Smartwatch,149.99,4.0,10,Card
+ORD00620,2024-08-22,C269,North,Books,Novel,11.99,1.0,20,Bank Transfer
+ORD01487,2024-07-26,C118,North,Electronics,Speaker,89.99,5.0,10,Card
+ORD00523,2024-11-28,C095,North,Home,Cushion,12.99,4.0,15,Cash
+ORD00310,2024-05-04,C255,east,Clothing,Sneakers,64.99,5.0,10,Card
+ORD01339,2024-02-15,C219,North,Electronics,Headphones,59.99,1.0,0,Mobile Money
+ORD01076,2024-09-19,C228, South ,Home,Lamp,29.99,3.0,0,Card
+ORD00944,2024-04-05,C036,North,Home,Kettle,34.99,3.0,0,Mobile Money
+ORD00590,2024-04-01,C094,East,Electronics,Speaker,89.99,3.0,5,Mobile Money
+ORD01042,2024-09-24,C236,East,Clothing,Sneakers,64.99,3.0,5,Card
+ORD01025,2024-01-10,C270,west,Home,Lamp,29.99,5.0,0,Mobile Money
+ORD01234,2024-01-16,C141,West,Home,Blender,54.99,4.0,5,Card
+ORD01327,2024-04-01,C218,West,Home,Kettle,34.99,1.0,5,Card
+ORD01101,2024-10-01,C285,NORTH,Clothing,Sneakers,64.99,2.0,0,Card
+ORD01303,2024-12-20,C106, North ,Books,Textbook,69.99,1.0,0,Cash
+ORD00917,2024-06-28,C154,NORTH,Books,Novel,11.99,3.0,0,Mobile Money
+ORD00245,2024-04-03,C036,South,Home,Kettle,34.99,4.0,15,Mobile Money
+ORD00584,2024-02-18,C254, North ,Clothing,Jacket,79.99,1.0,0,Mobile Money
+ORD00487,2024-03-21,C136,North,Books,Cookbook,24.99,3.0,10,Card
+ORD00797,2024-11-29,C164,North,Clothing,T-Shirt,14.99,,0,Cash
+ORD00100,2024-07-09,C277,NORTH,Clothing,T-Shirt,14.99,3.0,0,Cash
+ORD00683,2024-06-29,C049,East,Clothing,Jacket,79.99,1.0,15,Card
+ORD00024,2024-05-12,C016,West,Home,Cushion,12.99,3.0,0,Bank Transfer
+ORD00980,2024-04-30,C013,South,Books,Textbook,69.99,3.0,15,Mobile Money
+ORD01066,2024-08-02,C083,South,Home,Kettle,34.99,5.0,5,Bank Transfer
+ORD01489,2024-05-03,C028,West,Books,Cookbook,24.99,5.0,10,Mobile Money
+ORD01059,2024-03-17,C129,East,Electronics,Charger,19.99,5.0,20,Mobile Money
+ORD00060,2024-05-18,C061,West,Home,Cushion,12.99,1.0,10,Card
+ORD00125,2024-02-11,C168,North,Home,Lamp,29.99,1.0,0,Mobile Money
+ORD00071,2024-10-24,C032,East,Home,Lamp,29.99,4.0,10,Cash
+ORD00629,2024-01-14,C277,East,Electronics,Speaker,89.99,3.0,0,Cash
+ORD01165,2024-09-21,C237,south,Home,Blender,54.99,5.0,5,Cash
+ORD00501,2024-12-26,C196,North,Electronics,Charger,19.99,1.0,0,Card
+ORD00845,2024-06-14,C289,East,Home,Blender,54.99,2.0,10,Card
+ORD01456,2024-07-15,C096,East,Electronics,Headphones,59.99,1.0,0,Mobile Money
+ORD01256,2024-10-06,C233,East,Electronics,Smartwatch,149.99,4.0,10,Bank Transfer
+ORD01223,2024-01-10,C008,South,Home,Lamp,29.99,,20,Card
+ORD00991,2024-02-11,C033,West,Clothing,Jacket,79.99,3.0,15,Cash
+ORD00820,2024-01-20,C105,South,Home,Lamp,29.99,3.0,0,Mobile Money
+ORD01450,2024-12-24,C243,SOUTH,Books,Cookbook,24.99,1.0,20,Card
+ORD00651,2024-06-23,C107,West,Electronics,Speaker,89.99,1.0,0,Card
+ORD00925,2024-01-06,C208,West,Home,Kettle,34.99,,15,Mobile Money
+ORD00817,2024-06-19,C288,South,Home,Lamp,29.99,4.0,0,Cash
+ORD00068,2024-01-08,C134,south,Home,Blender,54.99,1.0,0,Cash
+ORD00695,2024-11-09,C233,East,Clothing,T-Shirt,14.99,3.0,10,Card
+ORD00317,2024-01-17,C290,North,Books,Novel,11.99,1.0,10,Mobile Money
+ORD00353,2024-11-22,C290,South,Home,Blender,54.99,5.0,0,Card
+ORD01098,2024-06-03,C055,East,Books,Novel,11.99,2.0,0,Mobile Money
+ORD00426,2024-12-09,C254,South,Electronics,Charger,19.99,1.0,0,Card
+ORD00830,2024-07-02,C259,West,Clothing,T-Shirt,14.99,2.0,10,Mobile Money
+ORD00549,2024-10-17,C144,North,Electronics,Speaker,89.99,4.0,0,Mobile Money
+ORD01422,2024-05-24,C250,East,Electronics,Smartwatch,149.99,4.0,0,Bank Transfer
+ORD00870,2024-12-14,C088,East,Clothing,Jeans,39.99,1.0,5,Mobile Money
+ORD00381,2024-02-28,C096,EAST,Clothing,Jacket,79.99,1.0,20,Cash
+ORD00669,2024-09-21,C050,South,Clothing,Jeans,39.99,1.0,0,Card
+ORD00340,2024-07-02,C040,North,Clothing,Jacket,79.99,1.0,10,Cash
+ORD00814,2024-02-02,C235,East,Home,Kettle,34.99,3.0,10,Bank Transfer
+ORD00169,2024-09-07,C139,East,Electronics,Speaker,89.99,2.0,10,Mobile Money
+ORD00240,2024-01-02,C111,West,Books,Textbook,69.99,4.0,20,Card
+ORD01079,2024-04-26,C052,North,Home,Cushion,12.99,3.0,0,Card
+ORD01007,2024-01-16,C241,East,Clothing,T-Shirt,14.99,4.0,10,Cash
+ORD00260,2024-04-28,C125,North,Clothing,Jeans,39.99,,0,Mobile Money
+ORD00298,2024-03-16,C235,North,Home,Cushion,12.99,1.0,0,Bank Transfer
+ORD01088,2024-10-22,C096,North,Electronics,Smartwatch,149.99,3.0,15,Mobile Money
+ORD00204,2024-05-11,C155, West ,Books,Cookbook,24.99,5.0,0,Card
+ORD00362,2024-01-26,C168,East,Clothing,T-Shirt,14.99,1.0,5,Card
+ORD00975,2024-05-15,C126,West,Electronics,Headphones,59.99,4.0,15,Cash
+ORD01062,2024-02-07,C158,North,Electronics,Charger,19.99,5.0,0,Card
+ORD00030,2024-10-27,C037,South,Clothing,Jacket,79.99,1.0,0,Mobile Money
+ORD00260,2024-04-28,C125,North,Clothing,Jeans,39.99,,0,Mobile Money
+ORD00507,2024-11-07,C109,West,Books,Textbook,69.99,1.0,5,Mobile Money
+ORD01220,2024-04-17,C077,west,Clothing,Jacket,79.99,4.0,5,Card
+ORD00412,2024-04-17,C227,North,Home,Kettle,34.99,4.0,20,Bank Transfer
+ORD00066,2024-06-18,C093,South,Home,Blender,54.99,5.0,0,Card
+ORD01106,2024-01-17,C189,South,Electronics,Charger,19.99,2.0,20,
+ORD00238,2024-10-17,C216,East,Home,Blender,54.99,1.0,10,Card
+ORD01032,2024-12-19,C098,South,Books,Novel,11.99,5.0,10,Card
+ORD00621,2024-09-06,C175,East,Home,Kettle,34.99,3.0,10,Bank Transfer
+ORD00572,2024-09-28,C195,West,Electronics,Headphones,59.99,1.0,10,Card
+ORD01081,2024-06-23,C185,North,Books,Cookbook,24.99,3.0,0,Cash
+ORD00427,2024-10-04,C157,South,Electronics,Headphones,59.99,4.0,0,Cash
+ORD00889,2024-06-04,C004,West,Electronics,Speaker,89.99,3.0,15,Cash
+ORD00271,2024-08-02,C273,East,Books,Textbook,69.99,2.0,20,Card
+ORD01474,2024-10-22,C295,East,Clothing,Jacket,79.99,4.0,0,Cash
+ORD00533,2024-09-04,C073,South,Electronics,Smartwatch,149.99,4.0,10,Cash
+ORD00599,2024-11-06,C280,East,Books,Novel,11.99,5.0,5,Cash
+ORD00894,2024-08-19,C015,North,Home,Blender,54.99,3.0,20,Cash
+ORD00810,2024-04-08,C120, East ,Clothing,Jacket,79.99,3.0,5,Card
+ORD01274,2024-02-02,C215,West,Clothing,T-Shirt,14.99,2.0,0,Cash
+ORD00414,2024-01-12,C122,East,Electronics,Smartwatch,149.99,1.0,15,Card
+ORD00927,2024-11-11,C014,North,Electronics,Smartwatch,149.99,3.0,0,Mobile Money
+ORD00731,2024-07-30,C225,West,Clothing,Jacket,79.99,5.0,20,Card
+ORD01378,2024-12-27,C272,east,Electronics,Charger,19.99,,0,Card
+ORD00719,2024-02-17,C145,south,Home,Blender,54.99,2.0,15,Card
+ORD01221,2024-07-24,C017,west,Home,Kettle,34.99,4.0,20,Card
+ORD00045,2024-04-10,C157,North,Electronics,Smartwatch,149.99,5.0,15,Bank Transfer
+ORD00860,2024-02-22,C296,South,Clothing,Sneakers,64.99,3.0,10,Mobile Money
+ORD01194,2024-05-02,C205,south,Electronics,Smartwatch,149.99,4.0,20,Bank Transfer
+ORD00366,2024-01-19,C200,North,Clothing,Jacket,79.99,5.0,20,Mobile Money
+ORD01049,2024-08-10,C051,East,Clothing,T-Shirt,14.99,1.0,5,Mobile Money
+ORD00116,2024-09-11,C041,North,Books,Textbook,69.99,2.0,15,Cash
+ORD00304,2024-08-21,C205,West,Electronics,Speaker,89.99,5.0,0,Bank Transfer
+ORD00486,2024-02-10,C073,South,Home,Kettle,34.99,1.0,0,Card
+ORD01183,2024-06-23,C007,East,Electronics,Charger,19.99,3.0,5,Card
+ORD00232,2024-09-11,C021,west,Home,Lamp,29.99,5.0,5,Cash
+ORD00423,2024-08-16,C095,South,Books,Novel,11.99,3.0,0,Mobile Money
+ORD01362,2024-12-25,C237,North,Electronics,Headphones,59.99,4.0,0,Mobile Money
+ORD00947,2024-08-20,C144,West,Electronics,Headphones,59.99,3.0,20,Card
+ORD00079,2024-07-11,C144,East,Home,Cushion,12.99,3.0,0,Card
+ORD00278,2024-07-14,C067,South,Clothing,Jeans,39.99,2.0,20,Mobile Money
+ORD01402,2024-02-15,C208,East,Electronics,Headphones,59.99,4.0,10,Mobile Money
+ORD00782,2024-11-04,C240,East,Electronics,Headphones,59.99,4.0,5,Card
+ORD00989,2024-03-19,C061,South,Home,Cushion,12.99,3.0,20,Card
+ORD00272,2024-09-03,C055,East,Clothing,T-Shirt,14.99,,0,Bank Transfer
+ORD00016,2024-04-24,C190,South,Home,Kettle,34.99,1.0,0,Mobile Money
+ORD01158,2024-04-16,C221,West,Home,Kettle,34.99,2.0,10,Mobile Money
+ORD01349,2024-11-20,C237, East ,Home,Cushion,12.99,3.0,0,Cash
+ORD00941,2024-05-26,C032,East,Electronics,Headphones,59.99,5.0,5,Card
+ORD00416,2024-11-24,C037,South,Home,Cushion,12.99,2.0,20,Card
+ORD00514,2024-05-04,C026,North,Electronics,Charger,19.99,4.0,15,Card
+ORD00757,2024-01-23,C151,West,Electronics,Speaker,89.99,3.0,20,Card
+ORD00536,2024-08-17,C168,East,Home,Cushion,12.99,4.0,15,Card
+ORD00354,2024-03-08,C089,North,Books,Novel,11.99,5.0,0,Mobile Money
+ORD00818,2024-11-29,C015,West,Home,Kettle,34.99,2.0,15,Card
+ORD00185,2024-06-21,C285,East,Home,Blender,54.99,2.0,5,Card
+ORD00382,2024-02-20,C276,WEST,Clothing,Jeans,39.99,1.0,5,Card
+ORD00995,2024-11-27,C139,East,Home,Cushion,12.99,3.0,0,Cash
+ORD01250,2024-07-27,C004,North,Books,Cookbook,24.99,3.0,10,Mobile Money
+ORD01104,2024-12-03,C193,West,Electronics,Charger,19.99,2.0,5,Card
+ORD01476,2024-10-30,C272,north,Clothing,T-Shirt,14.99,3.0,0,Card
+ORD00901,2024-07-02,C032,South,Electronics,Smartwatch,149.99,5.0,10,Mobile Money
+ORD01034,2024-11-17,C149,East,Books,Novel,11.99,4.0,20,Card
+ORD00176,2024-12-03,C208,WEST,Electronics,Speaker,89.99,4.0,0,Mobile Money
+ORD00498,2024-03-01,C226,South,Home,Kettle,34.99,3.0,15,Mobile Money
+ORD00766,2024-02-02,C257,East,Electronics,Speaker,89.99,5.0,0,Cash
+ORD01341,2024-03-01,C032,South,Clothing,Sneakers,64.99,5.0,20,Card
+ORD01308,2024-07-10,C125,south,Home,Cushion,12.99,3.0,10,Card
+ORD00916,2024-04-27,C268,East,Electronics,Smartwatch,149.99,4.0,10,Card
+ORD00715,2024-05-18,C195,WEST,Books,Novel,11.99,5.0,10,Mobile Money
+ORD00044,2024-07-09,C022,East,Clothing,Jacket,79.99,5.0,0,Card
+ORD01400,2024-05-20,C121,WEST,Electronics,Headphones,59.99,2.0,10,Card
+ORD01252,2024-12-07,C268,EAST,Clothing,Sneakers,64.99,2.0,10,Card
+ORD00241,2024-12-22,C214,east,Home,Lamp,29.99,4.0,15,Card
+ORD01477,2024-07-28,C079,east,Home,Blender,54.99,5.0,10,Mobile Money
+ORD00102,2024-12-06,C036,North,Home,Blender,54.99,4.0,15,Card
+ORD00713,2024-05-24,C112,North,Clothing,Jeans,39.99,4.0,0,Card
+ORD01238,2024-05-21,C280,East,Home,Blender,54.99,2.0,20,Card
+ORD00108,2024-02-13,C236,South,Clothing,Jeans,39.99,4.0,20,Mobile Money
+ORD00893,2024-03-02,C122,WEST,Home,Kettle,34.99,2.0,0,Mobile Money
+ORD01064,2024-10-31,C273,South,Clothing,Jeans,39.99,3.0,20,Card
+ORD00979,2024-05-29,C044,East,Clothing,Sneakers,64.99,1.0,15,Card
+ORD01167,2024-09-18,C077,West,Clothing,T-Shirt,14.99,2.0,10,Mobile Money
+ORD00262,2024-02-02,C012,East,Home,Kettle,34.99,1.0,5,Cash
+ORD00463,2024-05-07,C245,East,Electronics,Speaker,89.99,3.0,15,Bank Transfer
+ORD00819,2024-12-23,C062,North,Electronics,Speaker,89.99,3.0,5,Bank Transfer
+ORD00716,2024-05-23,C251,South,Clothing,Jacket,79.99,1.0,0,Card
+ORD00129,2024-06-19,C269,West,Clothing,Sneakers,64.99,4.0,0,Card
+ORD00576,2024-08-18,C103,North,Clothing,Jacket,79.99,2.0,10,Mobile Money
+ORD01289,2024-01-01,C258,South,Electronics,Smartwatch,149.99,1.0,20,Bank Transfer
+ORD00863,2024-07-22,C256,South,Electronics,Smartwatch,149.99,4.0,15,Mobile Money
+ORD01035,2024-08-26,C058,EAST,Electronics,Charger,19.99,1.0,0,Card
+ORD00591,2024-06-04,C080,north,Electronics,Headphones,59.99,2.0,0,Mobile Money
+ORD01365,2024-05-19,C177,North,Books,Textbook,69.99,4.0,0,Cash
+ORD01089,2024-12-27,C154,North,Clothing,T-Shirt,14.99,2.0,5,Mobile Money
+ORD01054,2024-06-22,C125,East,Electronics,Speaker,89.99,4.0,10,Card
+ORD00383,2024-05-19,C222,south,Clothing,Jacket,79.99,1.0,10,Card
+ORD00221,2024-02-12,C183,East,Electronics,Speaker,89.99,2.0,15,Cash
+ORD00033,2024-09-15,C032,south,Home,Cushion,12.99,3.0,20,Card
+ORD00679,2024-02-14,C054,East,Books,Novel,11.99,,0,Mobile Money
+ORD01006,2024-09-12,C057,East,Home,Kettle,34.99,2.0,0,Mobile Money
+ORD00632,2024-08-02,C059,WEST,Clothing,T-Shirt,14.99,3.0,0,Mobile Money
+ORD01488,2024-02-27,C240,East,Books,Novel,11.99,3.0,15,Card
+ORD01301,2024-03-30,C080,East,Clothing,Jeans,39.99,5.0,10,Bank Transfer
+ORD00577,2024-09-02,C070,South,Electronics,Headphones,59.99,1.0,5,Card
+ORD01318,2024-12-04,C192,East,Home,Blender,54.99,1.0,20,
+ORD00789,2024-05-31,C147, East ,Books,Textbook,69.99,1.0,0,Card
+ORD00937,2024-04-04,C124,North,Clothing,Jacket,79.99,4.0,5,Card
+ORD01302,2024-10-28,C205,South,Electronics,Smartwatch,149.99,5.0,0,Mobile Money
+ORD01091,2024-05-15,C057,East,Electronics,Speaker,89.99,5.0,5,Cash
+ORD00164,2024-04-01,C196,East,Electronics,Headphones,59.99,1.0,0,Card
+ORD00662,2024-01-10,C047,East,Clothing,Jeans,39.99,2.0,10,Bank Transfer
+ORD00276,2024-04-06,C217,South,Electronics,Smartwatch,149.99,3.0,15,Mobile Money
+ORD00951,2024-11-23,C066,South,Clothing,Jacket,79.99,5.0,10,Card
+ORD00630,2024-02-06,C254,West,Electronics,Headphones,59.99,1.0,20,Cash
+ORD01269,2024-11-12,C161,South,Electronics,Charger,19.99,2.0,0,Cash
+ORD00844,2024-02-04,C106,east,Clothing,Jeans,39.99,3.0,0,Cash
+ORD00290,2024-11-21,C012,South,Clothing,T-Shirt,14.99,1.0,15,Card
+ORD00307,2024-08-26,C122,East,Electronics,Charger,19.99,2.0,0,
+ORD01204,2024-03-24,C264,North,Clothing,Jacket,79.99,1.0,0,Card
+ORD00568,2024-12-09,C070,East,Home,Cushion,12.99,2.0,10,Bank Transfer
+ORD00193,2024-03-23,C066,East,Clothing,Sneakers,64.99,5.0,0,Mobile Money
+ORD01074,2024-10-12,C298,West,Books,Novel,11.99,2.0,0,Card
+ORD00562,2024-02-04,C126,West,Electronics,Charger,19.99,4.0,10,Card
+ORD00494,2024-05-30,C222,East,Electronics,Charger,19.99,2.0,5,Card
+ORD00064,2024-06-17,C107,north,Home,Blender,54.99,2.0,15,Mobile Money
+ORD00701,2024-08-17,C047,West,Electronics,Charger,19.99,1.0,0,Card
+ORD01080,2024-01-27,C282,South,Books,Textbook,69.99,4.0,10,Mobile Money
+ORD00918,2024-06-18,C152,North,Electronics,Headphones,59.99,4.0,0,Card
+ORD01399,2024-01-23,C057,South,Clothing,T-Shirt,14.99,1.0,10,Card
+ORD00333,2024-04-10,C114,East,Clothing,Sneakers,64.99,3.0,10,Card
+ORD00552,2024-08-26,C232,West,Home,Lamp,29.99,,5,Mobile Money
+ORD00535,2024-01-23,C085,South,Clothing,T-Shirt,14.99,5.0,10,Mobile Money
+ORD00495,2024-04-03,C156,WEST,Books,Novel,11.99,4.0,5,Card
+ORD00742,2024-08-12,C056,North,Clothing,Jacket,79.99,4.0,20,Bank Transfer
+ORD00199,2024-04-07,C207,East,Home,Kettle,34.99,1.0,5,Bank Transfer
+ORD00325,2024-04-20,C007,South,Clothing,Jacket,79.99,3.0,15,Mobile Money
+ORD00275,2024-04-29,C013,East,Clothing,Jeans,39.99,4.0,20,Card
+ORD01139,2024-09-12,C255,west,Home,Kettle,34.99,2.0,15,Card
+ORD01086,2024-10-31,C171,West,Electronics,Charger,19.99,5.0,0,Mobile Money
+ORD00571,2024-04-23,C208,West,Clothing,T-Shirt,14.99,3.0,15,Card
+ORD00219,2024-07-27,C121,North,Clothing,Sneakers,64.99,1.0,10,Card
+ORD01212,2024-09-26,C095,South,Home,Cushion,12.99,5.0,0,Cash
+ORD00031,2024-06-18,C234,South,Electronics,Smartwatch,149.99,1.0,0,Card
+ORD00057,2024-04-26,C262,West,Home,Blender,54.99,3.0,0,Mobile Money
+ORD01228,2024-10-04,C209, West ,Books,Novel,11.99,1.0,0,Bank Transfer
+ORD00899,2024-02-08,C053,South,Home,Cushion,12.99,1.0,0,Mobile Money
+ORD00932,2024-10-01,C277,North,Electronics,Headphones,59.99,2.0,0,Cash
+ORD00452,2024-09-03,C201,North,Home,Cushion,12.99,4.0,5,Card
+ORD00434,2024-12-12,C297,north,Home,Blender,54.99,2.0,0,Mobile Money
+ORD00345,2024-02-14,C156,West,Home,Blender,54.99,5.0,20,Card
+ORD01449,2024-03-07,C034,East,Electronics,Headphones,59.99,1.0,0,Bank Transfer
+ORD00868,2024-02-11,C294,South,Clothing,Jeans,39.99,5.0,0,Card
+ORD00977,2024-09-16,C013, East ,Home,Blender,54.99,,20,Cash
+ORD01254,2024-01-27,C206,West,Home,Lamp,29.99,3.0,20,Card
+ORD00773,2024-01-07,C139,East,Home,Cushion,12.99,5.0,0,Mobile Money
+ORD01273,2024-09-28,C156,West,Electronics,Speaker,89.99,4.0,0,Card
+ORD00635,2024-11-20,C006,east,Electronics,Headphones,59.99,1.0,10,Card
+ORD00938,2024-10-16,C290, West ,Clothing,Jacket,79.99,5.0,15,Mobile Money
+ORD00544,2024-06-28,C209,South,Clothing,Jeans,39.99,5.0,0,Card
+ORD00986,2024-03-06,C145,North,Clothing,T-Shirt,14.99,2.0,20,Mobile Money
+ORD01240,2024-12-30,C212,North,Books,Cookbook,24.99,5.0,5,Bank Transfer
+ORD01354,2024-01-08,C196,North,Clothing,Sneakers,64.99,2.0,0,Card
+ORD01304,2024-07-05,C149,WEST,Electronics,Headphones,59.99,5.0,5,Card
+ORD00756,2024-04-21,C175,South,Clothing,Jacket,79.99,1.0,0,Cash
+ORD01288,2024-04-02,C269,South,Clothing,Sneakers,64.99,2.0,10,Cash
+ORD00711,2024-06-13,C231,East,Clothing,Sneakers,64.99,1.0,0,
+ORD01201,2024-02-05,C263,South,Clothing,T-Shirt,14.99,1.0,10,Card
+ORD01468,2024-01-29,C225,South,Clothing,Jacket,79.99,5.0,15,Card
+ORD00988,2024-08-07,C099, South ,Electronics,Headphones,59.99,2.0,15,Bank Transfer
+ORD01420,2024-04-01,C158,East,Home,Kettle,34.99,3.0,15,Card
+ORD00853,2024-05-17,C251,west,Clothing,Jeans,39.99,2.0,20,Card
+ORD00237,2024-11-13,C046,NORTH,Electronics,Charger,19.99,5.0,0,Card
+ORD01305,2024-05-19,C296,East,Clothing,T-Shirt,14.99,4.0,0,Mobile Money
+ORD00983,2024-05-03,C048,West,Home,Blender,54.99,1.0,0,Card
+ORD01466,2024-04-14,C103,West,Home,Cushion,12.99,5.0,0,Card
+ORD00722,2024-01-11,C102, South ,Electronics,Charger,19.99,5.0,20,Card
+ORD00491,2024-01-04,C109,East,Clothing,Jeans,39.99,2.0,10,Mobile Money
+ORD00209,2024-12-15,C181,South,Electronics,Headphones,59.99,3.0,0,Mobile Money
+ORD01458,2024-06-30,C231, South ,Clothing,Jeans,39.99,3.0,15,Mobile Money
+ORD00406,2024-10-06,C268,North,Electronics,Smartwatch,149.99,4.0,0,Card
+ORD00372,2024-04-17,C202,North,Home,Blender,54.99,5.0,15,Card
+ORD00059,2024-02-18,C140,North,Electronics,Smartwatch,149.99,2.0,0,Cash
+ORD00555,2024-10-26,C088,north,Electronics,Charger,19.99,1.0,20,Mobile Money
+ORD00368,2024-01-16,C040,East,Home,Kettle,34.99,3.0,0,Mobile Money
+ORD01178,2024-11-19,C099,West,Books,Cookbook,24.99,5.0,0,Mobile Money
+ORD00744,2024-02-21,C274,South,Electronics,Charger,19.99,4.0,0,Bank Transfer
+ORD01207,2024-03-04,C108,West,Home,Kettle,34.99,4.0,15,Card
+ORD01050,2024-06-10,C136,South,Home,Lamp,29.99,1.0,20,Card
+ORD01227,2024-03-13,C258,South,Electronics,Smartwatch,149.99,5.0,10,Card
+ORD00355,2024-03-31,C099,South,Electronics,Charger,19.99,5.0,15,Card
+ORD00987,2024-04-30,C277, North ,Electronics,Headphones,59.99,4.0,20,Bank Transfer
+ORD01024,2024-12-10,C037,North,Electronics,Charger,19.99,1.0,10,Mobile Money
+ORD00539,2024-07-31,C293,North,Electronics,Speaker,89.99,2.0,15,Mobile Money
+ORD01170,2024-11-02,C140,North,Electronics,Speaker,89.99,1.0,0,Mobile Money
+ORD01108,2024-02-03,C232,South,Electronics,Speaker,89.99,2.0,0,Card
+ORD01431,2024-12-15,C167,North,Electronics,Headphones,59.99,4.0,5,Cash
+ORD00234,2024-02-06,C266,North,Clothing,Jacket,79.99,3.0,20,Card
+ORD00482,2024-01-29,C065,West,Clothing,Jacket,79.99,3.0,5,Card
+ORD00197,2024-09-18,C289,East,Home,Blender,54.99,2.0,0,
+ORD01279,2024-07-12,C184,West,Clothing,Jeans,39.99,1.0,0,Card
+ORD00082,2024-02-13,C066,North,Electronics,Speaker,89.99,2.0,0,Mobile Money
+ORD01424,2024-10-25,C206,West,Clothing,Sneakers,64.99,2.0,10,Card
+ORD01084,2024-04-07,C122,North,Home,Kettle,34.99,1.0,20,Cash
+ORD01436,2024-05-23,C296,South,Electronics,Smartwatch,149.99,4.0,0,Card
+ORD00112,2024-02-13,C074,North,Home,Blender,54.99,1.0,0,Mobile Money
+ORD01296,2024-08-04,C278,East,Electronics,Charger,19.99,1.0,0,Mobile Money
+ORD00799,2024-09-05,C087,East,Books,Cookbook,24.99,2.0,0,Bank Transfer
+ORD01143,2024-09-15,C162,West,Clothing,Jacket,79.99,2.0,5,Card
+ORD01129,2024-04-23,C023,West,Electronics,Smartwatch,149.99,4.0,0,Mobile Money
+ORD01285,2024-10-24,C147, North ,Electronics,Charger,19.99,2.0,15,Card
+ORD01382,2024-01-28,C193,East,Books,Textbook,69.99,3.0,5,Cash
+ORD00311,2024-04-21,C206,South,Clothing,Jacket,79.99,1.0,0,Card
+ORD00606,2024-12-14,C011,North,Clothing,Sneakers,64.99,5.0,10,Mobile Money
+ORD00747,2024-08-06,C228,North,Books,Cookbook,24.99,1.0,0,Mobile Money
+ORD00567,2024-01-10,C015,south,Electronics,Speaker,89.99,3.0,0,Cash
+ORD00439,2024-03-06,C213,East,Home,Kettle,34.99,5.0,0,Card
+ORD01141,2024-08-23,C155,North,Books,Novel,11.99,5.0,10,Cash
+ORD00343,2024-03-03,C274,West,Clothing,Jacket,79.99,2.0,0,Card
+ORD01111,2024-08-05,C283,east,Clothing,Jacket,79.99,5.0,0,Card
+ORD00742,2024-08-12,C056,North,Clothing,Jacket,79.99,4.0,20,Bank Transfer
+ORD01041,2024-12-09,C101,North,Electronics,Smartwatch,149.99,2.0,10,Mobile Money
+ORD01056,2024-12-23,C229,North,Home,Blender,54.99,1.0,20,Card
+ORD00351,2024-09-28,C255,north,Electronics,Smartwatch,149.99,1.0,0,Card
+ORD00934,2024-08-01,C279, East ,Electronics,Headphones,59.99,1.0,20,Card
+ORD01262,2024-02-25,C254,East,Electronics,Charger,19.99,5.0,20,Cash
+ORD00753,2024-08-07,C238,West,Electronics,Headphones,59.99,,0,Card
+ORD01388,2024-12-11,C083,South,Electronics,Headphones,59.99,4.0,5,Cash
+ORD00553,2024-01-09,C099,South,Clothing,Sneakers,64.99,4.0,10,Bank Transfer
+ORD00999,2024-04-28,C092,South,Books,Textbook,69.99,5.0,0,Mobile Money
+ORD01331,2024-11-25,C181, East ,Electronics,Headphones,59.99,4.0,5,Mobile Money
+ORD00775,2024-04-09,C235,east,Books,Novel,11.99,5.0,0,Cash
+ORD00454,2024-09-29,C264,South,Clothing,Sneakers,64.99,3.0,5,Card
+ORD00255,2024-08-31,C215,South,Clothing,Jacket,79.99,5.0,0,Card
+ORD00323,2024-12-31,C215,West,Electronics,Headphones,59.99,3.0,0,Bank Transfer
+ORD01109,2024-04-12,C245,east,Electronics,Smartwatch,149.99,1.0,0,Bank Transfer
+ORD00421,2024-06-07,C287,EAST,Electronics,Smartwatch,149.99,1.0,0,
+ORD01322,2024-03-18,C007,West,Home,Cushion,12.99,1.0,0,Card
+ORD01340,2024-07-13,C016,south,Books,Textbook,69.99,4.0,20,Bank Transfer
+ORD01361,2024-12-18,C109,East,Electronics,Headphones,59.99,2.0,0,Card
+ORD00945,2024-01-21,C074,North,Electronics,Smartwatch,149.99,1.0,10,Card
+ORD00614,2024-03-30,C102,East,Home,Kettle,34.99,2.0,10,Cash
+ORD00087,2024-03-17,C008,West,Home,Blender,54.99,1.0,15,
+ORD01441,2024-08-19,C260,East,Books,Textbook,69.99,4.0,0,Card
+ORD00266,2024-04-02,C035,North,Clothing,Sneakers,64.99,4.0,15,Mobile Money
+ORD00288,2024-09-06,C235,West,Electronics,Smartwatch,149.99,3.0,5,Mobile Money
+ORD00414,2024-01-12,C122,East,Electronics,Smartwatch,149.99,1.0,15,Card
+ORD00429,2024-12-20,C069,south,Clothing,Jacket,79.99,1.0,0,Card
+ORD01145,2024-11-27,C102,south,Electronics,Charger,19.99,2.0,15,Card
+ORD00545,2024-02-14,C259,East,Electronics,Smartwatch,149.99,3.0,10,Bank Transfer
+ORD00430,2024-01-06,C204,East,Clothing,Jacket,79.99,4.0,0,Card
+ORD01233,2024-12-20,C188,East,Home,Blender,54.99,2.0,5,Cash
+ORD00222,2024-01-03,C130,East,Electronics,Speaker,89.99,2.0,5,Mobile Money
+ORD00114,2024-08-15,C255,South,Clothing,Jacket,79.99,3.0,20,Mobile Money
+ORD00585,2024-08-07,C272,West,Home,Kettle,34.99,3.0,15,Cash
+ORD01033,2024-01-24,C195,East,Clothing,Jeans,39.99,2.0,0,Card
+ORD00175,2024-04-14,C282,South,Home,Lamp,29.99,,15,Card
+ORD00848,2024-09-18,C275,North,Clothing,Jacket,79.99,2.0,0,Card
+ORD00375,2024-03-28,C110,East,Clothing,Jacket,79.99,1.0,10,Mobile Money
+ORD01192,2024-04-16,C031,North,Books,Cookbook,24.99,2.0,0,Bank Transfer
+ORD00019,2024-09-14,C079,West,Clothing,Jacket,79.99,5.0,0,Card
+ORD01157,2024-07-19,C081,South,Books,Novel,11.99,4.0,0,Card
+ORD00286,2024-04-01,C176,South,Home,Kettle,34.99,4.0,0,Card
+ORD00887,2024-12-13,C263,South,Home,Kettle,34.99,1.0,0,Card
+ORD00644,2024-01-10,C067,West,Electronics,Headphones,59.99,3.0,0,Card
+ORD01213,2024-10-10,C120,North,Books,Cookbook,24.99,4.0,0,Card
+ORD00032,2024-07-06,C283,West,Electronics,Headphones,59.99,5.0,20,Mobile Money
+ORD01019,2024-05-08,C289,north,Clothing,Jeans,39.99,2.0,10,Card
+ORD00211,2024-11-13,C122,North,Clothing,T-Shirt,14.99,2.0,10,Card
+ORD00990,2024-03-21,C236,West,Home,Blender,54.99,1.0,20,Card
+ORD00603,2024-09-18,C177,West,Clothing,Jacket,79.99,4.0,20,Card
+ORD01174,2024-09-16,C190,North,Clothing,Jeans,39.99,3.0,15,Cash
+ORD00440,2024-05-05,C034,East,Electronics,Charger,19.99,5.0,5,Bank Transfer
+ORD00953,2024-09-13,C184,South,Clothing,T-Shirt,14.99,3.0,0,Card
+ORD01469,2024-03-26,C215,North,Home,Cushion,12.99,1.0,15,Mobile Money
+ORD00479,2024-02-28,C184,East,Electronics,Smartwatch,149.99,2.0,15,Card
+ORD00189,2024-07-05,C148,North,Clothing,T-Shirt,14.99,3.0,0,Mobile Money
+ORD00527,2024-08-01,C067,West,Electronics,Headphones,59.99,2.0,0,Mobile Money
+ORD01064,2024-10-31,C273,South,Clothing,Jeans,39.99,3.0,20,Card
+ORD01358,2024-06-16,C214,West,Books,Textbook,69.99,2.0,20,Cash
+ORD00483,2024-02-08,C052, South ,Electronics,Speaker,89.99,5.0,10,Card
+ORD00395,2024-05-09,C174,South,Clothing,T-Shirt,14.99,1.0,5,Mobile Money
+ORD00922,2024-05-15,C057,West,Books,Novel,11.99,3.0,5,Card
+ORD00084,2024-08-20,C222,South,Electronics,Charger,19.99,4.0,0,Cash
+ORD01480,2024-10-18,C192,North,Clothing,Sneakers,64.99,,5,Card
+ORD00049,2024-12-23,C114,East,Clothing,T-Shirt,14.99,2.0,0,Card
+ORD01445,2024-09-29,C233,South,Electronics,Smartwatch,149.99,4.0,0,Mobile Money
+ORD00156,2024-08-17,C293,East,Books,Novel,11.99,3.0,10,Card
+ORD01280,2024-01-02,C241,west,Clothing,Jeans,39.99,4.0,15,Mobile Money
+ORD01156,2024-07-04,C176,East,Books,Textbook,69.99,3.0,0,Mobile Money
+ORD00417,2024-08-24,C262,South,Clothing,Jacket,79.99,3.0,0,Mobile Money
+ORD01069,2024-08-08,C045,South,Home,Blender,54.99,4.0,0,Card
+ORD01053,2024-08-15,C102,North,Home,Lamp,29.99,3.0,10,Mobile Money
+ORD01247,2024-01-20,C262,South,Electronics,Charger,19.99,5.0,0,Cash
+ORD01117,2024-06-02,C196,West,Books,Cookbook,24.99,3.0,0,Card
+ORD00530,2024-05-17,C291,south,Electronics,Speaker,89.99,3.0,5,Card
+ORD00180,2024-04-06,C001,West,Home,Kettle,34.99,1.0,10,Mobile Money
+ORD00423,2024-08-16,C095,South,Books,Novel,11.99,3.0,0,Mobile Money
+ORD01374,2024-05-01,C011,East,Clothing,Sneakers,64.99,4.0,15,Mobile Money
+ORD00433,2024-10-27,C198,North,Electronics,Charger,19.99,4.0,0,Card
+ORD00528,2024-05-15,C055,South,Clothing,T-Shirt,14.99,2.0,20,Cash
+ORD00835,2024-05-20,C182, North ,Home,Cushion,12.99,3.0,0,Card
+ORD00364,2024-12-18,C232,East,Home,Kettle,34.99,2.0,5,Card
+ORD01193,2024-05-10,C148,South,Electronics,Headphones,59.99,3.0,15,Bank Transfer
+ORD01215,2024-05-12,C103,West,Clothing,T-Shirt,14.99,1.0,0,Card
+ORD00347,2024-08-02,C137,North,Clothing,Sneakers,64.99,2.0,20,Card
+ORD00465,2024-03-30,C016,South,Electronics,Speaker,89.99,1.0,5,Card
+ORD00529,2024-03-14,C026,South,Electronics,Charger,19.99,5.0,5,Card
+ORD00673,2024-03-26,C221,North,Home,Cushion,12.99,1.0,5,Cash
+ORD01168,2024-12-23,C129,North,Books,Textbook,69.99,1.0,0,Mobile Money
+ORD00602,2024-09-20,C253,South,Clothing,Jacket,79.99,5.0,10,Card
+ORD01112,2024-08-10,C297,east,Electronics,Charger,19.99,3.0,15,Cash
+ORD01356,2024-05-28,C101,West,Home,Blender,54.99,2.0,20,Card
+ORD00244,2024-11-28,C100,West,Clothing,Sneakers,64.99,5.0,10,Mobile Money
+ORD01134,2024-05-31,C053,East,Electronics,Speaker,89.99,4.0,5,Card
+ORD00874,2024-04-26,C134,East,Books,Novel,11.99,3.0,0,Cash
+ORD00783,2024-01-30,C016,East,Clothing,Jeans,39.99,3.0,15,Card
+ORD00911,2024-12-20,C075,WEST,Home,Lamp,29.99,5.0,20,Card
+ORD01094,2024-03-27,C060,north,Electronics,Headphones,59.99,3.0,0,Card
+ORD01440,2024-12-09,C281,south,Home,Blender,54.99,1.0,10,Card
+ORD00583,2024-05-17,C011,North,Clothing,Sneakers,64.99,5.0,0,Card
+ORD00309,2024-03-18,C041,West,Electronics,Smartwatch,149.99,2.0,15,Cash
+ORD00902,2024-05-25,C281,West,Clothing,Sneakers,64.99,2.0,0,Mobile Money
+ORD00399,2024-12-11,C085,East,Electronics,Charger,19.99,4.0,20,Card
+ORD00424,2024-03-13,C259,North,Electronics,Smartwatch,149.99,4.0,15,Mobile Money
+ORD00371,2024-04-12,C077, East ,Electronics,Smartwatch,149.99,1.0,20,Card
+ORD00055,2024-08-17,C073,East,Clothing,Sneakers,64.99,5.0,15,Mobile Money
+ORD01002,2024-04-21,C204,west,Home,Lamp,29.99,5.0,0,Mobile Money
+ORD00619,2024-06-08,C287,South,Electronics,Smartwatch,149.99,3.0,0,Card
+ORD00313,2024-12-20,C130,West,Electronics,Speaker,89.99,5.0,10,Mobile Money
+ORD00942,2024-11-30,C171,west,Clothing,Jacket,79.99,3.0,0,Card
+ORD01293,2024-01-27,C082, South ,Electronics,Speaker,89.99,4.0,0,Mobile Money
+ORD00110,2024-08-12,C031,South,Electronics,Charger,19.99,3.0,0,Card
+ORD01287,2024-01-20,C002,North,Electronics,Headphones,59.99,5.0,5,Mobile Money
+ORD00707,2024-11-03,C114,North,Electronics,Smartwatch,149.99,1.0,0,Card
+ORD00101,2024-07-14,C280,West,Electronics,Headphones,59.99,5.0,0,Cash
+ORD00472,2024-07-20,C218,North,Clothing,Jacket,79.99,1.0,5,Mobile Money
+ORD00794,2024-04-07,C213,East,Home,Blender,54.99,3.0,0,Mobile Money
+ORD01395,2024-01-05,C164,East,Clothing,Sneakers,64.99,3.0,10,Card
+ORD00267,2024-06-21,C230,North,Clothing,Sneakers,64.99,1.0,0,Cash
+ORD00694,2024-08-14,C247,North,Clothing,T-Shirt,14.99,,10,Mobile Money
+ORD00297,2024-03-06,C202,East,Electronics,Charger,19.99,2.0,0,Cash
+ORD01366,2024-04-29,C195,west,Electronics,Speaker,89.99,2.0,0,Card
+ORD00965,2024-03-22,C221,South,Home,Lamp,29.99,5.0,0,Mobile Money
+ORD00803,2024-08-23,C041,East,Home,Lamp,29.99,3.0,0,Card
+ORD00971,2024-12-14,C291,east,Clothing,T-Shirt,14.99,1.0,20,Card
+ORD00378,2024-12-04,C114,West,Books,Textbook,69.99,1.0,20,Cash
+ORD00287,2024-01-18,C195,West,Home,Cushion,12.99,1.0,0,Card
+ORD01459,2024-10-08,C202,East,Books,Cookbook,24.99,4.0,15,Card
+ORD00746,2024-12-01,C012,WEST,Clothing,Jeans,39.99,3.0,0,Card
+ORD00127,2024-05-24,C276,West,Home,Kettle,34.99,3.0,15,Card
+ORD00328,2024-01-05,C106, East ,Books,Cookbook,24.99,3.0,5,Card
+ORD00293,2024-10-14,C170,West,Clothing,T-Shirt,14.99,3.0,15,Cash
+ORD00561,2024-08-17,C043,West,Electronics,Headphones,59.99,5.0,10,Card
+ORD01375,2024-03-21,C259,West,Home,Cushion,12.99,1.0,0,Card
+ORD01150,2024-11-16,C265,South,Clothing,Sneakers,64.99,2.0,0,Mobile Money
+ORD00356,2024-02-26,C012,North,Books,Cookbook,24.99,2.0,5,Cash
+ORD01237,2024-04-10,C038,South,Home,Blender,54.99,5.0,10,Bank Transfer
+ORD00171,2024-10-05,C064,East,Electronics,Headphones,59.99,2.0,15,Card
+ORD00862,2024-03-13,C157,West,Clothing,Jeans,39.99,2.0,15,Mobile Money
+ORD01433,2024-10-23,C149,West,Home,Cushion,12.99,3.0,15,Mobile Money
+ORD00637,2024-08-05,C186,East,Clothing,Jeans,39.99,5.0,0,Card
+ORD00210,2024-10-13,C122,North,Electronics,Speaker,89.99,3.0,0,Mobile Money
+ORD00615,2024-04-27,C213,North,Clothing,T-Shirt,14.99,5.0,0,
+ORD00586,2024-10-14,C064,East,Books,Novel,11.99,3.0,5,Cash
+ORD00141,2024-08-07,C117,North,Electronics,Smartwatch,149.99,4.0,0,Mobile Money
+ORD00071,2024-10-24,C032,East,Home,Lamp,29.99,4.0,10,Cash
+ORD01011,2024-07-25,C244,West,Electronics,Headphones,59.99,5.0,15,Mobile Money
+ORD00665,2024-05-05,C006,East,Home,Lamp,29.99,3.0,15,Mobile Money
+ORD01205,2024-07-15,C130,East,Clothing,Jacket,79.99,2.0,5,Mobile Money
+ORD00702,2024-05-20,C282,South,Electronics,Headphones,59.99,4.0,5,Cash
+ORD01455,2024-07-29,C072,south,Books,Textbook,69.99,1.0,10,Mobile Money
+ORD00650,2024-06-16,C171,South,Clothing,Sneakers,64.99,1.0,20,Mobile Money
+ORD00200,2024-01-16,C240,East,Electronics,Charger,19.99,2.0,0,Mobile Money
+ORD00910,2024-01-10,C245,South,Home,Kettle,34.99,1.0,0,Mobile Money
+ORD01232,2024-08-17,C167,West,Home,Cushion,12.99,3.0,5,Card
+ORD01075,2024-07-11,C172,North,Clothing,Jacket,79.99,2.0,5,Mobile Money
+ORD01044,2024-11-20,C099,East,Clothing,Jeans,39.99,2.0,10,Bank Transfer
+ORD00515,2024-04-10,C166,West,Electronics,Smartwatch,149.99,4.0,0,Cash
+ORD00011,2024-09-13,C292, East ,Electronics,Headphones,59.99,4.0,0,Card
+ORD00148,2024-11-14,C281,South,Electronics,Speaker,89.99,2.0,0,Card
+ORD00737,2024-11-08,C017,east,Home,Blender,54.99,5.0,15,Mobile Money
+ORD00283,2024-01-15,C036,North,Home,Kettle,34.99,4.0,0,Card
+ORD00299,2024-10-02,C087,North,Electronics,Speaker,89.99,5.0,0,Card
+ORD00627,2024-11-22,C211,North,Electronics,Speaker,89.99,4.0,15,Card
+ORD00292,2024-10-05,C185,West,Books,Textbook,69.99,1.0,10,Mobile Money
+ORD01417,2024-04-21,C097,South,Home,Blender,54.99,2.0,0,Card
+ORD00611,2024-11-05,C237,North,Clothing,Jeans,39.99,5.0,15,Card
+ORD01055,2024-04-27,C137,West,Clothing,T-Shirt,14.99,3.0,15,Cash
+ORD01394,2024-11-13,C248,West,Home,Cushion,12.99,1.0,5,Cash
+ORD00966,2024-01-29,C046,east,Electronics,Headphones,59.99,3.0,0,Card
+ORD00130,2024-12-05,C245,east,Home,Cushion,12.99,2.0,10,Card
+ORD00592,2024-06-02,C230,West,Electronics,Charger,19.99,4.0,15,Card
+ORD00332,2024-04-16,C070,North,Clothing,Jeans,39.99,2.0,10,Card
+ORD00324,2024-03-10,C157,North,Electronics,Charger,19.99,1.0,0,Card
+ORD00723,2024-05-22,C075,East,Electronics,Headphones,59.99,5.0,0,Mobile Money
+ORD01325,2024-08-07,C023,North,Electronics,Headphones,59.99,5.0,20,Card
+ORD00598,2024-10-29,C243,North,Home,Kettle,34.99,3.0,10,Mobile Money
+ORD00136,2024-04-25,C184,South,Clothing,Sneakers,64.99,4.0,15,Cash
+ORD00725,2024-01-13,C089,South,Electronics,Speaker,89.99,2.0,5,Mobile Money
+ORD01294,2024-12-02,C092,East,Electronics,Smartwatch,149.99,1.0,20,Card
+ORD00862,2024-03-13,C157,West,Clothing,Jeans,39.99,2.0,15,Mobile Money
+ORD00436,2024-08-11,C211,South,Electronics,Speaker,89.99,5.0,10,Mobile Money
+ORD00781,2024-06-09,C143,East,Clothing,T-Shirt,14.99,4.0,15,Card
+ORD00793,2024-01-17,C169,East,Electronics,Speaker,89.99,5.0,5,Card
+ORD01334,2024-08-08,C232,North,Clothing,Jacket,79.99,2.0,15,Card
+ORD00681,2024-06-16,C036,West,Electronics,Smartwatch,149.99,2.0,0,Cash
+ORD00159,2024-10-24,C137,South,Books,Textbook,69.99,2.0,5,Mobile Money
+ORD01031,2024-02-09,C087, West ,Home,Lamp,29.99,2.0,10,Cash
+ORD01312,2024-07-05,C029,South,Books,Textbook,69.99,4.0,0,Mobile Money
+ORD00984,2024-10-18,C253,East,Home,Lamp,29.99,5.0,5,Mobile Money
+ORD00196,2024-05-01,C272,West,Clothing,Jeans,39.99,1.0,20,Bank Transfer
+ORD01259,2024-07-08,C052,West,Clothing,Sneakers,64.99,1.0,15,Cash
+ORD01444,2024-03-02,C183,South,Home,Cushion,12.99,3.0,20,Card
+ORD00411,2024-11-24,C116,South,Clothing,Jeans,39.99,4.0,0,Mobile Money
+ORD00097,2024-06-07,C198,East,Clothing,Jacket,79.99,2.0,0,Card
+ORD00597,2024-02-19,C076,North,Electronics,Charger,19.99,2.0,0,Card
+ORD00157,2024-11-02,C143,East,Clothing,Jacket,79.99,4.0,0,Mobile Money
+ORD00420,2024-05-10,C186, West ,Clothing,Jeans,39.99,4.0,0,Card
+ORD01166,2024-12-03,C258,East,Books,Cookbook,24.99,4.0,0,Card
+ORD00478,2024-05-18,C269,East,Home,Blender,54.99,5.0,20,Card
+ORD00622,2024-01-16,C101,South,Home,Cushion,12.99,3.0,5,Mobile Money
+ORD00661,2024-06-15,C195,North,Electronics,Headphones,59.99,3.0,5,Card
+ORD01457,2024-11-02,C271,North,Electronics,Speaker,89.99,1.0,0,Card
+ORD00448,2024-11-07,C154,north,Electronics,Speaker,89.99,5.0,0,Mobile Money
+ORD00179,2024-04-10,C228,West,Clothing,Sneakers,64.99,4.0,5,Card
+ORD00391,2024-03-25,C025,South,Clothing,Sneakers,64.99,4.0,0,Card
+ORD01309,2024-01-10,C070,WEST,Electronics,Headphones,59.99,2.0,15,Card
+ORD01224,2024-09-15,C227,West,Home,Blender,54.99,3.0,0,Mobile Money
+ORD01260,2024-10-10,C121,North,Home,Lamp,29.99,2.0,15,Card
+ORD00618,2024-06-25,C268,East,Clothing,Sneakers,64.99,3.0,10,Card
+ORD01261,2024-10-18,C209,West,Home,Lamp,29.99,2.0,15,Card
+ORD01344,2024-03-06,C156,South,Electronics,Speaker,89.99,2.0,15,Bank Transfer
+ORD01014,2024-05-18,C221,SOUTH,Books,Cookbook,24.99,5.0,10,Card
+ORD01499,2024-07-13,C234,South,Home,Lamp,29.99,5.0,0,Card
+ORD00760,2024-12-17,C275,North,Clothing,Sneakers,64.99,4.0,15,Card
+ORD00670,2024-07-28,C074,South,Books,Textbook,69.99,2.0,20,Mobile Money
+ORD00295,2024-02-24,C256,West,Electronics,Speaker,89.99,,20,Mobile Money
+ORD00908,2024-02-15,C056,North,Books,Novel,11.99,3.0,20,Bank Transfer
+ORD00890,2024-11-08,C055, South ,Electronics,Headphones,59.99,2.0,0,Mobile Money
+ORD00089,2024-08-25,C243,north,Home,Lamp,29.99,4.0,0,Mobile Money
+ORD00998,2024-02-02,C040,South,Home,Lamp,29.99,3.0,0,Card
+ORD00950,2024-11-22,C299,South,Books,Novel,11.99,3.0,20,Card
+ORD00589,2024-10-15,C056,East,Clothing,Jeans,39.99,5.0,10,Bank Transfer
+ORD00675,2024-08-16,C037,South,Home,Cushion,12.99,1.0,20,Card
+ORD01407,2024-12-12,C220,East,Electronics,Charger,19.99,5.0,15,Card
+ORD00712,2024-11-03,C158,south,Electronics,Smartwatch,149.99,1.0,15,Mobile Money
+ORD00964,2024-08-08,C020,EAST,Clothing,Jeans,39.99,5.0,15,Card
+ORD00291,2024-07-29,C266,North,Clothing,T-Shirt,14.99,1.0,20,Mobile Money
+ORD01500,2024-10-11,C025,North,Home,Blender,54.99,,0,Card
+ORD00608,2024-01-28,C043,East,Electronics,Speaker,89.99,2.0,20,Mobile Money
+ORD00349,2024-07-04,C166,East,Books,Textbook,69.99,4.0,5,Card
+ORD00705,2024-09-27,C267,North,Clothing,Sneakers,64.99,2.0,0,Cash
+ORD01432,2024-10-04,C079, North ,Books,Cookbook,24.99,2.0,0,Mobile Money
+ORD00706,2024-05-28,C287,North,Home,Lamp,29.99,4.0,20,Mobile Money
+ORD00847,2024-09-20,C280, West ,Electronics,Smartwatch,149.99,2.0,15,Card
+ORD00612,2024-01-05,C200,North,Home,Kettle,34.99,3.0,20,Card
+ORD00459,2024-10-21,C113,North,Clothing,Jacket,79.99,4.0,20,Card
+ORD00376,2024-01-31,C069,north,Clothing,Jacket,79.99,1.0,0,Bank Transfer
+ORD00334,2024-06-04,C129,North,Clothing,Sneakers,64.99,1.0,0,Mobile Money
+ORD01199,2024-05-24,C087,North,Home,Kettle,34.99,5.0,0,Card
+ORD01343,2024-08-17,C073,West,Home,Kettle,34.99,5.0,20,
+ORD01180,2024-06-05,C187,North,Home,Cushion,12.99,2.0,15,Card
+ORD01409,2024-06-05,C133,West,Home,Cushion,12.99,2.0,0,Card
+ORD00579,2024-07-11,C226,East,Books,Textbook,69.99,4.0,10,Card
+ORD00329,2024-07-06,C149,East,Books,Textbook,69.99,5.0,0,Card
+ORD00319,2024-03-21,C231,north,Clothing,Jacket,79.99,3.0,0,Mobile Money
+ORD01169,2024-09-18,C208,North,Clothing,Jeans,39.99,4.0,20,Mobile Money
+ORD01347,2024-09-27,C050,West,Electronics,Speaker,89.99,4.0,0,Mobile Money
+ORD00013,2024-11-18,C137,South,Clothing,Jeans,39.99,5.0,0,Bank Transfer
+ORD00172,2024-02-11,C012,North,Books,Cookbook,24.99,2.0,15,Mobile Money
+ORD00261,2024-11-06,C255,South,Electronics,Charger,19.99,1.0,0,Card
+ORD00839,2024-01-23,C024,North,Books,Novel,11.99,2.0,15,Mobile Money
+ORD00880,2024-01-08,C051,East,Clothing,Jeans,39.99,2.0,0,Mobile Money
+ORD01472,2024-11-02,C049,South,Clothing,Sneakers,64.99,3.0,0,Card
+ORD00139,2024-12-01,C152,south,Clothing,Jacket,79.99,3.0,0,Mobile Money
+ORD00550,2024-01-20,C019,south,Clothing,Sneakers,64.99,4.0,20,Card
+ORD01188,2024-02-21,C019,East,Home,Blender,54.99,1.0,10,Card
+ORD00865,2024-10-09,C219,East,Books,Cookbook,24.99,1.0,10,Mobile Money
+ORD01023,2024-07-02,C020,North,Electronics,Smartwatch,149.99,2.0,10,Cash
+ORD00559,2024-05-04,C008,East,Electronics,Speaker,89.99,1.0,5,Mobile Money
+ORD00140,2024-07-09,C263,North,Home,Blender,54.99,5.0,0,Mobile Money
+ORD01329,2024-08-12,C232,North,Home,Kettle,34.99,5.0,15,Cash
+ORD01377,2024-05-15,C173,South,Home,Kettle,34.99,4.0,10,Card
+ORD00225,2024-10-16,C136, North ,Home,Kettle,34.99,3.0,15,Card
+ORD00600,2024-12-08,C167,East,Clothing,Jacket,79.99,3.0,0,Mobile Money
+ORD00410,2024-10-02,C183,East,Home,Cushion,12.99,1.0,0,Mobile Money
+ORD00326,2024-04-09,C289,South,Electronics,Charger,19.99,1.0,0,Mobile Money
+ORD00300,2024-03-15,C214,West,Electronics,Speaker,89.99,3.0,15,Bank Transfer
+ORD00905,2024-08-20,C105,north,Clothing,Jeans,39.99,1.0,0,Card
+ORD00931,2024-09-29,C289,South,Books,Textbook,69.99,3.0,0,Cash
+ORD01189,2024-05-13,C270,South,Clothing,T-Shirt,14.99,3.0,10,Card
+ORD01410,2024-01-06,C225,East,Electronics,Charger,19.99,2.0,10,Card
+ORD00967,2024-06-01,C018,East,Clothing,Jacket,79.99,2.0,5,Card
+ORD01008,2024-06-24,C139,north,Clothing,Jacket,79.99,2.0,5,Cash
+ORD00574,2024-07-31,C104,South,Books,Cookbook,24.99,5.0,20,Card
+ORD00504,2024-04-20,C127,West,Clothing,Jeans,39.99,1.0,20,Card
+ORD00825,2024-05-24,C041,West,Electronics,Headphones,59.99,1.0,20,Card
+ORD00004,2024-08-16,C065,East,Clothing,T-Shirt,14.99,2.0,10,Card
+ORD00778,2024-08-07,C235,south,Clothing,Jacket,79.99,5.0,15,Cash
+ORD00468,2024-05-27,C159,east,Home,Kettle,34.99,4.0,10,Card
+ORD00322,2024-02-22,C197,North,Home,Cushion,12.99,5.0,0,Cash
+ORD00006,2024-03-26,C029,south,Books,Novel,11.99,3.0,0,Cash
+ORD00994,2024-10-31,C294,North,Clothing,Jacket,79.99,3.0,15,Card
+ORD00548,2024-04-29,C109,South,Clothing,Jacket,79.99,4.0,10,Card
+ORD00765,2024-08-11,C072,South,Clothing,Jacket,79.99,4.0,0,Card
+ORD00040,2024-08-11,C113,North,Clothing,Sneakers,64.99,1.0,0,Card
+ORD00543,2024-04-06,C279,West,Electronics,Headphones,59.99,1.0,0,Mobile Money
+ORD00243,2024-11-21,C067,West,Clothing,Sneakers,64.99,2.0,0,Mobile Money
+ORD00137,2024-02-09,C218,East,Electronics,Headphones,59.99,3.0,0,Card
+ORD01203,2024-07-25,C221,North,Books,Novel,11.99,1.0,0,Cash
+ORD00616,2024-08-21,C277,north,Clothing,T-Shirt,14.99,3.0,0,Mobile Money
+ORD01122,2024-03-22,C108,North,Electronics,Headphones,59.99,1.0,0,Card
+ORD01103,2024-11-20,C225,South,Electronics,Charger,19.99,2.0,10,Mobile Money
+ORD01486,2024-12-25,C021,South,Clothing,Jeans,39.99,1.0,0,Card
+ORD01385,2024-11-09,C062,West,Electronics,Charger,19.99,1.0,0,Mobile Money
+ORD00582,2024-12-02,C005,West,Clothing,Jeans,39.99,3.0,0,Card
+ORD01495,2024-08-01,C157,north,Home,Kettle,34.99,2.0,15,Card
+ORD00807,2024-06-23,C206,East,Electronics,Speaker,89.99,4.0,10,Card
+ORD01408,2024-05-08,C049,South,Clothing,Sneakers,64.99,1.0,0,Mobile Money
+ORD00377,2024-11-03,C262,West,Books,Textbook,69.99,4.0,10,Card
+ORD00315,2024-06-13,C281,West,Electronics,Speaker,89.99,4.0,15,Cash
+ORD00443,2024-04-04,C300,West,Home,Lamp,29.99,5.0,20,Bank Transfer
+ORD00320,2024-02-06,C167,West,Clothing,Jeans,39.99,5.0,5,Cash
+ORD01151,2024-04-09,C255,South,Electronics,Charger,19.99,4.0,20,Card
+ORD00812,2024-01-15,C097,West,Electronics,Smartwatch,149.99,5.0,0,Mobile Money
+ORD01147,2024-07-25,C072,East,Clothing,Jeans,39.99,2.0,20,Mobile Money
+ORD00425,2024-06-11,C025,West,Clothing,Jacket,79.99,1.0,0,Mobile Money
+ORD00554,2024-09-16,C031,North,Books,Textbook,69.99,1.0,15,Card
+ORD00595,2024-11-19,C216,East,Clothing,T-Shirt,14.99,4.0,0,Card
+ORD01253,2024-02-16,C032,East,Home,Kettle,34.99,,20,Mobile Money
+ORD00671,2024-07-22,C030,South,Books,Cookbook,24.99,2.0,0,Card
+ORD00788,2024-04-13,C003,East,Electronics,Smartwatch,149.99,5.0,0,Mobile Money
+ORD01235,2024-12-19,C188,South,Electronics,Smartwatch,149.99,1.0,0,Mobile Money
+ORD00680,2024-05-05,C108,East,Clothing,Jacket,79.99,3.0,0,Mobile Money
+ORD00228,2024-06-26,C134,West,Clothing,Jeans,39.99,4.0,5,Mobile Money
+ORD01320,2024-08-05,C156,South,Home,Lamp,29.99,,15,Bank Transfer
+ORD00904,2024-10-09,C042,West,Home,Cushion,12.99,1.0,15,Card
+ORD01000,2024-06-18,C142,south,Electronics,Charger,19.99,4.0,5,Card
+ORD01179,2024-08-19,C027,East,Home,Lamp,29.99,3.0,10,Card
+ORD00067,2024-02-26,C229,West,Electronics,Headphones,59.99,5.0,0,Mobile Money
+ORD00394,2024-06-21,C080,East,Home,Blender,54.99,2.0,5,Cash
+ORD00580,2024-04-16,C246,North,Clothing,Sneakers,64.99,1.0,0,Card
+ORD01010,2024-09-03,C169,west,Clothing,Jeans,39.99,1.0,0,Bank Transfer
+ORD00212,2024-10-19,C007,south,Electronics,Charger,19.99,3.0,0,Mobile Money
+ORD01175,2024-12-19,C289,east,Home,Cushion,12.99,5.0,0,Card
+ORD00800,2024-08-29,C218,south,Clothing,Jacket,79.99,5.0,5,Mobile Money
+ORD00537,2024-11-18,C055,WEST,Home,Blender,54.99,2.0,0,Cash
+ORD00850,2024-03-29,C039,north,Electronics,Speaker,89.99,4.0,0,Cash
+ORD00949,2024-12-25,C153,East,Electronics,Smartwatch,149.99,,0,Bank Transfer
+ORD00086,2024-02-10,C183,West,Electronics,Speaker,89.99,4.0,0,Card
+ORD01369,2024-07-05,C083,South,Clothing,Jeans,39.99,5.0,20,Mobile Money
+ORD00273,2024-11-30,C241,east,Electronics,Headphones,59.99,4.0,15,Card
+ORD01133,2024-03-29,C040,West,Electronics,Headphones,59.99,,5,Card
+ORD00866,2024-12-23,C210,South,Books,Cookbook,24.99,1.0,0,Cash
+ORD01463,2024-04-06,C083,south,Home,Kettle,34.99,4.0,20,Cash
+ORD00631,2024-06-16,C180,West,Electronics,Headphones,59.99,3.0,10,Mobile Money
+ORD01383,2024-05-20,C130,East,Clothing,T-Shirt,14.99,1.0,10,Card
+ORD01419,2024-07-12,C271,SOUTH,Clothing,T-Shirt,14.99,5.0,5,Card
+ORD01281,2024-11-21,C266,South,Clothing,Sneakers,64.99,2.0,10,Mobile Money
+ORD00274,2024-01-25,C173,East,Home,Blender,54.99,4.0,0,Cash
+ORD00758,2024-10-06,C106,North,Home,Cushion,12.99,5.0,10,Card
+ORD00363,2024-11-05,C242,WEST,Electronics,Charger,19.99,2.0,10,Mobile Money
+ORD00623,2024-02-20,C153,north,Electronics,Headphones,59.99,1.0,5,Card
+ORD00003,2024-05-11,C081,West,Books,Novel,11.99,2.0,5,Card
+ORD00007,2024-03-16,C016,east,Home,Blender,54.99,5.0,5,Card
+ORD00312,2024-01-24,C174,South,Electronics,Speaker,89.99,5.0,15,Card
+ORD00678,2024-01-22,C266,North,Electronics,Speaker,89.99,1.0,0,Card
+ORD00666,2024-06-24,C077,South,Clothing,Jacket,79.99,2.0,20,Card
+ORD00959,2024-05-04,C059,West,Clothing,Jacket,79.99,4.0,0,Card
+ORD01498,2024-01-23,C251,West,Electronics,Smartwatch,149.99,3.0,0,Card
+ORD00216,2024-10-06,C233,North,Electronics,Smartwatch,149.99,1.0,10,Card
+ORD01030,2024-12-21,C018,South,Clothing,T-Shirt,14.99,2.0,10,
+ORD00028,2024-04-02,C060, West ,Electronics,Headphones,59.99,1.0,10,Card
+ORD01095,2024-08-08,C023,West,Electronics,Charger,19.99,4.0,10,Card
+ORD00900,2024-09-23,C264,North,Electronics,Speaker,89.99,2.0,10,Mobile Money
+ORD00692,2024-02-25,C076,East,Clothing,Sneakers,64.99,3.0,20,Card
+ORD00639,2024-10-28,C260,North,Clothing,T-Shirt,14.99,2.0,5,Card
+ORD00768,2024-10-09,C157,east,Home,Lamp,29.99,3.0,15,Cash
+ORD00846,2024-08-22,C237,South,Electronics,Headphones,59.99,3.0,0,Cash
+ORD00625,2024-06-08,C128,West,Home,Blender,54.99,3.0,0,Cash
+ORD00869,2024-07-22,C221,North,Electronics,Smartwatch,149.99,1.0,5,Cash
+ORD00257,2024-11-06,C169,East,Electronics,Speaker,89.99,5.0,0,Mobile Money
+ORD00026,2024-09-03,C231,West,Clothing,Jacket,79.99,1.0,0,Mobile Money
+ORD00337,2024-09-14,C299,North,Books,Cookbook,24.99,5.0,5,Card
+ORD00573,2024-08-29,C042,East,Clothing,Sneakers,64.99,5.0,20,Card
+ORD00048,2024-12-02,C043,South,Books,Cookbook,24.99,2.0,10,Card
+ORD00107,2024-03-15,C186,NORTH,Electronics,Speaker,89.99,4.0,15,Mobile Money
+ORD00350,2024-12-05,C121,West,Electronics,Speaker,89.99,2.0,5,Card
+ORD00056,2024-12-26,C223,North,Books,Cookbook,24.99,2.0,10,Card
+ORD00827,2024-07-19,C038,West,Electronics,Headphones,59.99,4.0,10,Mobile Money
+ORD00214,2024-01-23,C076,South,Home,Cushion,12.99,5.0,0,Card
+ORD00121,2024-01-30,C089,South,Electronics,Charger,19.99,4.0,0,Bank Transfer
+ORD00889,2024-06-04,C004,West,Electronics,Speaker,89.99,3.0,15,Cash
+ORD00985,2024-03-26,C156,West,Books,Textbook,69.99,4.0,0,Card
+ORD00073,2024-02-28,C049,East,Electronics,Speaker,89.99,4.0,5,Card
+ORD00837,2024-08-13,C151,South,Home,Lamp,29.99,4.0,0,Cash
+ORD00875,2024-08-31,C297,East,Electronics,Charger,19.99,4.0,0,Card
+ORD00046,2024-02-22,C228,South,Clothing,T-Shirt,14.99,2.0,5,Cash
+ORD01346,2024-10-22,C108,West,Home,Lamp,29.99,5.0,0,Card
+ORD00524,2024-12-28,C046,North,Electronics,Charger,19.99,5.0,15,Cash
+ORD00888,2024-09-06,C173,East,Home,Lamp,29.99,1.0,20,Card
+ORD00809,2024-10-27,C015,South,Books,Textbook,69.99,4.0,10,Card
+ORD00883,2024-10-09,C174,West,Clothing,T-Shirt,14.99,5.0,20,Card
+ORD00813,2024-05-07,C096,North,Clothing,Sneakers,64.99,2.0,20,Cash
+ORD00534,2024-08-10,C087,East,Clothing,T-Shirt,14.99,4.0,5,Card
+ORD01152,2024-04-05,C100,North,Clothing,T-Shirt,14.99,4.0,15,Card
+ORD00604,2024-10-16,C249,South,Clothing,Jacket,79.99,2.0,20,
+ORD00466,2024-11-24,C210,East,Home,Blender,54.99,5.0,0,Bank Transfer
+ORD01162,2024-10-09,C149,South,Clothing,T-Shirt,14.99,1.0,10,Card
+ORD01297,2024-01-03,C176,South,Home,Lamp,29.99,1.0,0,Card
+ORD00821,2024-07-07,C019, North ,Electronics,Speaker,89.99,4.0,20,Mobile Money
+ORD00968,2024-07-31,C171,east,Clothing,T-Shirt,14.99,2.0,0,Mobile Money
+ORD00061,2024-08-08,C206,West,Clothing,Jacket,79.99,4.0,5,Card
+ORD00906,2024-08-02,C002, East ,Books,Textbook,69.99,4.0,15,Card
+ORD00093,2024-01-07,C214,East,Electronics,Smartwatch,149.99,2.0,0,Card
+ORD00667,2024-02-15,C053,south,Books,Textbook,69.99,3.0,0,Bank Transfer
+ORD00721,2024-06-04,C029,South,Home,Blender,54.99,,0,Mobile Money
+ORD00195,2024-09-27,C057,West,Home,Kettle,34.99,1.0,0,Cash
+ORD00281,2024-10-09,C223,East,Clothing,T-Shirt,14.99,3.0,10,Card
+ORD00696,2024-11-19,C219,East,Clothing,Sneakers,64.99,1.0,0,
+ORD00360,2024-09-01,C274,East,Clothing,Sneakers,64.99,1.0,15,Card
+ORD00520,2024-08-14,C048,SOUTH,Home,Lamp,29.99,4.0,0,Cash
+ORD01126,2024-07-07,C280,East,Electronics,Charger,19.99,4.0,0,Cash
+ORD00786,2024-04-17,C262,East,Clothing,Sneakers,64.99,1.0,20,Mobile Money
+ORD00183,2024-09-30,C292,South,Clothing,Jeans,39.99,1.0,5,Card
+ORD01120,2024-07-20,C242,South,Home,Blender,54.99,1.0,5,Cash
+ORD00111,2024-09-09,C001,North,Books,Textbook,69.99,5.0,0,Card
+ORD00043,2024-11-17,C069,East,Electronics,Charger,19.99,3.0,0,Mobile Money
+ORD01439,2024-03-17,C115,East,Electronics,Smartwatch,149.99,5.0,10,Card
+ORD00205,2024-04-01,C154,East,Clothing,Sneakers,64.99,2.0,10,Mobile Money
+ORD00840,2024-07-30,C209,South,Electronics,Speaker,89.99,1.0,0,Mobile Money
+ORD00053,2024-02-20,C088,south,Clothing,Jeans,39.99,4.0,0,Cash
+ORD00546,2024-12-05,C155,West,Home,Cushion,12.99,4.0,15,Card
+ORD01121,2024-05-02,C024,South,Home,Cushion,12.99,1.0,20,Bank Transfer
+ORD00915,2024-12-08,C101,West,Electronics,Headphones,59.99,5.0,5,Card
+ORD00943,2024-02-29,C011,South,Clothing,Sneakers,64.99,1.0,10,
+ORD01369,2024-07-05,C083,South,Clothing,Jeans,39.99,5.0,20,Mobile Money
+ORD00184,2024-09-26,C029,East,Clothing,Sneakers,64.99,3.0,0,Card
+ORD00138,2024-08-05,C031,South,Electronics,Charger,19.99,4.0,0,Mobile Money
+ORD01138,2024-04-09,C046,East,Electronics,Charger,19.99,1.0,20,Mobile Money
+ORD00081,2024-03-12,C074,West,Clothing,Jeans,39.99,4.0,0,Cash
+ORD01230,2024-01-02,C233,South,Electronics,Smartwatch,149.99,4.0,0,Card
+ORD00106,2024-04-26,C181,East,Electronics,Charger,19.99,3.0,5,Card
+ORD00542,2024-06-14,C069,North,Books,Cookbook,24.99,2.0,0,Cash
+ORD00755,2024-05-12,C024,West,Home,Kettle,34.99,2.0,5,Card
+ORD00481,2024-09-24,C261,South,Books,Novel,11.99,1.0,5,Card
+ORD00166,2024-07-05,C184,South,Electronics,Charger,19.99,4.0,5,Card
+ORD00249,2024-01-08,C078,South,Books,Textbook,69.99,5.0,0,Cash
+ORD00308,2024-10-03,C066,South,Home,Kettle,34.99,2.0,5,Mobile Money
+ORD00447,2024-12-19,C178,South,Electronics,Charger,19.99,3.0,20,Mobile Money
+ORD01413,2024-08-31,C250,east,Electronics,Headphones,59.99,3.0,20,Mobile Money
+ORD00335,2024-12-29,C079,North,Electronics,Speaker,89.99,4.0,15,Card
+ORD00098,2024-06-27,C286,South,Clothing,T-Shirt,14.99,4.0,5,Card
+ORD01464,2024-08-14,C283,north,Books,Textbook,69.99,4.0,10,Mobile Money
+ORD00738,2024-03-18,C293,North,Home,Kettle,34.99,2.0,15,Mobile Money
+ORD00856,2024-01-28,C256,North,Home,Blender,54.99,2.0,15,Mobile Money
+ORD00963,2024-01-30,C155,West,Electronics,Smartwatch,149.99,3.0,5,Bank Transfer
+ORD00103,2024-02-27,C290,South,Electronics,Charger,19.99,3.0,20,Mobile Money
+ORD00435,2024-08-08,C206,West,Electronics,Smartwatch,149.99,1.0,15,Mobile Money
+ORD00075,2024-03-17,C094,East,Clothing,Jeans,39.99,4.0,20,Mobile Money
+ORD01360,2024-02-06,C193,west,Home,Kettle,34.99,1.0,0,Card
+ORD01263,2024-11-02,C109,East,Home,Lamp,29.99,3.0,5,Card
+ORD01379,2024-06-06,C034,South,Clothing,T-Shirt,14.99,3.0,0,Card
+ORD00303,2024-06-20,C172,North,Electronics,Smartwatch,149.99,5.0,0,Mobile Money
+ORD01313,2024-12-27,C122,North,Home,Cushion,12.99,1.0,0,Card
+ORD01282,2024-10-01,C068,North,Clothing,Jacket,79.99,2.0,5,Card
+ORD01241,2024-04-25,C085,West,Books,Cookbook,24.99,4.0,0,Mobile Money
+ORD00763,2024-02-06,C139,East,Home,Cushion,12.99,4.0,20,Cash
+ORD00734,2024-07-18,C094,South,Electronics,Headphones,59.99,1.0,0,Bank Transfer
+ORD00389,2024-11-16,C281,North,Clothing,T-Shirt,14.99,3.0,10,Bank Transfer
+ORD00236,2024-12-28,C103,West,Electronics,Headphones,59.99,5.0,0,Card
+ORD01264,2024-11-13,C295,North,Electronics,Smartwatch,149.99,1.0,0,Mobile Money
+ORD00268,2024-03-08,C001,West,Electronics,Smartwatch,149.99,4.0,15,Mobile Money
+ORD00306,2024-11-27,C291,South,Clothing,Sneakers,64.99,3.0,0,Mobile Money
+ORD00808,2024-06-26,C068,West,Electronics,Charger,19.99,2.0,0,Mobile Money
+ORD00118,2024-05-31,C141,North,Home,Kettle,34.99,3.0,20,Bank Transfer
+ORD01229,2024-10-14,C240,East,Clothing,Jeans,39.99,,15,Card
+ORD00674,2024-04-19,C066, East ,Electronics,Headphones,59.99,4.0,10,Bank Transfer
+ORD00250,2024-04-09,C120, South ,Home,Lamp,29.99,4.0,10,Card
+ORD01107,2024-08-27,C153,South,Clothing,Jeans,39.99,3.0,0,Card
+ORD01092,2024-06-08,C014,West,Electronics,Headphones,59.99,2.0,10,Card
+ORD00072,2024-11-17,C279,North,Electronics,Speaker,89.99,1.0,0,Card
+ORD00095,2024-10-04,C179,South,Electronics,Headphones,59.99,2.0,5,Mobile Money
+ORD01036,2024-06-25,C140,West,Home,Cushion,12.99,5.0,15,Card
+ORD00034,2024-02-20,C072,South,Clothing,Jacket,79.99,2.0,15,
+ORD01115,2024-10-16,C032,North,Electronics,Smartwatch,149.99,3.0,15,Mobile Money
+ORD00449,2024-11-12,C261,North,Home,Cushion,12.99,4.0,0,Cash
+ORD00446,2024-01-12,C151,West,Books,Textbook,69.99,1.0,10,Card
+ORD00772,2024-03-09,C173,North,Electronics,Charger,19.99,,0,Card
+ORD00717,2024-06-02,C024,South,Electronics,Charger,19.99,3.0,15,Mobile Money
+ORD00907,2024-03-10,C005,East,Home,Lamp,29.99,1.0,15,Mobile Money
+ORD01243,2024-08-18,C156,South,Clothing,T-Shirt,14.99,5.0,5,Card
+ORD01177,2024-02-13,C111, East ,Clothing,Jacket,79.99,5.0,0,Card
+ORD01047,2024-04-06,C212,West,Books,Novel,11.99,4.0,20,Card
+ORD00078,2024-01-31,C111,West,Clothing,T-Shirt,14.99,4.0,0,Card
+ORD00085,2024-12-18,C204,West,Electronics,Speaker,89.99,3.0,5,Cash
+ORD01160,2024-12-17,C124,South,Clothing,Sneakers,64.99,3.0,0,Mobile Money
+ORD00083,2024-09-22,C020,East,Books,Novel,11.99,4.0,0,Mobile Money
+ORD00458,2024-04-22,C289,north,Electronics,Charger,19.99,2.0,20,Card
+ORD00939,2024-12-22,C125,West,Electronics,Headphones,59.99,4.0,5,Mobile Money
+ORD00677,2024-12-24,C201,south,Electronics,Smartwatch,149.99,5.0,15,Mobile Money
+ORD01005,2024-07-08,C052,South,Clothing,Jeans,39.99,1.0,0,Bank Transfer
+ORD01090,2024-08-29,C023,South,Electronics,Smartwatch,149.99,5.0,0,Card
+ORD00437,2024-10-01,C059,South,Home,Cushion,12.99,2.0,5,Card
+ORD00771,2024-09-10,C159,North,Home,Blender,54.99,1.0,15,Card
+ORD00645,2024-12-10,C283,North,Books,Novel,11.99,5.0,0,Cash
+ORD00842,2024-02-01,C230, East ,Books,Cookbook,24.99,1.0,20,Card
+ORD00926,2024-08-24,C149,East,Electronics,Charger,19.99,3.0,0,Card
+ORD01210,2024-10-23,C094,South,Electronics,Charger,19.99,1.0,0,Mobile Money
+ORD00405,2024-07-29,C270,West,Electronics,Smartwatch,149.99,2.0,0,Card
+ORD01323,2024-07-10,C238,South,Electronics,Charger,19.99,1.0,0,Card
+ORD01214,2024-11-22,C206,east,Clothing,Sneakers,64.99,4.0,0,Mobile Money
+ORD01099,2024-09-27,C167,West,Books,Cookbook,24.99,2.0,15,Mobile Money
+ORD00105,2024-06-13,C129,east,Home,Cushion,12.99,3.0,20,Bank Transfer
+ORD00610,2024-11-20,C127,North,Electronics,Headphones,59.99,5.0,0,Card
+ORD01405,2024-09-20,C137,East,Clothing,Jacket,79.99,2.0,15,Card
+ORD00689,2024-08-09,C244,North,Clothing,Jacket,79.99,4.0,0,Card
+ORD00969,2024-03-14,C128,South,Electronics,Charger,19.99,2.0,0,Cash
+ORD01332,2024-10-23,C158,North,Home,Cushion,12.99,3.0,15,Card
+ORD00063,2024-10-04,C289,East,Books,Novel,11.99,4.0,20,Bank Transfer
+ORD00282,2024-03-13,C101,East,Electronics,Smartwatch,149.99,5.0,0,Card
+ORD00779,2024-11-29,C060,South,Electronics,Headphones,59.99,1.0,10,Card
+ORD01387,2024-02-21,C289,South,Clothing,Sneakers,64.99,2.0,0,Mobile Money
+ORD00239,2024-09-25,C042,South,Electronics,Speaker,89.99,4.0,0,Cash
+ORD00224,2024-11-27,C213,East,Clothing,Sneakers,64.99,4.0,15,Mobile Money
+ORD00146,2024-11-14,C188,East,Books,Cookbook,24.99,3.0,20,Card
+ORD01418,2024-05-25,C059,South,Clothing,Jeans,39.99,2.0,10,Card
+ORD00374,2024-05-10,C019,West,Electronics,Speaker,89.99,2.0,0,Bank Transfer
+ORD01246,2024-10-20,C298,North,Home,Blender,54.99,3.0,20,Mobile Money
+ORD00119,2024-10-13,C111,East,Home,Kettle,34.99,2.0,0,
+ORD01142,2024-01-17,C201, East ,Home,Lamp,29.99,1.0,5,Card
+ORD00251,2024-12-28,C269,West,Electronics,Smartwatch,149.99,5.0,0,Mobile Money
+ORD01465,2024-06-24,C115,East,Home,Blender,54.99,1.0,10,Bank Transfer
+ORD01226,2024-11-14,C292,South,Clothing,T-Shirt,14.99,2.0,0,Mobile Money
+ORD01097,2024-08-31,C246,East,Electronics,Smartwatch,149.99,5.0,20,Card
+ORD00010,2024-02-14,C233,South,Books,Textbook,69.99,1.0,5,Cash
+ORD00450,2024-04-30,C134,East,Electronics,Headphones,59.99,5.0,0,Card
+ORD01173,2024-08-05,C252,North,Clothing,Jacket,79.99,1.0,15,Cash
+ORD00709,2024-08-16,C158,West,Home,Kettle,34.99,5.0,5,Card
+ORD00256,2024-05-01,C180,South,Electronics,Speaker,89.99,1.0,0,Card
+ORD00594,2024-09-19,C055,South,Electronics,Charger,19.99,2.0,15,Card
+ORD00390,2024-08-30,C145,North,Electronics,Smartwatch,149.99,3.0,0,Card
+ORD01043,2024-12-16,C076,North,Clothing,T-Shirt,14.99,5.0,0,Mobile Money
+ORD01218,2024-11-05,C004, East ,Electronics,Headphones,59.99,3.0,20,Card
+ORD00558,2024-10-01,C028,North,Electronics,Charger,19.99,5.0,0,Card
+ORD01350,2024-03-21,C193,west,Electronics,Smartwatch,149.99,2.0,15,Mobile Money
+ORD00859,2024-07-31,C166,West,Books,Textbook,69.99,1.0,15,Card
+ORD00461,2024-12-31,C013,South,Electronics,Smartwatch,149.99,3.0,0,Bank Transfer
+ORD00724,2024-04-27,C032,North,Electronics,Charger,19.99,1.0,5,Mobile Money
+ORD01401,2024-05-17,C047,East,Books,Textbook,69.99,3.0,0,Card
+ORD00145,2024-07-04,C236,South,Electronics,Headphones,59.99,2.0,10,Mobile Money
+ORD00502,2024-09-21,C041, North ,Electronics,Charger,19.99,1.0,15,Card
+ORD01113,2024-10-01,C217,West,Electronics,Speaker,89.99,2.0,0,Mobile Money
+ORD00740,2024-06-18,C164,South,Electronics,Charger,19.99,1.0,15,Card
+ORD01404,2024-11-19,C220,North,Electronics,Headphones,59.99,1.0,10,Card
+ORD00732,2024-08-31,C075,East,Electronics,Speaker,89.99,4.0,0,Card
+ORD00540,2024-03-22,C106,East,Clothing,Jeans,39.99,2.0,0,Mobile Money
+ORD00178,2024-06-09,C157,East,Electronics,Speaker,89.99,3.0,5,Mobile Money
+ORD01467,2024-05-02,C143,south,Clothing,Jacket,79.99,5.0,0,Card
+ORD00698,2024-01-30,C110,East,Clothing,T-Shirt,14.99,3.0,5,Card
+ORD01390,2024-04-22,C280,West,Books,Novel,11.99,,10,Card
+ORD01316,2024-10-22,C293,West,Clothing,Jacket,79.99,5.0,0,Mobile Money
+ORD00923,2024-07-23,C103,West,Electronics,Charger,19.99,1.0,10,Mobile Money
+ORD00919,2024-01-13,C258,South,Clothing,T-Shirt,14.99,3.0,0,Mobile Money
+ORD00713,2024-05-24,C112,North,Clothing,Jeans,39.99,4.0,0,Card
+ORD00008,2024-05-20,C063,West,Books,Textbook,69.99,5.0,0,Mobile Money
+ORD00882,2024-04-10,C076,West,Electronics,Smartwatch,149.99,1.0,10,Mobile Money
+ORD00668,2024-06-30,C148,East,Books,Cookbook,24.99,1.0,0,Bank Transfer
+ORD01176,2024-05-19,C234, West ,Clothing,Jeans,39.99,2.0,0,Mobile Money
+ORD00358,2024-09-19,C023,West,Home,Lamp,29.99,3.0,20,Bank Transfer
+ORD00784,2024-05-12,C233,South,Books,Cookbook,24.99,5.0,0,Card
+ORD00736,2024-10-05,C167,North,Electronics,Smartwatch,149.99,4.0,0,Cash
+ORD00330,2024-03-26,C038,South,Electronics,Speaker,89.99,1.0,15,Card
+ORD01211,2024-07-26,C228, South ,Electronics,Smartwatch,149.99,3.0,5,Cash
+ORD01164,2024-11-07,C126,south,Electronics,Smartwatch,149.99,4.0,5,Mobile Money
+ORD01132,2024-09-13,C181,South,Clothing,T-Shirt,14.99,4.0,10,Cash
+ORD00259,2024-02-28,C055,West,Electronics,Speaker,89.99,3.0,0,Card
+ORD01191,2024-11-28,C002,East,Home,Blender,54.99,2.0,10,Card
+ORD00373,2024-11-12,C041,South,Electronics,Smartwatch,149.99,5.0,0,Card
+ORD01118,2024-06-18,C279,East,Clothing,Sneakers,64.99,4.0,0,Card
+ORD01058,2024-10-04,C246,east,Home,Cushion,12.99,4.0,10,Card
+ORD00143,2024-05-22,C038,South,Clothing,T-Shirt,14.99,3.0,0,Card
+ORD00526,2024-07-09,C002,West,Electronics,Smartwatch,149.99,1.0,0,Card
+ORD01415,2024-03-20,C299,East,Home,Cushion,12.99,5.0,0,Card
+ORD00233,2024-10-04,C102,South,Books,Novel,11.99,5.0,5,Mobile Money
+ORD01271,2024-09-28,C119,West,Home,Cushion,12.99,3.0,0,Cash
+ORD01443,2024-10-03,C292,South,Clothing,Jeans,39.99,5.0,0,Mobile Money
+ORD00441,2024-06-24,C094, South ,Home,Kettle,34.99,5.0,0,Mobile Money
+ORD00532,2024-08-30,C283,East,Books,Novel,11.99,5.0,5,Card
+ORD01386,2024-11-21,C091,East,Electronics,Smartwatch,149.99,5.0,0,Card
+ORD00227,2024-06-04,C066,south,Electronics,Smartwatch,149.99,4.0,0,Cash
+ORD01048,2024-10-18,C204,East,Electronics,Speaker,89.99,4.0,15,Mobile Money
+ORD00229,2024-03-31,C160,North,Electronics,Speaker,89.99,2.0,0,Mobile Money
+ORD01299,2024-09-19,C037,South,Electronics,Charger,19.99,1.0,15,Bank Transfer
+ORD01317,2024-05-03,C259,north,Clothing,Jacket,79.99,2.0,0,Mobile Money
+ORD00213,2024-05-26,C166,North,Home,Blender,54.99,4.0,15,Card
+ORD00886,2024-02-02,C296,East,Electronics,Charger,19.99,2.0,5,Mobile Money
+ORD00080,2024-02-25,C292,West,Electronics,Smartwatch,149.99,4.0,5,Card
+ORD00149,2024-11-08,C114,North,Home,Blender,54.99,3.0,0,Card
+ORD00815,2024-08-01,C096,South,Electronics,Speaker,89.99,4.0,15,Card
+ORD00924,2024-09-26,C030,East,Books,Textbook,69.99,5.0,0,Cash
+ORD00933,2024-06-29,C183,South,Home,Lamp,29.99,4.0,15,Card
+ORD00672,2024-11-30,C267, East ,Clothing,Sneakers,64.99,2.0,5,
+ORD01171,2024-11-21,C163,East,Electronics,Speaker,89.99,3.0,15,Card
+ORD00556,2024-08-05,C106,North,Electronics,Smartwatch,149.99,5.0,10,Mobile Money
+ORD01367,2024-04-29,C105,West,Electronics,Charger,19.99,3.0,0,Card
+ORD00134,2024-08-04,C198,West,Electronics,Charger,19.99,4.0,0,Card
+ORD01202,2024-12-07,C015,West,Electronics,Smartwatch,149.99,3.0,10,Bank Transfer
+ORD00824,2024-10-30,C235,east,Home,Blender,54.99,3.0,15,Mobile Money
+ORD00409,2024-08-13,C126,South,Books,Cookbook,24.99,1.0,20,Card
+ORD00369,2024-09-21,C111,West,Electronics,Charger,19.99,3.0,10,Card
+ORD00508,2024-12-10,C013,South,Home,Lamp,29.99,1.0,0,Card
+ORD01198,2024-06-08,C185,South,Clothing,Jacket,79.99,1.0,15,Card
+ORD00505,2024-05-30,C050, North ,Clothing,Sneakers,64.99,1.0,15,Card
+ORD01352,2024-02-11,C275,South,Home,Kettle,34.99,5.0,0,Mobile Money
+ORD00348,2024-01-13,C050,South,Clothing,Sneakers,64.99,2.0,0,Cash
+ORD00387,2024-02-22,C077, West ,Clothing,Sneakers,64.99,4.0,0,Card
+ORD00001,2024-11-14,C164,West,Electronics,Speaker,89.99,4.0,0,Card
+ORD00361,2024-04-04,C184, East ,Home,Blender,54.99,3.0,0,Card
+ORD00895,2024-04-14,C176,South,Clothing,Jeans,39.99,2.0,5,Mobile Money
+ORD00829,2024-05-09,C123,south,Books,Textbook,69.99,4.0,0,Card
+ORD01435,2024-11-03,C230,east,Clothing,Sneakers,64.99,2.0,0,Card
+ORD00476,2024-12-31,C267,EAST,Electronics,Headphones,59.99,2.0,0,Mobile Money
+ORD01300,2024-10-01,C290,South,Home,Kettle,34.99,2.0,0,Card
+ORD00058,2024-03-13,C025,South,Books,Novel,11.99,1.0,20,Mobile Money
+ORD00638,2024-01-15,C070,EAST,Clothing,Jacket,79.99,5.0,0,Cash
+ORD01326,2024-01-30,C070,South,Electronics,Charger,19.99,1.0,0,Mobile Money
+ORD01421,2024-10-18,C242, West ,Home,Kettle,34.99,1.0,0,Mobile Money
+ORD00974,2024-11-01,C177,NORTH,Books,Textbook,69.99,3.0,0,Mobile Money
+ORD00173,2024-04-18,C116,South,Electronics,Speaker,89.99,5.0,10,Card
+ORD00451,2024-07-07,C177,West,Home,Lamp,29.99,1.0,15,Card
+ORD00126,2024-03-25,C188,West,Home,Blender,54.99,2.0,5,Mobile Money
+ORD01001,2024-07-12,C189,South,Books,Cookbook,24.99,1.0,10,Cash
+ORD00531,2024-09-13,C238,South,Books,Novel,11.99,4.0,0,Card
+ORD00858,2024-08-30,C200,South,Clothing,Sneakers,64.99,5.0,20,Card
+ORD00714,2024-01-08,C112,West,Home,Cushion,12.99,5.0,0,Card
+ORD00091,2024-03-18,C279,North,Home,Kettle,34.99,4.0,15,Card
+ORD01471,2024-01-04,C027,East,Books,Textbook,69.99,100.0,5,Mobile Money
+ORD00182,2024-12-26,C262,West,Clothing,T-Shirt,14.99,1.0,0,Mobile Money
+ORD00876,2024-04-18,C167,east,Electronics,Headphones,59.99,1.0,0,Card
+ORD01027,2024-04-30,C091,West,Clothing,T-Shirt,14.99,5.0,0,Mobile Money
+ORD00787,2024-11-19,C107,West,Electronics,Speaker,89.99,3.0,0,Cash
+ORD00415,2024-07-13,C036,North,Clothing,Sneakers,64.99,4.0,5,Mobile Money
+ORD00252,2024-05-12,C165,West,Clothing,T-Shirt,14.99,4.0,20,Card
+ORD00070,2024-07-16,C285,South,Books,Novel,11.99,5.0,15,Cash
+ORD00804,2024-01-09,C258,North,Books,Textbook,69.99,5.0,10,Mobile Money
+ORD00132,2024-12-05,C043, South ,Books,Textbook,69.99,2.0,10,Card
+ORD00301,2024-02-24,C293,East,Home,Cushion,12.99,1.0,0,Cash
+ORD01037,2024-05-25,C138,West,Electronics,Charger,19.99,4.0,20,Cash
+ORD00327,2024-01-10,C248,East,Clothing,Jacket,79.99,1.0,5,Mobile Money
+ORD01485,2024-08-22,C192,north,Clothing,Jeans,39.99,2.0,10,Card
+ORD01182,2024-01-12,C107,West,Books,Textbook,69.99,4.0,0,Cash
+ORD00500,2024-03-07,C087,South,Clothing,Sneakers,64.99,2.0,5,Mobile Money
+ORD00342,2024-07-04,C078,North,Electronics,Headphones,59.99,5.0,0,Cash
+ORD00833,2024-05-19,C028,North,Home,Cushion,12.99,1.0,10,Mobile Money
+ORD00365,2024-01-14,C266,East,Books,Cookbook,24.99,4.0,15,Cash
+ORD00496,2024-06-04,C203,EAST,Books,Novel,11.99,5.0,15,Mobile Money
+ORD01447,2024-04-09,C066,East,Clothing,Jeans,39.99,5.0,10,Bank Transfer
+ORD00339,2024-01-19,C160,North,Home,Blender,54.99,3.0,20,Bank Transfer
+ORD00422,2024-03-24,C128,East,Home,Cushion,12.99,1.0,5,Mobile Money
+ORD00165,2024-09-09,C289,North,Home,Lamp,29.99,3.0,0,Bank Transfer
+ORD00029,2024-04-16,C101, West ,Clothing,T-Shirt,14.99,2.0,0,Mobile Money
+ORD00517,2024-01-02,C203,East,Clothing,T-Shirt,14.99,,0,Card
+ORD00194,2024-02-28,C284,West,Books,Textbook,69.99,2.0,5,Card
+ORD01146,2024-11-18,C130,South,Home,Lamp,29.99,1.0,10,Cash
+ORD01381,2024-02-15,C212,North,Electronics,Charger,19.99,5.0,5,Card
+ORD00946,2024-03-26,C159,East,Electronics,Headphones,59.99,3.0,0,Card
+ORD01380,2024-01-15,C282,North,Books,Cookbook,24.99,5.0,0,Cash
+ORD00170,2024-05-13,C078,west,Books,Cookbook,24.99,2.0,0,Mobile Money
+ORD00168,2024-01-04,C147,South,Home,Kettle,34.99,2.0,20,Mobile Money
+ORD00653,2024-06-14,C123,WEST,Clothing,Jacket,79.99,3.0,0,Card
+ORD00174,2024-01-21,C297,south,Books,Novel,11.99,2.0,20,Cash
+ORD00519,2024-06-05,C024,West,Electronics,Headphones,59.99,4.0,0,Cash
+ORD01231,2024-09-15,C254,North,Electronics,Smartwatch,149.99,1.0,20,Mobile Money
+ORD01197,2024-07-29,C196,South,Electronics,Smartwatch,149.99,1.0,5,Mobile Money
+ORD00913,2024-08-28,C106,East,Clothing,Sneakers,64.99,5.0,5,Card
+ORD00492,2024-07-01,C029,East,Books,Cookbook,24.99,4.0,5,Mobile Money
+ORD00954,2024-07-05,C083,East,Electronics,Headphones,59.99,5.0,0,Bank Transfer
+ORD00074,2024-04-25,C162,North,Electronics,Headphones,59.99,4.0,15,Mobile Money
+ORD01272,2024-05-26,C231,South,Electronics,Headphones,59.99,1.0,0,Card
+ORD00588,2024-07-17,C159,WEST,Clothing,Jacket,79.99,4.0,20,Mobile Money
+ORD00751,2024-05-01,C042,North,Electronics,Smartwatch,149.99,4.0,10,Cash
+ORD00658,2024-11-18,C093,East,Electronics,Smartwatch,149.99,4.0,0,Card
+ORD00843,2024-07-03,C086,west,Electronics,Speaker,89.99,4.0,0,Card
+ORD00235,2024-06-19,C082,North,Home,Blender,54.99,2.0,15,Card
+ORD00733,2024-10-22,C019,East,Home,Kettle,34.99,2.0,20,Card
+ORD00215,2024-08-10,C266,North,Books,Novel,11.99,1.0,15,Card
+ORD00163,2024-02-26,C288,West,Books,Novel,11.99,2.0,20,Card
+ORD00133,2024-05-30,C078,South,Electronics,Speaker,89.99,3.0,20,Card
+ORD01119,2024-07-05,C037,South,Clothing,Jeans,39.99,1.0,15,Cash
+ORD00223,2024-01-17,C084,NORTH,Electronics,Speaker,89.99,5.0,15,Bank Transfer
+ORD01245,2024-08-06,C287,East,Home,Cushion,12.99,5.0,0,Mobile Money
+ORD00935,2024-08-14,C287,West,Books,Novel,11.99,2.0,0,Card
+ORD00186,2024-02-06,C185,North,Clothing,Jeans,39.99,,0,Cash
+ORD00042,2024-03-09,C266,South,Books,Cookbook,24.99,4.0,0,Card
+ORD00693,2024-02-26,C185,South,Clothing,T-Shirt,14.99,5.0,20,Cash
+ORD00109,2024-11-17,C241,east,Electronics,Charger,19.99,3.0,20,Card
+ORD00039,2024-10-02,C259,South,Clothing,T-Shirt,14.99,5.0,15,Mobile Money
+ORD00569,2024-12-01,C033,West,Home,Kettle,34.99,2.0,20,Mobile Money
+ORD01273,2024-09-28,C156,West,Electronics,Speaker,89.99,4.0,0,Card
+ORD01286,2024-02-13,C148,East,Home,Blender,54.99,2.0,15,Card
+ORD01462,2024-01-13,C271,North,Books,Textbook,69.99,2.0,10,Mobile Money
+ORD00484,2024-08-10,C049,west,Clothing,Sneakers,64.99,3.0,15,Cash
+ORD00469,2024-02-04,C048,South,Books,Novel,11.99,4.0,0,Mobile Money
+ORD00891,2024-10-15,C069,West,Clothing,Sneakers,64.99,4.0,15,Card
+ORD00948,2024-05-07,C154,East,Clothing,Sneakers,64.99,1.0,10,Mobile Money
+ORD00025,2024-04-18,C070,South,Home,Kettle,34.99,5.0,0,Bank Transfer
+ORD01028,2024-09-22,C041,West,Clothing,Sneakers,64.99,3.0,0,Card
+ORD01209,2024-08-06,C245,West,Electronics,Headphones,59.99,1.0,0,Mobile Money
+ORD00069,2024-07-22,C007,EAST,Clothing,Jeans,39.99,4.0,0,Bank Transfer
+ORD00885,2024-07-11,C078,South,Home,Lamp,29.99,4.0,0,Card
+ORD01284,2024-11-01,C091,East,Home,Blender,54.99,2.0,5,Cash
+ORD00367,2024-07-23,C135,North,Home,Blender,54.99,4.0,0,Card
+ORD00506,2024-03-07,C286,West,Electronics,Smartwatch,149.99,4.0,0,Card
+ORD00851,2024-11-05,C069,south,Electronics,Smartwatch,149.99,5.0,20,Cash
+ORD01335,2024-03-24,C015,South,Clothing,Jeans,39.99,4.0,10,Cash
+ORD00384,2024-06-08,C048,North,Books,Textbook,69.99,4.0,0,Cash
+ORD00735,2024-07-17,C299,West,Home,Kettle,34.99,2.0,0,Card
+ORD00718,2024-01-26,C231,West,Home,Cushion,12.99,1.0,10,Mobile Money
+ORD01355,2024-03-13,C015,EAST,Electronics,Speaker,89.99,3.0,15,Card
+ORD00455,2024-09-10,C072,South,Clothing,Jeans,39.99,1.0,20,Mobile Money
+ORD00265,2024-06-10,C105,West,Electronics,Headphones,59.99,1.0,0,Mobile Money
+ORD00076,2024-02-09,C207,NORTH,Electronics,Charger,19.99,3.0,0,Card
+ORD00445,2024-01-02,C220,East,Home,Blender,54.99,2.0,10,Mobile Money
+ORD00396,2024-02-09,C036,North,Clothing,Jacket,79.99,3.0,10,Bank Transfer
+ORD00177,2024-06-28,C110,North,Electronics,Headphones,59.99,5.0,0,Mobile Money
+ORD01330,2024-12-26,C158,East,Books,Cookbook,24.99,2.0,0,Mobile Money
+ORD01068,2024-11-12,C134, West ,Electronics,Charger,19.99,3.0,0,Card
+ORD01051,2024-08-17,C088,South,Home,Cushion,12.99,5.0,0,Card
+ORD00596,2024-04-29,C091,East,Home,Kettle,34.99,3.0,0,Cash
+ORD00062,2024-01-25,C235,East,Home,Blender,54.99,2.0,0,Card
+ORD00873,2024-05-29,C151,West,Electronics,Smartwatch,149.99,1.0,20,Card
+ORD01135,2024-09-21,C011,East,Home,Kettle,34.99,4.0,15,Card
+ORD01426,2024-06-14,C273,South,Books,Textbook,69.99,,0,Bank Transfer
+ORD00279,2024-11-17,C291,East,Home,Blender,54.99,2.0,0,Cash
+ORD00037,2024-08-29,C231,North,Clothing,Jeans,39.99,3.0,5,Mobile Money
+ORD00663,2024-04-12,C184,East,Electronics,Smartwatch,149.99,2.0,0,Mobile Money
+ORD01371,2024-04-16,C196,South,Books,Textbook,69.99,4.0,20,Mobile Money
+ORD01102,2024-10-24,C072,East,Clothing,Sneakers,64.99,3.0,20,Mobile Money
+ORD00978,2024-06-19,C126, South ,Clothing,Jeans,39.99,4.0,0,Cash
+ORD00739,2024-10-18,C248,West,Electronics,Smartwatch,149.99,1.0,10,Mobile Money
+ORD00192,2024-12-03,C102,East,Clothing,Jacket,79.99,2.0,15,Mobile Money
+ORD00920,2024-10-08,C198,North,Home,Lamp,29.99,1.0,10,Card
+ORD00457,2024-06-08,C204,West,Books,Novel,11.99,5.0,0,Card
+ORD00676,2024-06-24,C256,South,Clothing,Jacket,79.99,2.0,0,Mobile Money
+ORD00761,2024-02-04,C247,west,Clothing,Jacket,79.99,5.0,20,Card
+ORD01372,2024-12-24,C116,West,Books,Textbook,69.99,3.0,0,Bank Transfer
+ORD00729,2024-10-02,C203,South,Clothing,T-Shirt,14.99,4.0,0,Cash
+ORD00413,2024-09-12,C290,North,Home,Kettle,34.99,1.0,15,Mobile Money
+ORD00826,2024-01-21,C157,East,Books,Textbook,69.99,2.0,20,Cash
+ORD00617,2024-07-05,C242,SOUTH,Books,Textbook,69.99,5.0,0,Bank Transfer
+ORD00115,2024-07-12,C196,East,Electronics,Speaker,89.99,1.0,0,Card
+ORD00418,2024-04-07,C125,West,Home,Lamp,29.99,2.0,15,Cash
+ORD01448,2024-02-12,C296,South,Electronics,Smartwatch,149.99,4.0,20,Mobile Money
+ORD00970,2024-05-22,C094,South,Books,Cookbook,24.99,1.0,0,Mobile Money
+ORD00605,2024-10-22,C003,North,Electronics,Speaker,89.99,5.0,5,Mobile Money
+ORD01454,2024-09-17,C071,South,Electronics,Speaker,89.99,4.0,0,Card
+ORD00090,2024-02-17,C284,North,Home,Blender,54.99,5.0,20,Card
+ORD00849,2024-10-04,C131,North,Electronics,Headphones,59.99,2.0,5,Card
+ORD01161,2024-05-20,C085,North,Home,Lamp,29.99,2.0,15,Card
+ORD01453,2024-06-24,C127,West,Electronics,Speaker,89.99,4.0,15,Cash
+ORD00754,2024-02-19,C257,SOUTH,Clothing,Jeans,39.99,3.0,10,Mobile Money
+ORD00499,2024-02-10,C128,West,Clothing,Jacket,79.99,2.0,10,Card
+ORD00012,2024-06-16,C164,West,Clothing,Jacket,79.99,2.0,0,Card
+ORD00397,2024-02-13,C070,south,Clothing,Jacket,79.99,1.0,10,Card
+ORD00285,2024-12-11,C243,south,Home,Lamp,29.99,3.0,20,Bank Transfer
+ORD01067,2024-01-06,C215,South,Clothing,Jeans,39.99,4.0,15,Card
+ORD00691,2024-02-27,C039, East ,Home,Cushion,12.99,4.0,10,Card
+ORD01248,2024-01-29,C143,South,Electronics,Headphones,59.99,4.0,0,Card
+ORD01423,2024-06-18,C021,North,Home,Lamp,29.99,4.0,10,Mobile Money
+ORD00690,2024-06-06,C292,South,Home,Cushion,12.99,3.0,15,Mobile Money
+ORD00852,2024-05-07,C089,South,Clothing,Jeans,39.99,4.0,5,Card
+ORD00160,2024-11-07,C128,South,Electronics,Headphones,59.99,3.0,15,Card
+ORD00896,2024-01-29,C286,North,Electronics,Smartwatch,149.99,4.0,0,Card
+ORD01206,2024-11-07,C230,North,Electronics,Smartwatch,149.99,4.0,10,
+ORD00258,2024-07-31,C160,East,Clothing,Jeans,39.99,3.0,15,Mobile Money
+ORD00336,2024-04-22,C191,east,Home,Lamp,29.99,3.0,15,Cash
+ORD01427,2024-12-29,C066,North,Clothing,Jacket,79.99,1.0,5,Mobile Money
+ORD01040,2024-09-23,C098,South,Electronics,Smartwatch,149.99,2.0,0,Card
+ORD00516,2024-04-01,C097,West,Electronics,Charger,19.99,2.0,5,Mobile Money
+ORD01016,2024-04-26,C245,South,Electronics,Headphones,59.99,2.0,10,Card
+ORD00769,2024-06-15,C076,East,Clothing,Sneakers,64.99,5.0,10,Card
+ORD01336,2024-04-07,C063,SOUTH,Electronics,Speaker,89.99,5.0,10,Card
+ORD00762,2024-05-11,C046,East,Electronics,Headphones,59.99,1.0,15,Card
+ORD01117,2024-06-02,C196,West,Books,Cookbook,24.99,3.0,0,Card
+ORD00522,2024-03-14,C148,East,Clothing,T-Shirt,14.99,1.0,20,Mobile Money
+ORD00023,2024-03-15,C169,West,Books,Cookbook,24.99,2.0,0,Mobile Money
+ORD00357,2024-12-03,C222,West,Electronics,Headphones,59.99,3.0,15,Card
+ORD01291,2024-07-12,C092,East,Home,Lamp,29.99,2.0,20,Cash
+ORD00341,2024-06-13,C259,West,Clothing,T-Shirt,14.99,5.0,0,Mobile Money
+ORD00432,2024-05-08,C059,East,Books,Cookbook,24.99,2.0,15,Mobile Money
+ORD00474,2024-11-05,C165,East,Home,Blender,54.99,4.0,0,Card
+ORD00218,2024-09-06,C299,west,Electronics,Charger,19.99,4.0,15,Mobile Money
+ORD00912,2024-05-14,C194,North,Clothing,Jeans,39.99,4.0,5,Mobile Money
+ORD01222,2024-10-27,C115,West,Home,Kettle,34.99,5.0,10,Bank Transfer
+ORD01012,2024-07-11,C066,East,Clothing,T-Shirt,14.99,5.0,20,Mobile Money
+ORD01479,2024-01-23,C299,South,Electronics,Smartwatch,149.99,5.0,15,Cash
+ORD00094,2024-05-24,C121, South ,Clothing,Jacket,79.99,4.0,0,Mobile Money
+ORD01009,2024-08-25,C190,East,Clothing,Sneakers,64.99,1.0,20,Mobile Money
+ORD01071,2024-12-12,C294,East,Books,Textbook,69.99,5.0,0,Mobile Money
+ORD01093,2024-09-30,C047,South,Books,Textbook,69.99,1.0,0,Card
+ORD00697,2024-04-23,C094,North,Home,Cushion,12.99,5.0,0,Mobile Money
+ORD00997,2024-02-01,C265,East,Home,Cushion,12.99,1.0,20,Card
+ORD00154,2024-09-12,C080,South,Home,Lamp,29.99,1.0,10,Card
+ORD01100,2024-01-27,C030,South,Clothing,Jeans,39.99,5.0,0,Card
+ORD01319,2024-06-25,C005,West,Clothing,T-Shirt,14.99,5.0,10,Mobile Money
+ORD00608,2024-01-28,C043,East,Electronics,Speaker,89.99,2.0,20,Mobile Money
+ORD00790,2024-11-24,C017,North,Home,Lamp,29.99,4.0,5,Bank Transfer
+ORD00581,2024-07-09,C061,east,Home,Cushion,12.99,5.0,0,Card
+ORD00704,2024-08-16,C110,East,Clothing,T-Shirt,14.99,2.0,0,Mobile Money
+ORD01278,2024-03-10,C239,East,Books,Novel,11.99,3.0,5,Card
+ORD00488,2024-07-18,C237,North,Books,Cookbook,24.99,3.0,0,Card
+ORD00560,2024-09-26,C218,West,Home,Kettle,34.99,5.0,10,Bank Transfer
+ORD00802,2024-10-21,C108,West,Home,Kettle,34.99,1.0,5,Bank Transfer
+ORD00513,2024-10-22,C271,South,Clothing,Jacket,79.99,1.0,0,Mobile Money
+ORD00634,2024-02-21,C252,East,Books,Cookbook,24.99,2.0,15,Mobile Money
+ORD01125,2024-04-05,C251,South,Clothing,Jacket,79.99,4.0,5,Mobile Money
+ORD01357,2024-02-01,C129,North,Electronics,Speaker,89.99,4.0,5,Card
+ORD00791,2024-03-30,C081,East,Clothing,Sneakers,64.99,,15,Mobile Money
+ORD00117,2024-09-02,C216,East,Electronics,Smartwatch,149.99,3.0,20,Card
+ORD00741,2024-02-05,C223,South,Books,Textbook,69.99,1.0,0,Card
+ORD01082,2024-08-25,C280,north,Clothing,T-Shirt,14.99,,20,Mobile Money
+ORD00831,2024-09-21,C092,North,Home,Lamp,29.99,5.0,5,Card
+ORD00120,2024-04-05,C232,West,Electronics,Headphones,59.99,2.0,0,Cash
+ORD00657,2024-11-22,C199,East,Clothing,T-Shirt,14.99,4.0,20,Card
+ORD00636,2024-06-29,C146,east,Electronics,Speaker,89.99,5.0,10,Card
+ORD00370,2024-12-11,C212,South,Books,Cookbook,24.99,3.0,20,Card
+ORD00269,2024-05-16,C163,West,Clothing,Sneakers,64.99,5.0,0,Bank Transfer
+ORD00656,2024-03-11,C234,West,Home,Blender,54.99,3.0,0,Cash
+ORD00936,2024-02-14,C191,EAST,Electronics,Headphones,59.99,4.0,0,Mobile Money
+ORD00823,2024-05-20,C106,North,Home,Blender,54.99,1.0,5,Card
+ORD00867,2024-03-10,C263,North,Electronics,Headphones,59.99,2.0,0,Mobile Money
+ORD00047,2024-02-16,C255, North ,Electronics,Charger,19.99,5.0,10,Card
+ORD01310,2024-01-13,C167,West,Books,Novel,11.99,3.0,0,Bank Transfer
+ORD00992,2024-05-01,C262,South,Electronics,Charger,19.99,1.0,10,Mobile Money
+ORD00877,2024-06-29,C288,South,Books,Textbook,69.99,4.0,20,Card
+ORD00774,2024-06-08,C027,East,Clothing,T-Shirt,14.99,5.0,10,Cash
+ORD00052,2024-06-02,C217,East,Electronics,Headphones,59.99,2.0,20,
+ORD00005,2024-06-07,C010,South,Clothing,Jeans,39.99,4.0,20,Card
+ORD01004,2024-04-13,C147,South,Electronics,Smartwatch,149.99,3.0,0,Card
+ORD01321,2024-02-06,C270,East,Electronics,Headphones,59.99,2.0,0,Card
+ORD00264,2024-08-28,C170,North,Books,Novel,11.99,4.0,20,Card
+ORD01200,2024-09-01,C205,North,Clothing,Sneakers,64.99,4.0,0,Card
+ORD01389,2024-08-01,C216,West,Home,Cushion,12.99,4.0,0,Mobile Money
+ORD00444,2024-07-25,C052,North,Electronics,Speaker,89.99,1.0,5,Card
+ORD01003,2024-05-09,C277,West,Home,Blender,54.99,3.0,0,Mobile Money
+ORD01078,2024-11-03,C090,west,Electronics,Speaker,89.99,5.0,5,Bank Transfer
+ORD00838,2024-04-17,C204,East,Electronics,Smartwatch,149.99,,0,Mobile Money
+ORD01359,2024-03-25,C255,South,Electronics,Speaker,89.99,4.0,20,Cash
+ORD00305,2024-09-24,C156,South,Clothing,Jeans,39.99,5.0,5,Card
+ORD01190,2024-03-29,C202,South,Electronics,Headphones,59.99,1.0,5,Mobile Money
+ORD00314,2024-03-29,C123,East,Electronics,Headphones,59.99,5.0,0,Mobile Money
+ORD00150,2024-03-30,C050,east,Home,Lamp,29.99,3.0,5,Bank Transfer
+ORD01149,2024-01-25,C227,South,Books,Cookbook,24.99,4.0,5,Mobile Money
+ORD00575,2024-12-28,C044,SOUTH,Home,Lamp,29.99,5.0,0,
+ORD00051,2024-03-14,C019,North,Electronics,Charger,19.99,1.0,0,Mobile Money
+ORD01324,2024-04-09,C252,South,Books,Cookbook,24.99,1.0,15,Cash
+ORD00727,2024-04-10,C216,south,Clothing,Jeans,39.99,2.0,5,Bank Transfer
+ORD00834,2024-01-25,C076,WEST,Home,Lamp,29.99,4.0,20,Cash
+ORD01116,2024-08-02,C163,West,Home,Kettle,34.99,3.0,20,Bank Transfer
+ORD00471,2024-05-24,C130,North,Home,Blender,54.99,3.0,15,Cash
+ORD00972,2024-05-06,C028,North,Home,Kettle,34.99,4.0,0,Card
+ORD00654,2024-10-10,C176,East,Electronics,Charger,19.99,1.0,5,Card
+ORD00400,2024-08-06,C110,South,Electronics,Smartwatch,149.99,5.0,0,Card
+ORD00512,2024-08-01,C192,South,Home,Kettle,34.99,1.0,10,Card
+ORD00321,2024-05-05,C073,East,Clothing,T-Shirt,14.99,1.0,0,Mobile Money
+ORD00020,2024-11-04,C187,north,Clothing,Sneakers,64.99,3.0,0,Mobile Money
+ORD00685,2024-03-02,C153,East,Home,Kettle,34.99,4.0,5,Card
+ORD00036,2024-05-13,C264,West,Electronics,Speaker,89.99,5.0,5,Card
+ORD00903,2024-03-11,C067,West,Clothing,Sneakers,64.99,1.0,5,Card
+ORD00828,2024-03-14,C070,east,Clothing,Jacket,79.99,5.0,0,Card
+ORD00434,2024-12-12,C297,north,Home,Blender,54.99,2.0,0,Mobile Money
+ORD00408,2024-08-15,C087,North,Home,Cushion,12.99,2.0,0,Card
+ORD00921,2024-07-29,C045,North,Electronics,Speaker,89.99,,15,Bank Transfer
+ORD00538,2024-08-25,C071,North,Electronics,Charger,19.99,4.0,20,Cash
+ORD00759,2024-01-04,C194,North,Clothing,Sneakers,64.99,4.0,5,Card
+ORD01063,2024-02-15,C204,South,Electronics,Charger,19.99,5.0,0,Mobile Money
+ORD00246,2024-01-06,C132,East,Electronics,Speaker,89.99,1.0,0,Bank Transfer
+ORD01128,2024-02-09,C078, North ,Clothing,Sneakers,64.99,2.0,10,Card
+ORD00785,2024-10-19,C069,West,Home,Kettle,34.99,4.0,10,Mobile Money
+ORD00490,2024-04-21,C019,South,Home,Blender,54.99,2.0,20,Mobile Money
+ORD00155,2024-11-29,C279,South,Home,Lamp,29.99,5.0,0,Card
+ORD00962,2024-10-15,C249,West,Clothing,Jacket,79.99,3.0,0,Card
+ORD00854,2024-10-15,C083,East,Electronics,Speaker,89.99,5.0,0,Card
+ORD00626,2024-12-30,C250,East,Electronics,Charger,19.99,2.0,10,Mobile Money
+ORD00686,2024-06-07,C294,East,Clothing,T-Shirt,14.99,3.0,0,Card
+ORD00570,2024-03-04,C154,North,Books,Textbook,69.99,,10,Mobile Money
+ORD01446,2024-03-18,C174,South,Books,Cookbook,24.99,5.0,0,Card
+ORD00018,2024-04-27,C151,East,Clothing,T-Shirt,14.99,1.0,0,Card
+ORD00128,2024-02-17,C088,west,Clothing,Jeans,39.99,2.0,5,Bank Transfer
+ORD01494,2024-07-25,C085,West,Clothing,T-Shirt,14.99,3.0,5,Cash
+ORD00928,2024-09-22,C121,East,Clothing,Sneakers,64.99,5.0,0,Card
+ORD00981,2024-02-21,C139,West,Clothing,Jeans,39.99,1.0,5,Mobile Money
+ORD01490,2024-06-09,C111,North,Clothing,Sneakers,64.99,2.0,0,Card
+ORD00191,2024-09-17,C297,East,Electronics,Charger,19.99,5.0,0,Mobile Money
+ORD01140,2024-09-07,C076,west,Home,Kettle,34.99,2.0,20,Bank Transfer
+ORD00993,2024-03-20,C248,West,Electronics,Headphones,59.99,1.0,0,Bank Transfer
+ORD01484,2024-12-15,C101,South,Clothing,Jeans,39.99,4.0,0,Cash
+ORD01270,2024-07-08,C134,east,Electronics,Headphones,59.99,,0,Bank Transfer
+ORD00607,2024-06-23,C266,West,Clothing,Sneakers,64.99,5.0,0,Mobile Money
+ORD00181,2024-09-01,C277,East,Clothing,Jacket,79.99,3.0,10,Mobile Money
+ORD00302,2024-01-05,C071,North,Clothing,Jacket,79.99,3.0,15,Cash
+ORD00497,2024-07-05,C033,West,Clothing,Jacket,79.99,4.0,0,Card
+ORD01311,2024-07-21,C171,East,Home,Lamp,29.99,4.0,15,Card
+ORD01275,2024-11-25,C156, South ,Books,Novel,11.99,4.0,0,Mobile Money
+ORD01353,2024-08-29,C253,East,Electronics,Charger,19.99,1.0,20,Card
+ORD00518,2024-01-06,C256, North ,Clothing,Jeans,39.99,5.0,0,Card
+ORD01070,2024-07-09,C112,West,Electronics,Speaker,89.99,2.0,0,Card
+ORD00477,2024-04-09,C201,West,Clothing,T-Shirt,14.99,4.0,5,Card
+ORD00158,2024-10-20,C160,North,Home,Kettle,34.99,2.0,0,Card
+ORD01196,2024-10-12,C262,East,Clothing,Jeans,39.99,3.0,5,Mobile Money
+ORD00017,2024-12-22,C246,west,Home,Kettle,34.99,4.0,0,Mobile Money
+ORD01073,2024-05-11,C236,west,Clothing,Sneakers,64.99,2.0,15,Card
+ORD01497,2024-09-05,C070,North,Home,Kettle,34.99,2.0,0,Card
+ORD00547,2024-09-14,C272,North,Books,Novel,11.99,5.0,10,Mobile Money
+ORD00659,2024-10-26,C178,North,Clothing,Sneakers,64.99,1.0,10,Card
+ORD01244,2024-03-11,C023,East,Clothing,Jacket,79.99,4.0,0,Cash
+ORD01020,2024-02-22,C254,West,Books,Textbook,69.99,4.0,20,Card
+ORD01434,2024-04-02,C290,South,Home,Lamp,29.99,5.0,5,Bank Transfer
+ORD00960,2024-04-03,C082,North,Books,Novel,11.99,3.0,0,Mobile Money
+ORD01429,2024-02-12,C200,west,Clothing,Jeans,39.99,4.0,10,Mobile Money
+ORD00284,2024-11-25,C129,South,Electronics,Headphones,59.99,3.0,0,Card
+ORD00798,2024-12-17,C018,East,Clothing,T-Shirt,14.99,,0,Bank Transfer
+ORD00226,2024-04-05,C283,North,Electronics,Speaker,89.99,5.0,10,Bank Transfer
+ORD00027,2024-11-16,C149,South,Clothing,Sneakers,64.99,1.0,20,Card
+ORD00438,2024-03-28,C192,South,Electronics,Smartwatch,149.99,3.0,10,Card
+ORD01478,2024-11-07,C294,West,Clothing,Jeans,39.99,5.0,0,Mobile Money
+ORD00230,2024-06-03,C273,west,Home,Cushion,12.99,5.0,0,
+ORD00038,2024-06-07,C215,West,Clothing,T-Shirt,14.99,3.0,10,Mobile Money
+ORD00750,2024-05-24,C195, North ,Home,Blender,54.99,2.0,0,Bank Transfer
+ORD01046,2024-09-14,C210,West,Books,Cookbook,24.99,3.0,0,Bank Transfer
+ORD00470,2024-01-30,C276,South,Home,Blender,54.99,3.0,0,Cash
+ORD01470,2024-10-13,C231,North,Home,Kettle,34.99,2.0,5,Mobile Money
+ORD01493,2024-12-16,C024,East,Clothing,Jeans,39.99,2.0,0,Card
+ORD00688,2024-08-01,C228,West,Electronics,Smartwatch,149.99,4.0,20,Cash
+ORD01398,2024-02-22,C130,East,Clothing,Sneakers,64.99,3.0,0,Bank Transfer
+ORD00640,2024-07-17,C157,West,Books,Novel,11.99,4.0,15,Card
+ORD01314,2024-07-04,C194,North,Books,Novel,11.99,5.0,5,Card
+ORD01219,2024-12-14,C025,South,Electronics,Headphones,59.99,,0,Card
+ORD01159,2024-08-06,C016,North,Books,Cookbook,24.99,3.0,0,Card
+ORD01269,2024-11-12,C161,South,Electronics,Charger,19.99,2.0,0,Cash
+ORD01383,2024-05-20,C130,East,Clothing,T-Shirt,14.99,1.0,10,Card
+ORD00801,2024-04-26,C019,East,Home,Lamp,29.99,3.0,20,Bank Transfer
+ORD00161,2024-03-23,C282,West,Electronics,Charger,19.99,4.0,0,Card
+ORD00957,2024-09-21,C098,West,Clothing,Jacket,79.99,1.0,10,Bank Transfer
+ORD01187,2024-07-20,C016,South,Home,Cushion,12.99,1.0,5,Mobile Money
+ORD00822,2024-07-12,C270,North,Clothing,T-Shirt,14.99,1.0,0,Card
+ORD01290,2024-07-28,C181,South,Clothing,Jacket,79.99,3.0,0,Card
+ORD00878,2024-11-05,C243,EAST,Home,Blender,54.99,1.0,0,Mobile Money
+ORD00914,2024-12-25,C130,North,Clothing,T-Shirt,14.99,5.0,5,Mobile Money
+ORD00153,2024-06-30,C198,East,Home,Kettle,34.99,3.0,20,Cash
+ORD01393,2024-03-03,C255,North,Clothing,T-Shirt,14.99,5.0,0,Card
+ORD00510,2024-01-07,C290,West,Electronics,Headphones,59.99,5.0,0,Bank Transfer
+ORD01136,2024-12-16,C147,East,Clothing,Jeans,39.99,3.0,5,Bank Transfer
+ORD01251,2024-01-22,C221,South,Books,Cookbook,24.99,2.0,0,Cash
+ORD01277,2024-08-07,C142,West,Clothing,Jeans,39.99,,10,Cash
+ORD00104,2024-02-05,C246,south,Books,Textbook,69.99,5.0,15,Mobile Money
+ORD00587,2024-12-16,C263,east,Clothing,Jacket,79.99,1.0,10,Cash
+ORD01348,2024-04-05,C195, East ,Electronics,Smartwatch,149.99,4.0,0,Cash
+ORD01144,2024-01-08,C144,East,Clothing,T-Shirt,14.99,1.0,0,Card
+ORD00054,2024-07-20,C007,South,Clothing,T-Shirt,14.99,3.0,0,Mobile Money
+ORD00152,2024-09-30,C031,South,Clothing,Jeans,39.99,1.0,0,Mobile Money
+ORD00404,2024-09-19,C099,West,Home,Lamp,29.99,3.0,0,Mobile Money
+ORD01475,2024-04-03,C039,West,Home,Blender,54.99,4.0,0,Cash
+ORD00208,2024-08-14,C248,West,Home,Lamp,29.99,5.0,0,Cash
+ORD01437,2024-10-17,C100,North,Electronics,Charger,19.99,1.0,0,Cash
+ORD01123,2024-03-02,C208,East,Electronics,Speaker,89.99,5.0,10,Bank Transfer
+ORD01492,2024-12-06,C198,West,Electronics,Charger,19.99,2.0,5,Cash
+ORD00009,2024-07-21,C209,north,Clothing,Jacket,79.99,4.0,5,Mobile Money
+ORD01015,2024-07-26,C131,East,Books,Cookbook,24.99,5.0,5,Mobile Money
+ORD01363,2024-12-18,C209,East,Clothing,Sneakers,64.99,3.0,5,Mobile Money
+ORD01061,2024-02-26,C262,East,Electronics,Charger,19.99,3.0,10,Card
+ORD00453,2024-04-03,C166,East,Electronics,Smartwatch,149.99,4.0,15,Bank Transfer
+ORD00254,2024-08-27,C235,North,Electronics,Headphones,59.99,3.0,0,Card
+ORD00897,2024-05-03,C169, North ,Clothing,T-Shirt,14.99,4.0,15,Card
+ORD01328,2024-08-31,C274,East,Home,Lamp,29.99,5.0,0,Mobile Money
+ORD00881,2024-11-19,C233,East,Electronics,Headphones,59.99,2.0,15,Bank Transfer
+ORD01433,2024-10-23,C149,West,Home,Cushion,12.99,3.0,15,Mobile Money
+ORD00624,2024-05-04,C239,East,Electronics,Charger,19.99,1.0,5,Bank Transfer
+ORD00346,2024-12-12,C132,West,Clothing,Sneakers,64.99,2.0,0,Mobile Money
+ORD01306,2024-07-11,C178,NORTH,Clothing,T-Shirt,14.99,3.0,5,Mobile Money
+ORD00263,2024-01-05,C249,West,Electronics,Headphones,59.99,1.0,15,Card
+ORD00151,2024-07-29,C276,East,Clothing,Sneakers,64.99,1.0,0,Card
+ORD00473,2024-01-07,C258, North ,Books,Textbook,69.99,3.0,0,Card
+ORD00641,2024-03-22,C020,North,Clothing,Jeans,39.99,1.0,0,Bank Transfer
+ORD00452,2024-09-03,C201,North,Home,Cushion,12.99,4.0,5,Card
+ORD01430,2024-04-14,C166,EAST,Clothing,T-Shirt,14.99,4.0,20,Bank Transfer
+ORD00551,2024-05-21,C052,North,Clothing,T-Shirt,14.99,2.0,0,Card
+ORD00929,2024-08-14,C249,North,Clothing,T-Shirt,14.99,3.0,0,Mobile Money
+ORD00489,2024-02-09,C129,South,Home,Kettle,34.99,5.0,10,Mobile Money
+ORD01376,2024-07-13,C131,West,Clothing,Sneakers,64.99,2.0,0,Mobile Money
+ORD01172,2024-12-25,C103,West,Home,Lamp,29.99,5.0,0,Mobile Money
+ORD00147,2024-04-24,C186,South,Books,Novel,11.99,4.0,0,Mobile Money
+ORD00403,2024-09-09,C104,North,Electronics,Speaker,89.99,3.0,15,Bank Transfer
+ORD00955,2024-12-28,C055,West,Clothing,T-Shirt,14.99,2.0,15,Mobile Money
+ORD01425,2024-03-24,C101,west,Electronics,Speaker,89.99,3.0,10,Bank Transfer
+ORD00660,2024-05-14,C092, East ,Electronics,Speaker,89.99,5.0,20,Mobile Money
+ORD00464,2024-10-12,C089,North,Clothing,Jacket,79.99,2.0,5,Card
+ORD00187,2024-09-21,C167,North,Home,Blender,54.99,1.0,0,Card
+ORD01148,2024-08-24,C089,East,Electronics,Charger,19.99,4.0,10,Card
+ORD01225,2024-10-27,C046,North,Electronics,Smartwatch,149.99,4.0,15,Bank Transfer
+ORD00609,2024-03-11,C219,south,Home,Blender,54.99,5.0,0,Mobile Money
+ORD00144,2024-02-14,C294,West,Books,Textbook,69.99,5.0,10,Card
+ORD00752,2024-04-16,C035,North,Electronics,Charger,19.99,2.0,20,Bank Transfer
+ORD00982,2024-01-10,C221,North,Home,Blender,54.99,3.0,10,Bank Transfer
+ORD00198,2024-09-14,C093,West,Electronics,Speaker,89.99,1.0,0,Bank Transfer
+ORD00884,2024-10-06,C146,North,Clothing,Sneakers,64.99,3.0,0,Card
+ORD00280,2024-12-02,C240,East,Clothing,T-Shirt,14.99,5.0,0,Card
+ORD00294,2024-01-04,C172,South,Books,Novel,11.99,2.0,0,Card
+ORD01384,2024-04-25,C212,East,Electronics,Headphones,59.99,,0,Cash
+ORD00401,2024-06-09,C067,South,Clothing,Jacket,79.99,4.0,10,Card
+ORD00123,2024-01-09,C055,North,Books,Textbook,69.99,4.0,10,Cash
+ORD01208,2024-07-10,C058,West,Books,Cookbook,24.99,4.0,0,Card
+ORD00203,2024-11-09,C040,North,Home,Lamp,29.99,2.0,5,Card
+ORD00836,2024-07-31,C141,North,Electronics,Smartwatch,149.99,2.0,15,Card
+ORD00247,2024-08-29,C300,East,Clothing,Jacket,79.99,3.0,0,Bank Transfer
+ORD01442,2024-09-24,C050,South,Clothing,Sneakers,64.99,3.0,0,Card
+ORD01428,2024-05-26,C011,South,Clothing,Jeans,39.99,1.0,20,Card
+ORD01154,2024-12-09,C018,North,Books,Novel,11.99,5.0,10,Mobile Money
+ORD00385,2024-11-08,C065,north,Home,Kettle,34.99,2.0,5,Mobile Money
+ORD01342,2024-07-02,C080,West,Electronics,Headphones,59.99,3.0,5,Card
+ORD00855,2024-04-29,C109,south,Home,Lamp,29.99,1.0,5,Card
+ORD00220,2024-07-29,C129, East ,Home,Blender,54.99,5.0,15,Card
+ORD00642,2024-04-26,C097,South,Clothing,T-Shirt,14.99,5.0,5,Mobile Money
+ORD00002,2024-11-26,C215,east,Clothing,Sneakers,64.99,1.0,0,Card
+ORD00113,2024-05-04,C159,East,Electronics,Charger,19.99,1.0,5,Mobile Money
+ORD00699,2024-08-18,C024,West,Books,Novel,11.99,4.0,10,Mobile Money
+ORD01451,2024-04-30,C063,South,Electronics,Charger,19.99,3.0,15,Card
+ORD00952,2024-09-22,C143,North,Home,Kettle,34.99,3.0,10,Card
+ORD01337,2024-03-17,C018,East,Clothing,Jeans,39.99,4.0,0,Card
+ORD01292,2024-07-15,C248,West,Clothing,T-Shirt,14.99,3.0,10,Cash
+ORD01373,2024-12-24,C041,North,Electronics,Headphones,59.99,1.0,0,Card
+ORD00442,2024-09-28,C265,West,Home,Lamp,29.99,2.0,10,Card
+ORD01137,2024-07-29,C217,South,Electronics,Speaker,89.99,3.0,15,Card
+ORD01257,2024-11-27,C009,West,Books,Novel,11.99,2.0,0,Card
+ORD00664,2024-09-22,C017,West,Electronics,Headphones,59.99,5.0,10,Mobile Money
+ORD01392,2024-06-10,C090,West,Electronics,Speaker,89.99,4.0,10,Mobile Money
+ORD01258,2024-04-01,C293,East,Electronics,Headphones,59.99,3.0,5,Card
+ORD01351,2024-12-05,C243,North,Home,Blender,54.99,3.0,0,Mobile Money
+ORD00318,2024-11-26,C241,West,Home,Blender,54.99,5.0,0,Card
+ORD00649,2024-07-23,C067,North,Clothing,Jacket,79.99,1.0,20,Card
+ORD00710,2024-05-11,C247,South,Clothing,Jacket,79.99,1.0,10,Card
+ORD01283,2024-06-15,C091,West,Clothing,Sneakers,64.99,1.0,5,Mobile Money
+ORD00973,2024-12-30,C017,West,Clothing,Jacket,79.99,60.0,15,Mobile Money
+ORD00628,2024-08-25,C063,South,Home,Kettle,34.99,3.0,0,Mobile Money
+ORD00633,2024-08-29,C069,West,Home,Blender,54.99,3.0,0,Mobile Money
+ORD01307,2024-01-10,C130,South,Clothing,Sneakers,64.99,4.0,5,Bank Transfer
+ORD01249,2024-01-02,C070,North,Books,Textbook,69.99,2.0,15,Card
+ORD01482,2024-05-11,C237,West,Books,Textbook,69.99,1.0,0,Card
+ORD01255,2024-04-04,C009,South,Clothing,T-Shirt,14.99,2.0,15,Card
+ORD01403,2024-10-23,C130,South,Electronics,Charger,19.99,5.0,0,Card
+ORD00796,2024-08-05,C141,South,Electronics,Speaker,89.99,1.0,0,Mobile Money
+ORD00646,2024-10-20,C109,South,Clothing,Jacket,79.99,4.0,0,Card
+ORD01013,2024-09-06,C052,South,Electronics,Headphones,59.99,1.0,5,Card
+ORD00557,2024-03-16,C216,North,Clothing,Jacket,79.99,5.0,10,Cash
+ORD00682,2024-11-21,C128,South,Electronics,Headphones,59.99,2.0,5,Bank Transfer
+ORD00578,2024-07-02,C223,East,Home,Blender,54.99,3.0,20,Card
+ORD01110,2024-09-14,C114,East,Clothing,T-Shirt,14.99,4.0,10,Card
+ORD01267,2024-05-23,C297,East,Home,Blender,54.99,1.0,15,Mobile Money
+ORD01184,2024-04-07,C248,North,Electronics,Smartwatch,149.99,1.0,10,Mobile Money
+ORD00525,2024-08-22,C107,North,Electronics,Charger,19.99,2.0,5,Cash
+ORD01060,2024-03-22,C246,East,Electronics,Smartwatch,149.99,2.0,5,Card
+ORD00541,2024-10-17,C235,North,Books,Cookbook,24.99,4.0,15,Card
+ORD01195,2024-03-05,C128,West,Electronics,Charger,19.99,,5,Card
+ORD00749,2024-10-17,C222,north,Home,Blender,54.99,4.0,20,Mobile Money
+ORD01406,2024-07-10,C215,south,Clothing,Jeans,39.99,2.0,0,Cash
+ORD00485,2024-11-12,C240,east,Clothing,Jacket,79.99,3.0,5,Mobile Money
+ORD00096,2024-07-11,C100, North ,Home,Cushion,12.99,1.0,0,Mobile Money
+ORD01021,2024-03-23,C019,SOUTH,Clothing,T-Shirt,14.99,2.0,5,Mobile Money
+ORD00564,2024-01-06,C155,South,Electronics,Smartwatch,149.99,3.0,0,Card
+ORD01265,2024-09-25,C005,East,Home,Blender,54.99,2.0,5,Card
+ORD00743,2024-12-23,C178,West,Home,Cushion,12.99,3.0,10,Card
+ORD00864,2024-07-04,C298, South ,Home,Blender,54.99,,0,Bank Transfer
+ORD00892,2024-10-05,C292,West,Home,Kettle,34.99,4.0,5,Mobile Money
+ORD01039,2024-10-20,C161,East,Electronics,Smartwatch,149.99,2.0,10,Mobile Money
+ORD00207,2024-09-26,C284,East,Clothing,Sneakers,64.99,4.0,0,Card
+ORD00393,2024-06-14,C125,South,Electronics,Charger,19.99,4.0,0,Bank Transfer
+ORD00795,2024-08-04,C264,East,Electronics,Charger,19.99,1.0,15,Mobile Money
+ORD00871,2024-02-27,C193,North,Clothing,Jacket,79.99,3.0,5,Mobile Money
+ORD00398,2024-07-12,C167,East,Books,Cookbook,24.99,3.0,5,Cash
+ORD00767,2024-07-11,C148,East,Clothing,Sneakers,64.99,5.0,10,Card
+ORD01396,2024-01-26,C035,East,Electronics,Headphones,59.99,5.0,15,Mobile Money
+ORD01242,2024-12-26,C232,East,Clothing,T-Shirt,14.99,4.0,5,Card
+ORD01029,2024-09-05,C180,North,Books,Cookbook,24.99,1.0,15,Card
+ORD00643,2024-05-09,C120,South,Books,Cookbook,24.99,1.0,20,Card
+ORD00613,2024-05-14,C022,North,Electronics,Smartwatch,149.99,2.0,0,Mobile Money
+ORD00961,2024-08-08,C209,East,Electronics,Speaker,89.99,2.0,15,Card
+ORD00726,2024-04-01,C251,South,Books,Cookbook,24.99,2.0,5,Card
+ORD00684,2024-06-08,C002,East,Home,Blender,54.99,3.0,15,Card
+ORD00099,2024-12-12,C196,West,Electronics,Headphones,59.99,5.0,5,Card
+ORD00805,2024-10-31,C169,West,Clothing,T-Shirt,14.99,2.0,0,Card
+ORD00407,2024-07-02,C130,WEST,Clothing,T-Shirt,14.99,5.0,5,Card
+ORD00503,2024-02-15,C150,North,Clothing,Jeans,39.99,3.0,0,Mobile Money
+ORD01072,2024-05-29,C288,East,Electronics,Speaker,89.99,1.0,5,Mobile Money
+ORD01057,2024-01-24,C211,South,Home,Lamp,29.99,1.0,15,Bank Transfer
+ORD00930,2024-02-03,C273,West,Electronics,Headphones,59.99,4.0,15,Card
+ORD00780,2024-06-24,C205,West,Home,Kettle,34.99,5.0,15,Card
+ORD00201,2024-07-22,C161,WEST,Home,Lamp,29.99,5.0,10,Mobile Money
+ORD00135,2024-06-10,C237,South,Home,Cushion,12.99,2.0,10,
+ORD01052,2024-04-11,C230,North,Clothing,Jacket,79.99,1.0,15,Card
+ORD00041,2024-03-04,C269,South,Electronics,Headphones,59.99,3.0,5,Mobile Money
+ORD01018,2024-02-15,C082,East,Electronics,Headphones,59.99,2.0,5,Bank Transfer
+ORD00231,2024-05-07,C174,West,Books,Novel,11.99,4.0,0,Mobile Money
+ORD00379,2024-01-29,C126,South,Electronics,Charger,19.99,1.0,5,Card
+ORD00289,2024-08-03,C102,East,Electronics,Headphones,59.99,4.0,0,Card
+ORD00419,2024-08-09,C099,West,Clothing,T-Shirt,14.99,4.0,10,Card
+ORD00392,2024-02-17,C015,North,Clothing,Sneakers,64.99,4.0,0,Card
+ORD00593,2024-05-01,C057,West,Clothing,Sneakers,64.99,2.0,5,Card
+ORD01163,2024-10-10,C008,East,Home,Cushion,12.99,1.0,0,Card
+ORD01087,2024-10-22,C112,West,Electronics,Headphones,59.99,4.0,15,Mobile Money
+ORD00648,2024-05-09,C161,North,Books,Cookbook,24.99,3.0,5,Mobile Money
+ORD01153,2024-09-16,C097,North,Books,Textbook,69.99,5.0,20,Card
+ORD01368,2024-06-01,C120,North,Clothing,Sneakers,64.99,5.0,0,Mobile Money
+ORD00521,2024-01-05,C287,East,Electronics,Headphones,59.99,4.0,15,Mobile Money
+ORD00065,2024-10-17,C090,South,Books,Cookbook,24.99,3.0,0,Card
+ORD00015,2024-01-19,C045,North,Books,Novel,11.99,1.0,0,Mobile Money
+ORD01181,2024-09-19,C225,south,Clothing,T-Shirt,14.99,4.0,0,Mobile Money
+ORD01065,2024-12-05,C252,North,Clothing,Sneakers,64.99,4.0,5,Mobile Money
+ORD00493,2024-09-18,C116, South ,Electronics,Charger,19.99,5.0,15,Card
+ORD00380,2024-10-20,C122,South,Electronics,Charger,19.99,4.0,0,Card
+ORD00188,2024-10-22,C054,West,Books,Textbook,69.99,4.0,20,Mobile Money
+ORD00764,2024-05-14,C281,West,Clothing,Sneakers,64.99,2.0,0,Cash
+ORD00217,2024-12-28,C274,East,Books,Novel,11.99,1.0,10,Card
+ORD00792,2024-12-20,C216,North,Books,Cookbook,24.99,3.0,0,Mobile Money
+ORD01077,2024-09-11,C050, East ,Home,Cushion,12.99,4.0,15,Mobile Money
+ORD00879,2024-05-18,C255,North,Clothing,T-Shirt,14.99,4.0,0,Cash
+ORD00338,2024-10-08,C257,West,Home,Lamp,29.99,2.0,10,Card
+ORD00720,2024-04-28,C044,South,Clothing,T-Shirt,14.99,2.0,0,Card
+ORD00296,2024-10-12,C231,West,Clothing,Jeans,39.99,1.0,0,Cash
+ORD01017,2024-06-09,C039,North,Electronics,Charger,19.99,4.0,20,Mobile Money
+ORD01276,2024-07-07,C300,North,Clothing,Jeans,39.99,3.0,20,Mobile Money
+ORD00456,2024-05-29,C285,east,Clothing,Jacket,79.99,1.0,15,Mobile Money
+ORD01492,2024-12-06,C198,West,Electronics,Charger,19.99,2.0,5,Cash
+ORD00816,2024-11-22,C046, North ,Home,Kettle,34.99,1.0,0,Card
+ORD00270,2024-03-26,C049,West,Home,Lamp,29.99,3.0,10,Card
+ORD00996,2024-05-15,C187,North,Electronics,Smartwatch,149.99,2.0,0,Mobile Money
+ORD00202,2024-05-29,C210, West ,Books,Cookbook,24.99,2.0,0,Mobile Money
+ORD00162,2024-01-07,C087,South,Clothing,T-Shirt,14.99,2.0,0,Card
+ORD00730,2024-01-27,C136,south,Clothing,T-Shirt,14.99,4.0,20,Cash
+ORD00402,2024-12-06,C016,East,Clothing,Jacket,79.99,5.0,0,Bank Transfer
+ORD00703,2024-11-03,C028,North,Clothing,T-Shirt,14.99,3.0,20,Mobile Money
+ORD01130,2024-01-18,C214,East,Clothing,Sneakers,64.99,3.0,5,Cash
+ORD00566,2024-04-19,C217,east,Books,Novel,11.99,1.0,0,Card
+ORD01414,2024-10-13,C060,East,Books,Novel,11.99,3.0,20,Card
+ORD01022,2024-06-02,C246,south,Electronics,Headphones,59.99,2.0,0,Card
+ORD01026,2024-11-24,C038,East,Home,Blender,54.99,4.0,15,Mobile Money
+ORD01412,2024-02-03,C067,East,Clothing,Sneakers,64.99,4.0,20,Card
+ORD01105,2024-05-07,C231,West,Electronics,Charger,19.99,3.0,0,Card
+ORD00206,2024-11-10,C170,West,Home,Lamp,29.99,5.0,5,Cash
+ORD00035,2024-11-15,C258,East,Clothing,T-Shirt,14.99,3.0,0,Cash
+ORD00776,2024-01-11,C099,East,Electronics,Charger,19.99,2.0,20,Card
+ORD00509,2024-03-30,C133,West,Books,Novel,11.99,3.0,5,Bank Transfer
+ORD01452,2024-05-21,C236,West,Home,Kettle,34.99,4.0,0,Cash
+ORD01496,2024-09-14,C065,East,Electronics,Speaker,89.99,5.0,15,Card
+ORD01391,2024-05-28,C178,North,Clothing,Jacket,79.99,5.0,20,Mobile Money
+ORD00092,2024-06-03,C079,West,Electronics,Charger,19.99,4.0,0,Mobile Money
+ORD01364,2024-02-26,C240,North,Clothing,Jeans,39.99,4.0,15,Card
+ORD00898,2024-02-08,C134,North,Electronics,Speaker,89.99,4.0,15,Card
+ORD00565,2024-01-27,C038,South,Books,Novel,11.99,3.0,0,Card
+ORD01370,2024-06-26,C078, North ,Books,Cookbook,24.99,1.0,0,Card
+ORD00777,2024-10-11,C073,North,Electronics,Charger,19.99,2.0,0,Mobile Money
+ORD00242,2024-09-26,C269,East,Books,Cookbook,24.99,5.0,10,Card
+ORD00014,2024-04-12,C270,East,Home,Cushion,12.99,5.0,5,Card
+ORD00316,2024-05-10,C205,South,Clothing,Sneakers,64.99,5.0,15,Cash
+ORD00601,2024-04-03,C249,East,Electronics,Smartwatch,149.99,1.0,0,Card
+ORD00388,2024-08-01,C197,West,Home,Cushion,12.99,1.0,0,Card
+ORD01298,2024-05-24,C051,East,Clothing,Jeans,39.99,1.0,20,Card
+ORD00167,2024-06-20,C246,West,Clothing,Sneakers,64.99,3.0,10,Mobile Money
+ORD00841,2024-08-27,C259,South,Electronics,Speaker,89.99,3.0,0,Cash
+ORD00021,2024-04-14,C299,South,Electronics,Headphones,59.99,3.0,0,Mobile Money
+ORD00647,2024-11-20,C151,South,Clothing,Jeans,39.99,5.0,20,Mobile Money
+ORD01155,2024-06-29,C083,South,Clothing,T-Shirt,14.99,2.0,5,Card
+ORD00832,2024-04-11,C227, East ,Clothing,Jeans,39.99,3.0,0,Mobile Money
+ORD01268,2024-11-21,C083,North,Home,Cushion,12.99,1.0,15,Card
+ORD00563,2024-02-06,C205,West,Electronics,Speaker,89.99,3.0,5,Cash
+ORD01481,2024-04-09,C058,South,Home,Cushion,12.99,4.0,20,Mobile Money
+ORD00687,2024-07-13,C194,West,Electronics,Headphones,59.99,5.0,0,Mobile Money
+ORD00958,2024-02-21,C077,North,Clothing,T-Shirt,14.99,5.0,20,Mobile Money
+ORD00190,2024-02-03,C109,South,Electronics,Charger,19.99,,0,Mobile Money
+ORD00976,2024-07-30,C241,NORTH,Clothing,Jacket,79.99,4.0,0,Mobile Money
+ORD00700,2024-01-15,C095,East,Clothing,Sneakers,64.99,4.0,15,Mobile Money
+ORD00511,2024-04-07,C201,West,Home,Lamp,29.99,4.0,20,Cash
+ORD01083,2024-10-26,C125,West,Clothing,T-Shirt,14.99,4.0,0,Cash
+ORD00475,2024-02-11,C029,North,Books,Textbook,69.99,1.0,5,Mobile Money
+ORD00857,2024-09-18,C050,East,Electronics,Speaker,89.99,1.0,0,Card
+ORD00748,2024-03-21,C220,South,Electronics,Charger,19.99,2.0,0,Card
+ORD00253,2024-04-05,C183,East,Clothing,Jacket,79.99,2.0,0,Cash
+ORD00022,2024-08-23,C071,West,Clothing,Sneakers,64.99,5.0,0,Cash
+ORD01338,2024-06-15,C239,West,Home,Cushion,12.99,5.0,20,Card
+ORD00460,2024-12-27,C144,South,Home,Lamp,29.99,5.0,0,Mobile Money
+ORD01185,2024-04-15,C067,North,Electronics,Smartwatch,149.99,4.0,20,Mobile Money
+ORD00277,2024-07-31,C264,West,Home,Blender,54.99,4.0,20,Card
+ORD00956,2024-02-04,C014,West,Electronics,Headphones,59.99,5.0,5,Mobile Money
+ORD01216,2024-09-14,C243,South,Home,Cushion,12.99,5.0,10,Card
+ORD00386,2024-09-13,C025,West,Electronics,Speaker,89.99,2.0,0,Mobile Money
+ORD00806,2024-05-11,C194,south,Clothing,Jeans,39.99,5.0,0,Card
+ORD01438,2024-11-18,C262,South,Clothing,Jeans,39.99,50.0,0,Card
+ORD00344,2024-06-19,C119,South,Electronics,Speaker,89.99,3.0,0,Cash
+ORD00770,2024-02-11,C276, South ,Books,Cookbook,24.99,4.0,10,Mobile Money
+ORD01333,2024-01-01,C174,West,Clothing,Sneakers,64.99,3.0,5,Mobile Money
+ORD00131,2024-02-19,C108,South,Electronics,Smartwatch,149.99,5.0,10,Bank Transfer
+ORD00872,2024-06-27,C071,South,Home,Kettle,34.99,2.0,10,Card
+ORD01124,2024-05-04,C088,south,Clothing,Jacket,79.99,4.0,0,Card
+ORD01397,2024-04-10,C133, East ,Clothing,Sneakers,64.99,5.0,0,Mobile Money
+ORD00088,2024-06-15,C238,South,Electronics,Headphones,59.99,2.0,0,Card
+ORD01483,2024-01-17,C031,West,Clothing,Jeans,39.99,2.0,0,Card
+ORD00331,2024-01-31,C282,East,Clothing,T-Shirt,14.99,2.0,20,Mobile Money
+ORD01239,2024-10-07,C210,North,Home,Lamp,29.99,3.0,20,Card
+ORD00467,2024-04-07,C202,South,Home,Lamp,29.99,2.0,5,Cash
+ORD00122,2024-11-30,C186,North,Clothing,Jacket,79.99,5.0,15,Cash
+ORD01045,2024-06-04,C043,South,Clothing,Sneakers,64.99,4.0,20,
+ORD01096,2024-07-28,C017,West,Clothing,Sneakers,64.99,5.0,5,Mobile Money
+ORD01131,2024-12-22,C266,West,Home,Cushion,12.99,3.0,0,Card
+ORD01295,2024-12-23,C300,West,Home,Lamp,29.99,3.0,10,Card
+ORD00861,2024-08-19,C147,East,Clothing,Jacket,79.99,1.0,0,Mobile Money
+ORD01460,2024-11-29,C189,East,Clothing,Jeans,39.99,1.0,0,Card
+ORD01127,2024-11-29,C048,West,Electronics,Smartwatch,149.99,1.0,15,Card

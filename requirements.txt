@@ -1,0 +1,14 @@
+# Core libraries used in the handbook
+numpy>=1.26
+pandas>=2.2
+matplotlib>=3.10     # 3.10+ needed for boxplot(tick_labels=..., orientation=...)
+openpyxl>=3.1        # lets pandas read/write Excel files
+
+# Used in Modules 5 and 7 to show the standard library equivalents of
+# what we build from scratch (statistical tests, train/test split, scalers)
+scipy>=1.11
+scikit-learn>=1.4
+
+# Jupyter
+jupyterlab>=4.0
+ipykernel>=6.29

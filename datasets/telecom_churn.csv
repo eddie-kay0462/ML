@@ -1,0 +1,609 @@
+customer_id,tenure_months,contract_type,internet_service,monthly_charges,total_charges,support_calls,senior_citizen,payment_method,churn
+T0110,64,Month-to-month,Fiber,88.81,5693.61,4,1,Mobile Money,Yes
+T0011,32,One year,Fiber,87.91,2817.54,2,1,Card,Yes
+T0185,16,Month-to-month,No internet,14.59,180.7,1,0,Electronic Check,No
+T0078,42,Month-to-month,Fiber,92.33,3906.32,0,0,Bank Transfer,No
+T0539,9,Two year,DSL,43.07,411.32,0,0,Mobile Money,No
+T0183,11,Month-to-month,Fiber,86.7,983.82,1,1,Electronic Check,Yes
+T0450,23,Month-to-month,Fiber,83.44,1947.38,1,0,Electronic Check,Yes
+T0228,72,Month-to-month,No internet,17.93,1278.59,4,1,Electronic Check,Yes
+T0083,1,Month-to-month,Fiber,94.63,116.23,1,0,Mobile Money,Yes
+T0077,13,Two year,Fiber,82.07,1036.0,1,0,Bank Transfer,No
+T0291,7,Month-to-month,Fiber,83.43,618.8,1,0,Bank Transfer,Yes
+T0478,20,Month-to-month,No internet,13.16,236.06,1,0,Bank Transfer,Yes
+T0189,35,Month-to-month,No internet,45.74,1594.82,2,0,Bank Transfer,No
+T0287,29,Month-to-month,No internet,18.31,517.86,0,0,Mobile Money,No
+T0193,37,Month-to-month,Fiber,97.31,3610.45,0,0,Mobile Money,No
+T0357,14,Two year,DSL,71.44,1013.4,2,0,Mobile Money,No
+T0245,51,Month-to-month,DSL,62.89,3212.43,1,0,Mobile Money,Yes
+T0597,39,Month-to-month,Fiber,78.4,3070.65,0,0,Mobile Money,No
+T0409,20,Month-to-month,No internet,35.58,724.91,4,0,Mobile Money,No
+T0497,48,One year,Fiber,85.6,4116.25,1,0,Mobile Money,Yes
+T0205,9,Month-to-month,Fiber,85.62,728.84,1,0,Bank Transfer,No
+T0321,27,One year,Fiber,84.2,2283.38,1,0,Card,No
+T0073,25,One year,DSL,58.67,1496.14,4,0,Card,No
+T0136,5,One year,No internet,40.2,235.89,1,0,Electronic Check,Yes
+T0105,36,One year,DSL,72.7,2645.97,3,0,Electronic Check,No
+T0575,55,One year,DSL,61.06,3325.9,1,0,Bank Transfer,No
+T0003,13,Month-to-month,Fiber,99.09,1217.84,3,0,Mobile Money,Yes
+T0365,20,Month-to-month,Fiber,93.87,1873.46,2,0,Card,Yes
+T0071,10,Month-to-month,DSL,65.4,680.72,3,0,Bank Transfer,Yes
+T0317,57,Two year,DSL,65.81,3753.58,2,0,Mobile Money,No
+T0303,40,Month-to-month,Fiber,86.62,3481.51,1,0,Bank Transfer,Yes
+T0079,47,One year,Fiber,79.64,3754.1,0,0,Electronic Check,No
+T0279,45,Month-to-month,DSL,58.32,2660.99,3,1,Card,No
+T0031,34,One year,No internet,22.44,713.78,1,0,Bank Transfer,No
+T0564,29,Month-to-month,No internet,17.1,552.95,0,0,Bank Transfer,No
+T0445,30,Month-to-month,Fiber,84.2,2469.32,0,0,Bank Transfer,Yes
+T0531,72,Two year,No internet,33.72,2387.84,2,0,Card,No
+T0334,14,Two year,Fiber,88.69,1227.07,2,0,Card,Yes
+T0102,9,One year,No internet,6.58,67.46,1,1,Mobile Money,No
+T0197,32,Month-to-month,Fiber,85.81,2744.61,1,0,Electronic Check,No
+T0056,39,One year,DSL,41.02,1610.6,1,1,Mobile Money,Yes
+T0141,50,One year,Fiber,74.93,3763.97,0,0,Bank Transfer,No
+T0119,56,Month-to-month,Fiber,84.88,4787.81,2,0,Mobile Money,Yes
+T0250,51,One year,Fiber,73.62,3712.79,3,0,Electronic Check,No
+T0278,22,One year,No internet,16.19,379.84,0,0,Electronic Check,No
+T0262,8,Month-to-month,DSL,41.48,336.42,2,0,Electronic Check,Yes
+T0528,26,One year,DSL,47.75,1275.39,0,0,Bank Transfer,No
+T0573,28,Two year,No internet,27.25,775.86,2,1,Card,No
+T0030,11,Month-to-month,Fiber,87.23,933.94,1,0,Bank Transfer,Yes
+T0515,58,Month-to-month,Fiber,83.0,4822.65,1,0,Mobile Money,No
+T0082,55,Two year,Fiber,94.2,5142.0,3,0,Card,No
+T0025,3,Month-to-month,Fiber,97.53,302.93,0,1,Electronic Check,Yes
+T0579,19,Month-to-month,DSL,44.93,835.05,1,0,Mobile Money,No
+T0523,24,One year,Fiber,93.68,2231.08,2,0,Bank Transfer,No
+T0568,45,Month-to-month,Fiber,68.54,3104.1,1,0,Card,Yes
+T0447,62,Month-to-month,DSL,61.88,3861.91,3,1,Bank Transfer,Yes
+T0272,26,Month-to-month,No internet,17.03,450.27,4,0,Mobile Money,Yes
+T0498,37,Month-to-month,Fiber,100.83,3696.92,2,0,Bank Transfer,No
+T0313,36,One year,DSL,52.07,1862.32,2,0,Mobile Money,No
+T0322,35,Month-to-month,DSL,59.34,2088.74,0,0,Mobile Money,No
+T0182,35,One year,DSL,63.19,2218.03,2,0,Card,No
+T0133,19,One year,No internet,13.6,306.33,2,0,Bank Transfer,No
+T0213,65,One year,No internet,17.26,1134.46,2,1,Electronic Check,No
+T0261,4,One year,Fiber,81.53,321.21,1,0,Mobile Money,Yes
+T0196,23,One year,Fiber,98.94,2275.19,1,0,Bank Transfer,No
+T0355,33,Month-to-month,Fiber,86.04,2874.12,1,1,Mobile Money,Yes
+T0064,13,Month-to-month,DSL,42.76,599.24,6,0,Card,Yes
+T0558,47,Two year,DSL,51.54,2425.53,1,0,Card,No
+T0178,10,One year,DSL,74.4,713.6,0,0,Mobile Money,No
+T0078,42,Month-to-month,Fiber,92.33,3906.32,0,0,Bank Transfer,No
+T0569,65,Month-to-month,Fiber,96.89,6220.61,1,0,Electronic Check,No
+T0290,23,Month-to-month,No internet,28.29,576.26,1,0,Mobile Money,Yes
+T0087,48,Month-to-month,DSL,54.83,2660.78,1,0,Mobile Money,Yes
+T0548,71,Month-to-month,DSL,67.6,4714.44,2,0,Card,Yes
+T0354,63,One year,Fiber,81.47,,0,0,Bank Transfer,No
+T0007,22,One year,DSL,55.9,1226.12,2,0,Mobile Money,Yes
+T0378,25,Month-to-month,Fiber,87.51,2197.25,1,1,Card,Yes
+T0312,44,Month-to-month,DSL,59.66,2624.36,2,0,Bank Transfer,No
+T0235,68,One year,No internet,17.37,1103.39,1,0,Electronic Check,No
+T0211,25,Two year,Fiber,73.67,1810.35,1,0,Electronic Check,No
+T0400,38,Month-to-month,DSL,62.46,2383.94,2,0,Electronic Check,No
+T0246,23,One year,Fiber,90.59,2084.34,1,0,Card,No
+T0489,50,Month-to-month,No internet,23.53,1195.07,1,1,Card,Yes
+T0276,47,Two year,Fiber,87.26,4118.47,1,0,Electronic Check,No
+T0591,16,Two year,No internet,45.36,703.29,0,0,Card,No
+T0265,67,One year,Fiber,61.93,4118.12,3,0,Card,No
+T0138,46,One year,DSL,72.3,3367.4,4,1,Mobile Money,No
+T0443,4,Two year,Fiber,103.27,403.39,3,0,Electronic Check,Yes
+T0146,35,Month-to-month,Fiber,86.35,3052.8,2,0,Electronic Check,Yes
+T0074,38,Two year,Fiber,81.21,3077.12,0,0,Mobile Money,Yes
+T0040,72,Month-to-month,No internet,10.97,786.32,1,0,Bank Transfer,No
+T0371,52,Month-to-month,Fiber,62.98,3258.22,2,1,Electronic Check,No
+T0260,8,Month-to-month,Fiber,79.95,640.46,0,0,Bank Transfer,No
+T0067,5,Month-to-month,DSL,65.31,350.96,2,0,Mobile Money,Yes
+T0481,51,Month-to-month,Fiber,90.16,4596.7,4,0,Bank Transfer,No
+T0370,51,One year,DSL,62.76,3193.8,0,0,Bank Transfer,No
+T0209,41,Month-to-month,DSL,73.43,2977.77,0,0,Electronic Check,No
+T0061,24,Month-to-month,Fiber,74.6,1764.78,4,0,Mobile Money,Yes
+T0391,29,Month-to-month,No internet,33.67,975.34,2,0,Electronic Check,Yes
+T0578,56,Month-to-month,Fiber,96.06,5390.6,2,0,Electronic Check,No
+T0292,37,Month-to-month,Fiber,95.63,3554.68,3,0,Bank Transfer,No
+T0273,46,One year,DSL,77.01,3538.63,0,0,Bank Transfer,No
+T0012,30,Month-to-month,Fiber,86.31,2650.73,1,0,Electronic Check,No
+T0111,51,One year,Fiber,63.7,3268.22,1,0,Card,No
+T0084,51,Month-to-month,Fiber,86.66,4384.29,1,0,Mobile Money,No
+T0091,50,One year,Fiber,80.45,,1,0,Electronic Check,No
+T0212,69,Month-to-month,Fiber,97.72,6770.06,2,0,Bank Transfer,No
+T0422,6,One year,Fiber,67.66,424.57,0,0,Card,No
+T0442,58,Month-to-month,Fiber,82.17,4738.6,3,0,Electronic Check,Yes
+T0080,66,Month-to-month,Fiber,100.68,6648.01,3,0,Bank Transfer,No
+T0345,14,One year,DSL,46.91,629.13,3,0,Electronic Check,Yes
+T0239,3,One year,No internet,26.38,65.87,2,0,Bank Transfer,No
+T0288,7,Two year,Fiber,95.82,663.63,1,0,Mobile Money,No
+T0518,62,Month-to-month,Fiber,82.3,5010.47,2,0,Card,Yes
+T0219,63,Month-to-month,Fiber,74.5,,1,0,Card,No
+T0311,34,Two year,Fiber,74.02,2550.6,4,0,Card,No
+T0251,41,Month-to-month,No internet,27.02,1090.82,0,0,Mobile Money,Yes
+T0248,1,Month-to-month,DSL,74.63,47.06,2,0,Electronic Check,Yes
+T0166,25,One year,DSL,72.33,1820.59,1,0,Bank Transfer,No
+T0159,45,Month-to-month,Fiber,96.68,4322.62,1,0,Bank Transfer,No
+T0544,6,Month-to-month,DSL,70.35,433.29,1,0,Mobile Money,Yes
+T0177,59,One year,DSL,59.79,3518.11,0,0,Bank Transfer,No
+T0437,40,Month-to-month,No internet,31.69,1316.1,1,1,Mobile Money,No
+T0132,39,Two year,DSL,41.46,1633.03,2,0,Bank Transfer,No
+T0491,48,Two year,Fiber,75.32,3609.28,3,1,Card,Yes
+T0149,50,Two year,DSL,53.3,2719.13,0,0,Electronic Check,No
+T0010,62,Month-to-month,Fiber,80.55,4977.46,3,0,Card,No
+T0154,36,Month-to-month,DSL,66.79,2401.13,2,1,Mobile Money,Yes
+T0335,67,Two year,No internet,32.56,2187.05,1,0,Electronic Check,No
+T0282,24,Month-to-month,No internet,24.51,531.27,1,0,Electronic Check,No
+T0301,58,One year,DSL,57.69,3356.95,1,0,Card,No
+T0595,20,Two year,No internet,24.51,519.98,5,0,Mobile Money,No
+T0347,6,Month-to-month,DSL,51.6,269.03,2,0,Bank Transfer,Yes
+T0085,51,Month-to-month,Fiber,85.77,4418.61,1,0,Electronic Check,Yes
+T0182,35,One year,DSL,63.19,2218.03,2,0,Card,No
+T0543,3,Month-to-month,Fiber,79.47,278.78,3,0,Mobile Money,Yes
+T0506,41,Two year,Fiber,92.9,3795.04,1,1,Bank Transfer,No
+T0577,43,Month-to-month,DSL,71.58,3100.11,1,0,Electronic Check,No
+T0200,38,One year,DSL,70.3,2644.31,0,0,Bank Transfer,No
+T0076,9,Month-to-month,Fiber,85.32,722.9,1,0,Electronic Check,No
+T0093,37,Month-to-month,Fiber,68.35,2519.89,0,0,Card,Yes
+T0299,46,Month-to-month,DSL,63.38,2872.33,1,0,Electronic Check,No
+T0069,16,Month-to-month,DSL,71.36,1140.94,5,0,Card,Yes
+T0016,54,Two year,No internet,19.0,1039.9,0,0,Card,No
+T0156,58,One year,Fiber,86.74,5003.25,3,0,Electronic Check,No
+T0546,63,Month-to-month,No internet,23.87,1491.99,2,1,Electronic Check,Yes
+T0089,43,Month-to-month,Fiber,84.55,3701.11,1,0,Mobile Money,No
+T0507,18,Month-to-month,Fiber,86.01,1547.06,0,0,Mobile Money,Yes
+T0118,4,Month-to-month,DSL,63.58,266.38,1,0,Bank Transfer,No
+T0389,55,Month-to-month,No internet,26.46,1440.76,3,0,Card,No
+T0413,29,Month-to-month,Fiber,85.01,2496.7,1,0,Mobile Money,Yes
+T0034,58,Month-to-month,No internet,27.1,1582.53,2,0,Mobile Money,Yes
+T0001,14,Two year,Fiber,76.36,,1,0,Bank Transfer,No
+T0420,48,Month-to-month,DSL,72.61,3467.76,2,1,Card,No
+T0164,29,Month-to-month,Fiber,70.1,2016.96,3,0,Mobile Money,Yes
+T0350,20,Month-to-month,,95.29,1912.16,0,0,Electronic Check,No
+T0337,38,Two year,No internet,30.41,1119.7,1,1,Bank Transfer,No
+T0471,31,One year,Fiber,91.74,2922.84,1,0,Mobile Money,No
+T0249,16,One year,DSL,47.64,737.95,2,1,Mobile Money,No
+T0023,17,Two year,Fiber,86.88,,2,1,Bank Transfer,Yes
+T0495,63,Month-to-month,No internet,37.97,2381.58,0,0,Bank Transfer,Yes
+T0117,38,Month-to-month,DSL,71.32,2713.06,6,0,Bank Transfer,Yes
+T0090,45,Month-to-month,,96.83,4417.31,3,0,Card,Yes
+T0559,4,Two year,No internet,15.06,81.46,1,0,Card,No
+T0536,48,One year,DSL,55.84,2654.27,1,0,Card,No
+T0019,25,Two year,No internet,22.1,552.16,2,0,Electronic Check,No
+T0554,67,Month-to-month,Fiber,106.8,7118.67,0,0,Electronic Check,No
+T0415,58,Month-to-month,Fiber,83.23,4891.7,0,0,Card,No
+T0145,70,Month-to-month,Fiber,86.67,6047.97,3,0,Electronic Check,Yes
+T0285,39,Two year,Fiber,81.97,3216.38,1,0,Mobile Money,No
+T0420,48,Month-to-month,DSL,72.61,3467.76,2,1,Card,No
+T0549,65,Month-to-month,No internet,38.93,2539.77,0,0,Electronic Check,No
+T0366,8,Month-to-month,DSL,43.61,297.78,1,1,Bank Transfer,Yes
+T0433,18,One year,DSL,83.73,1451.0,2,0,Bank Transfer,No
+T0406,67,Month-to-month,Fiber,70.4,4714.15,1,0,Card,No
+T0464,3,Month-to-month,DSL,41.83,147.09,4,1,Mobile Money,Yes
+T0408,25,One year,Fiber,80.64,2005.04,1,0,Mobile Money,No
+T0168,65,One year,DSL,56.4,,3,0,Mobile Money,No
+T0055,18,Month-to-month,Fiber,89.61,1593.1,1,1,Bank Transfer,Yes
+T0382,69,Two year,Fiber,85.0,5889.7,2,1,Electronic Check,No
+T0047,55,Two year,DSL,73.2,4071.94,1,0,Electronic Check,No
+T0094,10,Two year,,66.44,626.35,3,0,Card,No
+T0363,39,One year,No internet,29.47,1143.3,2,0,Mobile Money,Yes
+T0109,48,One year,Fiber,72.56,3491.94,2,0,Mobile Money,No
+T0275,71,Month-to-month,Fiber,105.36,7472.95,3,1,Mobile Money,No
+T0470,55,Month-to-month,DSL,54.94,3017.15,1,0,Card,No
+T0488,71,Month-to-month,No internet,24.54,1718.95,1,0,Bank Transfer,No
+T0444,20,Two year,Fiber,91.17,1809.67,1,0,Mobile Money,No
+T0229,65,Month-to-month,Fiber,85.21,5521.05,1,0,Bank Transfer,Yes
+T0404,18,Two year,,82.07,1481.82,0,1,Mobile Money,No
+T0111,51,One year,Fiber,63.7,3268.22,1,0,Card,No
+T0547,31,One year,Fiber,99.39,3113.37,2,0,Card,No
+T0466,32,Month-to-month,No internet,26.97,843.55,0,0,Bank Transfer,Yes
+T0362,27,Month-to-month,No internet,11.59,311.4,1,0,Mobile Money,No
+T0480,65,One year,Fiber,90.13,5887.34,0,0,Mobile Money,No
+T0070,55,Month-to-month,DSL,52.98,2877.67,0,0,Bank Transfer,No
+T0236,17,Month-to-month,No internet,20.3,365.14,2,0,Card,No
+T0425,5,Month-to-month,DSL,46.53,247.61,1,0,Electronic Check,No
+T0281,34,Month-to-month,Fiber,91.2,3106.56,3,0,Bank Transfer,No
+T0210,55,Two year,DSL,59.44,3310.54,3,0,Mobile Money,No
+T0545,23,Month-to-month,DSL,70.29,1592.98,1,0,Card,No
+T0258,48,Month-to-month,No internet,26.74,1238.34,1,0,Mobile Money,No
+T0150,20,One year,DSL,60.1,1191.38,0,0,Bank Transfer,Yes
+T0125,60,Month-to-month,DSL,56.03,3358.6,4,0,Electronic Check,No
+T0011,32,One year,Fiber,87.91,2817.54,2,1,Card,Yes
+T0474,35,Two year,DSL,57.37,1988.82,4,0,Bank Transfer,No
+T0186,15,One year,Fiber,71.21,1106.93,1,0,Bank Transfer,No
+T0232,14,Month-to-month,Fiber,88.21,1211.24,0,0,Card,Yes
+T0376,3,Month-to-month,DSL,65.03,214.13,2,1,Card,Yes
+T0527,11,One year,No internet,19.88,166.07,1,1,Card,No
+T0266,57,Month-to-month,No internet,32.93,1906.24,2,0,Bank Transfer,Yes
+T0319,45,Month-to-month,DSL,67.31,2973.91,6,0,Electronic Check,Yes
+T0452,17,One year,DSL,44.0,802.55,2,0,Mobile Money,Yes
+T0596,57,Month-to-month,No internet,44.28,2502.02,2,0,Bank Transfer,Yes
+T0560,60,Month-to-month,No internet,18.3,1167.48,1,0,Electronic Check,No
+T0463,68,One year,Fiber,88.59,6046.09,1,0,Bank Transfer,No
+T0600,12,Month-to-month,No internet,24.67,294.81,1,0,Bank Transfer,No
+T0115,53,Month-to-month,Fiber,97.99,5183.49,1,0,Bank Transfer,No
+T0204,25,Two year,No internet,15.05,360.07,1,0,Electronic Check,No
+T0142,26,Month-to-month,Fiber,64.65,1736.48,1,0,Mobile Money,Yes
+T0482,62,One year,No internet,37.77,2374.0,0,0,Bank Transfer,No
+T0008,12,Month-to-month,No internet,27.63,372.29,1,0,Electronic Check,No
+T0529,19,One year,DSL,61.94,1171.17,1,1,Mobile Money,No
+T0020,33,Month-to-month,Fiber,85.99,2883.24,1,0,Bank Transfer,Yes
+T0173,2,Month-to-month,No internet,18.77,57.33,2,1,Bank Transfer,No
+T0585,8,One year,No internet,9.72,119.06,0,0,Mobile Money,Yes
+T0057,17,Two year,Fiber,99.37,1689.37,2,0,Card,No
+T0305,68,Two year,No internet,21.86,1477.62,0,1,Bank Transfer,No
+T0341,67,Two year,Fiber,80.49,5429.37,1,0,Electronic Check,No
+T0598,41,Two year,Fiber,99.46,4132.38,1,0,Mobile Money,No
+T0457,7,One year,DSL,67.14,464.2,1,0,Mobile Money,Yes
+T0416,26,Month-to-month,,53.75,1354.2,0,0,Bank Transfer,Yes
+T0050,43,Month-to-month,Fiber,89.47,3826.74,1,1,Bank Transfer,No
+T0269,24,One year,Fiber,74.75,1848.4,2,0,Electronic Check,No
+T0026,18,Month-to-month,DSL,56.18,1018.85,2,0,Card,No
+T0451,68,Month-to-month,DSL,37.44,2511.86,0,0,Card,No
+T0221,47,Month-to-month,No internet,23.6,1135.01,3,0,Mobile Money,No
+T0356,68,One year,Fiber,93.11,6369.41,0,0,Card,No
+T0300,40,Month-to-month,DSL,62.24,2505.6,3,1,Card,Yes
+T0043,54,Month-to-month,DSL,64.7,3471.32,0,0,Electronic Check,No
+T0424,60,Two year,Fiber,85.69,5131.06,1,0,Card,No
+T0502,28,One year,DSL,57.26,1648.7,0,0,Electronic Check,No
+T0320,23,One year,Fiber,95.59,2204.76,0,0,Bank Transfer,No
+T0375,48,One year,Fiber,87.29,4182.75,3,0,Electronic Check,No
+T0550,62,One year,DSL,59.57,3709.47,1,0,Mobile Money,No
+T0468,40,Month-to-month,Fiber,58.83,2326.57,2,0,Bank Transfer,No
+T0520,26,Month-to-month,DSL,60.81,1574.13,1,0,Electronic Check,No
+T0155,30,Month-to-month,Fiber,72.84,2256.61,0,0,Card,No
+T0127,46,Two year,DSL,64.22,2984.74,0,0,Electronic Check,No
+T0584,64,Month-to-month,DSL,53.89,3472.55,1,1,Bank Transfer,No
+T0438,51,Month-to-month,No internet,30.45,1554.2,1,1,Card,No
+T0454,50,Month-to-month,,44.17,2188.67,5,0,Mobile Money,No
+T0175,47,Two year,No internet,22.75,1051.47,0,0,Electronic Check,Yes
+T0032,44,Month-to-month,No internet,19.14,817.5,1,0,Electronic Check,Yes
+T0114,65,Month-to-month,Fiber,72.58,4742.53,0,0,Bank Transfer,No
+T0024,2,Two year,Fiber,88.75,177.76,0,0,Card,No
+T0174,55,One year,No internet,24.89,1411.32,2,0,Card,No
+T0058,19,Month-to-month,DSL,65.34,1242.84,1,0,Card,No
+T0364,20,Month-to-month,DSL,71.29,1434.11,2,1,Mobile Money,Yes
+T0223,36,Month-to-month,Fiber,76.12,2667.66,0,0,Bank Transfer,Yes
+T0018,34,Month-to-month,Fiber,61.89,2088.97,3,0,Card,Yes
+T0302,5,Two year,DSL,58.95,351.16,1,1,Bank Transfer,No
+T0256,49,One year,DSL,61.09,2990.32,2,0,Bank Transfer,No
+T0593,30,One year,Fiber,90.33,2681.82,1,0,Bank Transfer,No
+T0582,43,One year,DSL,75.72,3317.45,3,1,Bank Transfer,Yes
+T0191,8,One year,DSL,60.4,478.46,1,0,Electronic Check,No
+T0323,31,Month-to-month,DSL,80.12,,1,0,Card,No
+T0535,37,Month-to-month,Fiber,71.33,2595.35,3,0,Electronic Check,No
+T0574,21,Month-to-month,No internet,21.73,402.08,2,0,Bank Transfer,Yes
+T0095,67,Two year,DSL,65.53,4414.38,3,0,Mobile Money,No
+T0181,2,One year,No internet,38.65,106.49,0,0,Electronic Check,Yes
+T0336,39,Month-to-month,DSL,63.75,2547.06,3,0,Bank Transfer,Yes
+T0333,59,Month-to-month,Fiber,100.09,5874.54,3,0,Electronic Check,Yes
+T0565,48,Month-to-month,No internet,35.84,1676.34,2,0,Electronic Check,No
+T0006,60,Two year,Fiber,67.86,4073.98,0,0,Bank Transfer,No
+T0046,24,Two year,No internet,27.77,666.55,1,0,Bank Transfer,Yes
+T0297,16,Month-to-month,Fiber,83.53,1348.84,3,0,Bank Transfer,Yes
+T0395,52,Two year,Fiber,81.67,4231.4,3,0,Bank Transfer,Yes
+T0405,65,Month-to-month,No internet,25.49,1614.24,0,0,Bank Transfer,No
+T0017,60,Month-to-month,DSL,67.14,4015.77,1,0,Mobile Money,No
+T0049,7,Month-to-month,DSL,56.98,385.05,0,0,Mobile Money,Yes
+T0588,41,Month-to-month,Fiber,79.68,3261.33,3,0,Bank Transfer,Yes
+T0496,43,One year,Fiber,73.8,3193.88,5,0,Mobile Money,No
+T0004,71,One year,DSL,46.36,3309.38,0,0,Card,No
+T0440,10,Month-to-month,Fiber,80.89,856.05,2,0,Mobile Money,Yes
+T0446,6,One year,Fiber,97.45,594.44,2,0,Bank Transfer,No
+T0368,64,Month-to-month,DSL,67.17,4321.0,1,0,Card,No
+T0448,13,Two year,Fiber,68.62,911.77,3,0,Bank Transfer,No
+T0306,34,Month-to-month,Fiber,95.13,3295.12,1,0,Bank Transfer,Yes
+T0226,62,Two year,Fiber,87.32,5459.73,4,0,Mobile Money,No
+T0027,65,Month-to-month,DSL,45.97,2924.74,2,0,Mobile Money,No
+T0432,52,One year,DSL,60.12,3127.2,2,0,Mobile Money,No
+T0264,17,One year,Fiber,87.98,1481.98,0,0,Mobile Money,Yes
+T0051,15,Month-to-month,No internet,37.76,577.14,2,0,Card,Yes
+T0230,55,Month-to-month,Fiber,104.45,5754.52,1,0,Electronic Check,No
+T0038,33,One year,,15.86,546.68,1,0,Mobile Money,No
+T0158,62,Two year,DSL,39.56,2418.09,2,0,Electronic Check,No
+T0238,49,Month-to-month,No internet,6.79,338.7,1,0,Bank Transfer,Yes
+T0583,41,One year,DSL,32.73,1359.16,1,0,Mobile Money,No
+T0176,33,Two year,DSL,66.0,2140.94,3,1,Electronic Check,No
+T0508,49,One year,Fiber,86.08,4231.44,2,0,Card,No
+T0353,41,Month-to-month,Fiber,73.7,3017.6,0,0,Electronic Check,No
+T0195,63,Two year,Fiber,68.88,4379.89,0,0,Bank Transfer,No
+T0513,58,Month-to-month,DSL,67.01,3877.38,2,0,Card,Yes
+T0330,59,One year,DSL,74.97,4426.71,2,0,Bank Transfer,No
+T0587,34,Two year,No internet,34.86,1186.19,0,0,Mobile Money,No
+T0519,45,One year,Fiber,82.89,3722.94,4,0,Bank Transfer,No
+T0068,36,One year,No internet,23.5,786.54,3,0,Bank Transfer,No
+T0381,10,Month-to-month,Fiber,84.89,889.81,1,1,Electronic Check,No
+T0169,42,Month-to-month,No internet,21.12,897.54,1,0,Card,Yes
+T0329,39,One year,No internet,24.6,1004.7,2,0,Card,No
+T0163,26,One year,DSL,69.55,1846.32,2,0,Bank Transfer,No
+T0310,6,Two year,DSL,53.34,352.48,3,0,Mobile Money,Yes
+T0194,31,One year,No internet,15.05,474.95,0,0,Electronic Check,Yes
+T0153,50,One year,DSL,60.21,2970.59,2,0,Bank Transfer,No
+T0332,5,Month-to-month,Fiber,84.36,445.32,2,0,Electronic Check,No
+T0342,2,Month-to-month,No internet,28.56,117.76,1,0,Bank Transfer,Yes
+T0494,54,Month-to-month,No internet,36.26,1894.51,0,1,Electronic Check,No
+T0351,24,Month-to-month,DSL,57.23,1425.33,0,0,Electronic Check,Yes
+T0104,47,Month-to-month,Fiber,72.37,3355.95,2,0,Electronic Check,Yes
+T0570,26,Month-to-month,DSL,78.54,2041.94,1,0,Bank Transfer,No
+T0075,14,One year,DSL,56.56,786.1,3,1,Electronic Check,No
+T0430,9,One year,No internet,31.92,259.6,0,0,Bank Transfer,No
+T0586,15,One year,Fiber,71.31,,1,0,Card,No
+T0120,69,Month-to-month,Fiber,75.03,5170.25,0,0,Mobile Money,No
+T0394,46,Month-to-month,Fiber,78.21,3623.44,1,0,Mobile Money,Yes
+T0417,10,Month-to-month,Fiber,70.1,680.6,1,0,Bank Transfer,Yes
+T0517,58,Month-to-month,Fiber,81.6,4708.2,1,0,Mobile Money,No
+T0208,53,One year,No internet,25.5,1355.32,1,1,Electronic Check,No
+T0339,52,Month-to-month,Fiber,98.0,5090.2,2,0,Card,Yes
+T0358,15,Month-to-month,Fiber,79.62,1215.47,5,0,Mobile Money,Yes
+T0427,55,One year,Fiber,75.37,4141.16,1,1,Mobile Money,Yes
+T0412,56,Month-to-month,No internet,23.78,1341.5,1,1,Card,No
+T0009,13,Month-to-month,DSL,44.2,583.53,25,0,Mobile Money,Yes
+T0384,31,Month-to-month,No internet,30.23,908.97,1,1,Mobile Money,No
+T0037,30,Two year,Fiber,67.36,1993.24,0,0,Bank Transfer,No
+T0140,42,Month-to-month,DSL,44.85,1936.78,2,0,Mobile Money,No
+T0254,28,Month-to-month,DSL,65.61,1823.79,1,0,Card,Yes
+T0304,42,Month-to-month,Fiber,96.78,4052.43,2,0,Electronic Check,No
+T0397,41,One year,DSL,46.79,,1,0,Mobile Money,No
+T0060,71,One year,Fiber,61.37,4389.3,1,0,Bank Transfer,No
+T0112,11,Month-to-month,DSL,48.23,,0,0,Electronic Check,Yes
+T0369,5,One year,No internet,31.88,139.52,1,0,Electronic Check,Yes
+T0522,69,Two year,Fiber,70.27,4803.39,1,0,Card,No
+T0263,17,Month-to-month,Fiber,93.3,1576.83,1,1,Bank Transfer,Yes
+T0501,21,Month-to-month,DSL,68.6,1434.99,1,1,Bank Transfer,Yes
+T0298,65,Two year,DSL,45.22,2969.5,2,0,Electronic Check,No
+T0151,29,One year,DSL,48.9,1431.96,0,0,Bank Transfer,Yes
+T0267,64,One year,Fiber,84.47,5369.28,2,1,Bank Transfer,No
+T0526,44,One year,DSL,83.92,3623.92,0,0,Electronic Check,Yes
+T0538,3,Month-to-month,DSL,80.65,231.47,0,0,Bank Transfer,No
+T0039,24,One year,Fiber,71.49,1733.33,0,0,Card,No
+T0439,30,Month-to-month,No internet,14.96,408.75,2,0,Electronic Check,Yes
+T0308,58,Month-to-month,No internet,37.96,2219.26,3,0,Card,No
+T0199,11,One year,Fiber,93.57,1045.85,1,0,Bank Transfer,Yes
+T0473,17,One year,No internet,50.48,778.14,0,0,Electronic Check,No
+T0361,3,One year,DSL,68.71,169.57,2,0,Electronic Check,No
+T0147,63,Month-to-month,Fiber,78.1,4950.26,1,0,Card,Yes
+T0479,27,Month-to-month,Fiber,95.11,2536.02,2,0,Card,Yes
+T0540,40,Two year,DSL,63.35,2528.11,1,0,Bank Transfer,No
+T0148,24,One year,Fiber,90.69,2167.24,6,0,Mobile Money,Yes
+T0557,21,Month-to-month,Fiber,66.02,1381.83,1,0,Bank Transfer,Yes
+T0349,32,Month-to-month,DSL,52.54,1698.24,2,0,Mobile Money,No
+T0326,22,Two year,No internet,36.07,819.47,1,0,Electronic Check,No
+T0399,11,One year,DSL,64.01,664.17,0,0,Electronic Check,No
+T0124,58,Month-to-month,No internet,33.28,1866.47,1,1,Card,Yes
+T0512,21,One year,DSL,52.16,1124.94,4,1,Bank Transfer,No
+T0097,12,Month-to-month,Fiber,95.33,1183.27,1,0,Mobile Money,Yes
+T0144,30,One year,No internet,19.94,557.17,2,0,Electronic Check,No
+T0240,46,Two year,No internet,27.17,1247.66,2,0,Card,No
+T0383,45,Two year,No internet,7.34,358.99,1,0,Bank Transfer,No
+T0098,65,Month-to-month,Fiber,92.89,6069.29,1,0,Electronic Check,No
+T0372,15,Month-to-month,DSL,71.98,1052.31,2,0,Mobile Money,Yes
+T0325,27,Month-to-month,No internet,32.14,862.42,3,0,Bank Transfer,Yes
+T0280,20,Month-to-month,No internet,24.18,478.85,2,0,Electronic Check,Yes
+T0294,72,Month-to-month,DSL,63.03,4551.72,1,1,Electronic Check,No
+T0486,50,One year,No internet,13.73,734.34,2,0,Bank Transfer,No
+T0123,68,Month-to-month,Fiber,105.85,7173.03,0,0,Mobile Money,No
+T0184,4,One year,DSL,68.48,201.22,1,0,Mobile Money,No
+T0203,67,Month-to-month,Fiber,65.04,4340.08,1,0,Bank Transfer,No
+T0324,17,One year,Fiber,101.9,1744.2,2,0,Electronic Check,Yes
+T0247,9,One year,DSL,44.03,426.35,3,0,Card,No
+T0426,24,Two year,No internet,-6.11,-150.73,2,0,Electronic Check,Yes
+T0590,45,Two year,DSL,58.42,2629.7,2,0,Bank Transfer,No
+T0487,2,Month-to-month,Fiber,80.22,174.57,0,0,Card,Yes
+T0556,14,Month-to-month,DSL,55.64,787.88,1,0,Card,No
+T0537,36,Month-to-month,Fiber,83.83,3077.04,3,0,Bank Transfer,No
+T0396,26,Month-to-month,No internet,15.57,354.83,2,0,Electronic Check,Yes
+T0126,16,One year,Fiber,87.89,1412.21,1,0,Bank Transfer,No
+T0434,21,Month-to-month,Fiber,86.17,1837.91,2,0,Card,No
+T0421,48,Month-to-month,No internet,17.27,797.18,1,0,Card,Yes
+T0224,12,Two year,No internet,11.96,134.64,0,0,Electronic Check,No
+T0343,14,One year,Fiber,97.71,1380.63,2,0,Card,Yes
+T0054,35,One year,Fiber,78.74,2855.06,1,0,Electronic Check,No
+T0220,64,Month-to-month,Fiber,81.73,5249.89,2,1,Bank Transfer,No
+T0130,21,Month-to-month,,58.38,1259.82,2,0,Bank Transfer,Yes
+T0551,70,Month-to-month,Fiber,94.52,6593.91,1,0,Mobile Money,No
+T0401,55,One year,Fiber,88.54,4865.35,1,1,Mobile Money,No
+T0542,19,Month-to-month,Fiber,87.23,1638.29,2,0,Electronic Check,Yes
+T0553,71,Month-to-month,No internet,16.3,1172.37,1,0,Bank Transfer,No
+T0403,25,Two year,Fiber,80.2,1976.53,1,0,Card,No
+T0533,70,Month-to-month,Fiber,76.7,5357.73,3,0,Bank Transfer,Yes
+T0410,45,Two year,Fiber,87.62,3883.59,0,0,Bank Transfer,No
+T0387,59,Month-to-month,No internet,34.51,2078.12,0,1,Electronic Check,No
+T0589,67,Month-to-month,Fiber,61.66,4169.87,0,0,Mobile Money,Yes
+T0295,70,Month-to-month,No internet,12.45,896.22,1,0,Electronic Check,No
+T0510,19,Month-to-month,Fiber,81.47,1553.27,3,1,Bank Transfer,No
+T0470,55,Month-to-month,DSL,54.94,3017.15,1,0,Card,No
+T0423,3,Month-to-month,DSL,69.27,211.81,1,0,Mobile Money,Yes
+T0113,59,Month-to-month,Fiber,86.99,5130.09,2,0,Card,Yes
+T0180,25,Month-to-month,DSL,52.05,1268.85,4,0,Mobile Money,No
+T0429,38,One year,DSL,48.48,1817.61,0,1,Mobile Money,Yes
+T0469,33,One year,Fiber,73.74,2434.46,0,1,Mobile Money,No
+T0458,14,One year,DSL,57.43,797.08,2,0,Mobile Money,No
+T0374,27,Month-to-month,No internet,26.64,749.88,1,0,Bank Transfer,No
+T0315,19,One year,Fiber,76.29,1397.69,2,0,Card,Yes
+T0152,62,Month-to-month,DSL,70.89,4408.21,0,0,Electronic Check,No
+T0500,71,Month-to-month,DSL,55.93,4022.06,1,0,Mobile Money,No
+T0234,3,Month-to-month,Fiber,78.02,217.34,1,0,Mobile Money,Yes
+T0307,37,Month-to-month,Fiber,84.63,3120.66,1,0,Card,Yes
+T0435,39,One year,No internet,23.84,930.31,1,0,Electronic Check,No
+T0165,67,Two year,No internet,23.22,1559.58,1,0,Card,No
+T0318,62,Month-to-month,No internet,36.86,,2,0,Bank Transfer,No
+T0137,49,Month-to-month,Fiber,94.6,4624.88,2,0,Electronic Check,Yes
+T0411,19,Two year,Fiber,95.22,1747.47,1,0,Mobile Money,No
+T0198,67,Month-to-month,Fiber,93.1,6261.78,1,0,Card,No
+T0484,29,Month-to-month,DSL,49.33,1458.43,0,0,Card,No
+T0259,41,Month-to-month,Fiber,85.68,3509.88,0,1,Electronic Check,No
+T0233,28,Month-to-month,DSL,78.89,2216.84,5,0,Electronic Check,No
+T0116,11,Month-to-month,No internet,25.46,303.77,1,0,Electronic Check,No
+T0121,3,One year,Fiber,94.29,239.31,0,0,Card,Yes
+T0483,29,Month-to-month,Fiber,89.87,2607.44,2,0,Mobile Money,Yes
+T0377,59,Two year,DSL,74.6,4424.47,1,0,Electronic Check,No
+T0385,6,Month-to-month,Fiber,96.71,588.16,1,1,Card,No
+T0225,19,Month-to-month,Fiber,75.64,1419.73,0,1,Card,No
+T0576,9,Month-to-month,DSL,64.43,555.67,1,0,Electronic Check,Yes
+T0465,41,Two year,Fiber,94.32,3866.95,4,0,Electronic Check,No
+T0348,9,Two year,Fiber,80.42,708.31,2,0,Bank Transfer,Yes
+T0128,60,Month-to-month,Fiber,96.63,5763.62,1,0,Electronic Check,No
+T0599,71,Two year,DSL,72.1,5077.85,0,0,Card,No
+T0286,12,Two year,No internet,20.94,238.84,3,0,Electronic Check,Yes
+T0581,49,Month-to-month,Fiber,85.94,4179.32,2,1,Bank Transfer,Yes
+T0044,66,One year,DSL,69.07,4591.26,0,1,Bank Transfer,No
+T0108,47,One year,Fiber,85.07,3995.41,2,0,Bank Transfer,No
+T0514,38,Two year,DSL,62.68,2395.12,1,0,Card,No
+T0453,31,Month-to-month,DSL,71.28,2186.52,1,0,Card,Yes
+T0134,25,One year,Fiber,79.08,1921.13,1,0,Bank Transfer,No
+T0441,70,Two year,No internet,18.33,1323.75,2,0,Card,No
+T0504,5,Month-to-month,Fiber,79.05,371.44,2,1,Electronic Check,Yes
+T0045,21,Two year,DSL,69.87,1484.22,0,0,Bank Transfer,No
+T0170,6,One year,Fiber,90.7,578.4,2,0,Card,Yes
+T0066,65,Two year,Fiber,91.79,5906.13,4,1,Electronic Check,No
+T0284,32,Two year,DSL,63.16,2008.7,0,1,Mobile Money,No
+T0086,51,Month-to-month,No internet,17.71,919.54,1,0,Bank Transfer,No
+T0243,50,Month-to-month,DSL,62.58,3154.79,2,0,Mobile Money,No
+T0187,46,Month-to-month,Fiber,85.25,3899.91,1,0,Bank Transfer,Yes
+T0327,33,Two year,No internet,33.59,1079.23,1,0,Mobile Money,Yes
+T0160,24,One year,DSL,47.51,1097.81,2,0,Card,No
+T0013,18,One year,No internet,28.39,529.69,0,0,Mobile Money,No
+T0036,54,Month-to-month,Fiber,73.91,4004.73,1,0,Mobile Money,Yes
+T0029,51,Two year,DSL,66.64,3405.44,1,0,Mobile Money,No
+T0171,5,Month-to-month,Fiber,69.63,319.36,1,1,Electronic Check,Yes
+T0143,28,Month-to-month,DSL,48.86,1377.08,0,1,Mobile Money,Yes
+T0237,28,Month-to-month,Fiber,79.72,,0,0,Card,Yes
+T0525,64,Month-to-month,DSL,65.54,4197.42,1,0,Card,No
+T0572,8,Month-to-month,No internet,35.83,308.96,1,0,Mobile Money,Yes
+T0222,62,Month-to-month,No internet,51.42,3181.66,0,0,Electronic Check,Yes
+T0552,18,Month-to-month,Fiber,77.32,1396.4,6,1,Electronic Check,Yes
+T0096,72,Two year,DSL,69.77,4995.86,1,0,Electronic Check,No
+T0052,43,Month-to-month,Fiber,76.38,,0,0,Mobile Money,No
+T0241,8,Month-to-month,Fiber,83.14,689.7,1,0,Mobile Money,Yes
+T0516,52,Two year,Fiber,98.58,5152.43,1,0,Electronic Check,No
+T0352,44,One year,DSL,72.61,3256.48,3,1,Card,No
+T0524,36,Two year,No internet,25.68,921.03,1,0,Card,No
+T0179,37,Month-to-month,Fiber,94.89,3522.86,1,0,Bank Transfer,No
+T0461,67,Month-to-month,Fiber,84.61,5673.87,2,0,Card,Yes
+T0534,54,Month-to-month,DSL,44.67,2393.62,0,0,Electronic Check,No
+T0042,34,One year,Fiber,62.33,2142.99,2,0,Card,No
+T0562,2,Month-to-month,No internet,30.41,85.14,5,0,Electronic Check,Yes
+T0530,35,One year,Fiber,88.52,3098.13,3,0,Mobile Money,No
+T0207,12,Month-to-month,Fiber,73.59,871.86,0,0,Bank Transfer,Yes
+T0393,20,Month-to-month,No internet,18.27,420.08,1,0,Mobile Money,No
+T0283,11,One year,No internet,28.51,381.3,0,1,Mobile Money,No
+T0359,29,One year,Fiber,94.93,2769.44,1,0,Mobile Money,Yes
+T0398,39,Month-to-month,DSL,64.69,2492.12,3,0,Electronic Check,Yes
+T0255,12,One year,Fiber,79.8,975.92,3,0,Electronic Check,Yes
+T0218,69,Month-to-month,Fiber,71.49,4983.74,3,1,Mobile Money,Yes
+T0005,55,Two year,Fiber,84.5,4661.73,0,0,Bank Transfer,No
+T0257,33,Two year,No internet,21.83,,0,1,Bank Transfer,No
+T0571,27,Two year,No internet,8.04,211.67,1,0,Electronic Check,No
+T0541,48,Month-to-month,DSL,52.74,2522.16,2,0,Card,Yes
+T0431,41,Month-to-month,DSL,51.87,2110.9,1,0,Card,No
+T0101,48,Two year,DSL,67.64,3276.4,0,0,Electronic Check,No
+T0227,47,Month-to-month,Fiber,89.92,4223.58,2,0,Card,Yes
+T0449,15,Month-to-month,Fiber,101.64,1525.58,2,0,Mobile Money,Yes
+T0555,58,Month-to-month,Fiber,74.14,4325.38,1,0,Bank Transfer,Yes
+T0580,5,Month-to-month,DSL,53.51,271.89,3,0,Bank Transfer,Yes
+T0214,66,Month-to-month,Fiber,99.79,,4,0,Bank Transfer,No
+T0360,9,One year,DSL,43.18,358.96,3,0,Electronic Check,Yes
+T0172,21,Two year,No internet,31.26,631.95,5,0,Bank Transfer,Yes
+T0099,35,Month-to-month,No internet,33.31,1172.91,2,0,Electronic Check,No
+T0293,61,One year,Fiber,65.12,3944.84,0,0,Bank Transfer,No
+T0216,14,One year,No internet,26.03,321.03,3,0,Mobile Money,No
+T0062,47,Month-to-month,DSL,74.9,3467.23,1,0,Bank Transfer,No
+T0407,60,Month-to-month,DSL,50.72,3068.11,1,0,Electronic Check,No
+T0503,71,Month-to-month,No internet,37.71,2701.26,1,0,Mobile Money,No
+T0048,21,Month-to-month,Fiber,102.83,2120.6,1,0,Mobile Money,Yes
+T0033,41,Month-to-month,,61.81,2561.95,1,0,Mobile Money,No
+T0418,58,Two year,Fiber,79.02,4587.36,4,0,Card,Yes
+T0268,35,Month-to-month,DSL,50.63,1776.79,0,0,Card,No
+T0328,28,Month-to-month,Fiber,72.94,2076.83,0,0,Electronic Check,Yes
+T0201,42,Two year,DSL,56.22,2358.48,0,0,Mobile Money,No
+T0135,19,Two year,DSL,75.04,1433.94,0,1,Bank Transfer,No
+T0028,14,Month-to-month,,69.05,875.28,2,0,Mobile Money,Yes
+T0532,61,Month-to-month,DSL,54.62,3331.69,3,0,Bank Transfer,Yes
+T0231,3,One year,Fiber,85.35,257.76,0,0,Bank Transfer,Yes
+T0490,34,Month-to-month,Fiber,67.09,2281.87,1,0,Electronic Check,Yes
+T0379,36,One year,DSL,58.09,2115.3,0,0,Mobile Money,No
+T0289,47,Month-to-month,No internet,21.98,995.71,1,0,Mobile Money,No
+T0419,23,One year,DSL,68.36,1586.21,2,0,Electronic Check,Yes
+T0392,23,Month-to-month,DSL,74.86,1713.73,0,0,Electronic Check,No
+T0499,12,Month-to-month,DSL,58.66,632.89,3,0,Card,Yes
+T0139,64,One year,No internet,17.93,1166.55,4,0,Bank Transfer,No
+T0063,26,Two year,DSL,58.23,1480.32,1,0,Bank Transfer,No
+T0472,31,Month-to-month,Fiber,75.57,2305.86,0,1,Electronic Check,Yes
+T0129,5,Month-to-month,Fiber,98.22,493.76,0,0,Electronic Check,Yes
+T0592,62,Two year,No internet,6.93,488.66,1,0,Bank Transfer,No
+T0521,50,Month-to-month,No internet,32.67,1598.77,0,0,Bank Transfer,No
+T0065,8,One year,Fiber,87.22,735.27,2,0,Mobile Money,Yes
+T0015,27,Month-to-month,No internet,27.9,751.97,1,0,Card,Yes
+T0157,12,Month-to-month,No internet,30.72,387.39,2,0,Card,Yes
+T0041,60,One year,DSL,75.7,4543.77,3,1,Mobile Money,No
+T0493,12,One year,Fiber,78.89,969.22,0,0,Bank Transfer,No
+T0380,66,Month-to-month,Fiber,88.82,5862.55,0,0,Bank Transfer,No
+T0188,58,Two year,DSL,53.94,3084.53,0,0,Mobile Money,No
+T0217,11,One year,DSL,75.61,863.34,1,1,Bank Transfer,Yes
+T0053,8,Month-to-month,DSL,57.55,430.91,0,0,Bank Transfer,No
+T0338,30,One year,DSL,66.13,2033.03,2,0,Mobile Money,No
+T0296,13,Month-to-month,No internet,28.91,355.04,3,0,Bank Transfer,Yes
+T0252,20,Month-to-month,Fiber,90.35,1814.66,3,0,Electronic Check,No
+T0462,41,Two year,No internet,14.35,555.64,2,0,Electronic Check,No
+T0456,7,Month-to-month,Fiber,85.81,581.23,0,0,Electronic Check,Yes
+T0285,39,Two year,Fiber,81.97,3216.38,1,0,Mobile Money,No
+T0270,30,One year,DSL,53.12,1626.64,2,1,Card,No
+T0202,51,Month-to-month,DSL,53.51,2742.16,1,0,Mobile Money,No
+T0162,72,One year,Fiber,102.88,7381.22,1,0,Electronic Check,No
+T0402,70,One year,Fiber,70.36,4925.72,0,0,Bank Transfer,No
+T0477,28,One year,Fiber,75.49,,0,0,Electronic Check,No
+T0106,45,Month-to-month,Fiber,77.17,3483.64,3,0,Electronic Check,No
+T0390,60,Month-to-month,Fiber,96.91,5773.58,0,0,Card,No
+T0002,62,Two year,No internet,24.81,1508.17,1,0,Bank Transfer,No
+T0566,44,Month-to-month,No internet,42.05,1798.08,2,0,Card,No
+T0081,68,One year,Fiber,79.19,5422.78,2,0,Mobile Money,No
+T0206,29,Two year,Fiber,77.99,2175.23,1,0,Mobile Money,No
+T0035,19,Month-to-month,Fiber,89.8,1729.35,0,0,Bank Transfer,Yes
+T0509,38,Month-to-month,No internet,5.91,191.25,0,0,Bank Transfer,No
+T0428,13,Two year,Fiber,80.37,1039.51,2,0,Bank Transfer,Yes
+T0455,12,Two year,DSL,73.49,864.62,3,0,Bank Transfer,Yes
+T0367,9,Month-to-month,DSL,55.53,436.4,0,1,Mobile Money,Yes
+T0092,4,One year,Fiber,81.06,359.5,2,0,Card,Yes
+T0340,48,Month-to-month,DSL,74.3,3565.37,1,0,Electronic Check,No
+T0346,69,Month-to-month,No internet,15.91,1081.91,2,0,Electronic Check,No
+T0242,65,Month-to-month,No internet,27.47,1766.6,2,0,Electronic Check,No
+T0014,26,One year,Fiber,75.25,1944.8,3,1,Card,No
+T0316,2,One year,Fiber,78.1,159.22,1,0,Bank Transfer,No
+T0388,29,Two year,Fiber,84.47,2430.93,1,0,Bank Transfer,No
+T0274,11,Month-to-month,Fiber,88.71,948.77,0,0,Card,No
+T0167,62,Month-to-month,No internet,16.83,994.95,2,0,Card,No
+T0566,44,Month-to-month,No internet,42.05,1798.08,2,0,Card,No
+T0485,1,One year,DSL,67.09,58.03,0,0,Card,No
+T0594,63,One year,DSL,75.68,4715.8,5,1,Card,Yes
+T0505,30,Month-to-month,Fiber,80.25,2332.46,2,0,Electronic Check,No
+T0244,25,Two year,Fiber,71.84,1751.75,1,0,Mobile Money,No
+T0567,27,Two year,Fiber,97.56,2638.71,0,0,Bank Transfer,No
+T0563,22,Month-to-month,No internet,14.93,334.27,0,0,Mobile Money,No
+T0190,47,Month-to-month,DSL,52.36,2468.19,31,1,Bank Transfer,No
+T0476,41,Month-to-month,DSL,58.13,2361.53,2,0,Card,Yes
+T0511,15,Month-to-month,Fiber,93.64,1409.93,1,0,Card,Yes
+T0059,65,Month-to-month,DSL,65.9,4259.73,2,0,Bank Transfer,Yes
+T0475,6,Month-to-month,,74.84,397.57,2,0,Card,Yes
+T0561,31,Two year,DSL,63.0,1971.3,1,0,Mobile Money,No
+T0253,50,Month-to-month,,32.78,1585.06,2,0,Bank Transfer,No
+T0022,5,Two year,Fiber,85.87,417.06,0,0,Electronic Check,No
+T0314,51,Two year,Fiber,99.04,5038.12,2,0,Electronic Check,Yes
+T0460,68,Month-to-month,No internet,28.17,1891.0,0,0,Bank Transfer,No
+T0161,51,Month-to-month,DSL,62.11,3195.84,1,0,Electronic Check,No
+T0277,70,Month-to-month,Fiber,90.79,6366.99,0,0,Card,No
+T0192,57,Month-to-month,Fiber,86.92,4968.48,1,0,Mobile Money,No
+T0386,5,Two year,No internet,35.2,120.95,1,1,Mobile Money,Yes
+T0414,24,Month-to-month,DSL,64.99,1552.61,2,1,Card,Yes
+T0492,72,Month-to-month,No internet,24.77,1786.32,1,0,Card,No
+T0344,20,One year,Fiber,83.68,1708.54,1,0,Card,No
+T0309,20,Month-to-month,No internet,22.65,,1,0,Mobile Money,No
+T0131,22,Month-to-month,No internet,12.84,265.24,1,0,Mobile Money,Yes
+T0100,49,Two year,DSL,66.1,3244.28,4,0,Card,No
+T0373,18,One year,Fiber,98.76,1749.48,0,0,Mobile Money,No
+T0088,50,One year,Fiber,87.2,4338.95,2,1,Mobile Money,No
+T0459,24,Month-to-month,Fiber,90.23,2169.41,3,1,Card,Yes
+T0331,24,Month-to-month,DSL,67.2,1624.91,4,0,Card,Yes
+T0215,52,Month-to-month,DSL,57.37,2999.44,1,0,Electronic Check,No
+T0467,9,Month-to-month,No internet,29.64,276.09,0,0,Card,Yes
+T0122,8,Month-to-month,Fiber,89.41,707.29,4,0,Bank Transfer,Yes
+T0021,13,Month-to-month,No internet,38.49,524.1,4,0,Bank Transfer,No
+T0072,42,One year,DSL,61.35,2593.34,2,0,Card,No
+T0107,71,Month-to-month,DSL,53.77,,3,0,Mobile Money,No
+T0271,63,One year,DSL,50.68,3208.12,4,0,Electronic Check,Yes
+T0436,57,Month-to-month,No internet,24.07,1340.04,1,0,Bank Transfer,No
+T0103,66,Month-to-month,DSL,49.0,3221.87,1,0,Bank Transfer,No
